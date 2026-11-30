@@ -2576,5 +2576,55 @@
   "why": "China is a big market. When a company stops selling there, future sales could be lower. NVIDIA rose much less than other chip stocks today, and its CEO faces questions from Congress next week, so this story is worth following.",
   "source": "TimesLIVE",
   "url": "https://www.timeslive.co.za/news/sci-tech/2026-11-18-nvidia-stops-shipping-us-approved-ai-chips-to-china/"
+ },
+ {
+  "date": "2026-11-30",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "watch",
+  "title": "Futures point to a calm start after a strong week",
+  "summary": "Before Monday's open, stock futures were slightly higher, led by tech. The gains got smaller as the morning went on. Investors are looking ahead to Friday's November jobs report.",
+  "why": "Futures give an early hint about the open, but they are not a promise. After a week of big gains, some investors may sell to lock in profits, which can slow a rally.",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+ },
+ {
+  "date": "2026-11-30",
+  "tickers": [
+   "AMZN",
+   "MSFT",
+   "GOOGL"
+  ],
+  "effect": "watch",
+  "title": "Amazon launches AI office apps to rival Microsoft",
+  "summary": "Amazon Web Services announced Quick Docs, Quick Sheets and Quick Slides, apps where people and AI helpers can work on the same file. Quick Docs is being tested by customers now, and the other two are planned for January. The news came just before Amazon's big cloud conference in Las Vegas.",
+  "why": "Microsoft Office and Google Workspace earn a lot of money from these kinds of apps. New competition can push companies to lower prices or add features. It usually takes years, not days, to see who wins.",
+  "source": "Bloomberg",
+  "url": "https://www.bloomberg.com/news/articles/2026-11-30/amazon-challenges-microsoft-with-document-spreadsheet-apps"
+ },
+ {
+  "date": "2026-11-18",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "bad",
+  "title": "Fed notes point to a rate increase in December",
+  "summary": "Notes from the Federal Reserve's October meeting show that nearly all officials expect to raise the key interest rate by a quarter point in December. Two officials even voted for a raise in October. The Fed said inflation is still too high.",
+  "why": "When the Fed raises rates, borrowing money costs more for families and companies. Safe savings and bonds also pay more, so some investors move money out of stocks. The next Fed decision is on December 9.",
+  "source": "AP (via Anchorage Daily News)",
+  "url": "https://www.adn.com/business-economy/2026/11/18/fed-minutes-higher-interest-rates-needed-in-december-as-inflation-worries-mount/"
+ },
+ {
+  "date": "2026-11-17",
+  "tickers": [
+   "NVDA"
+  ],
+  "effect": "watch",
+  "title": "Jensen Huang agrees to answer questions from Congress",
+  "summary": "NVIDIA's Jensen Huang agreed to sit for a private, recorded interview with House committees on December 1. Lawmakers want to ask about chip sales to China and concerns about his personal conduct. A public Senate hearing was also requested.",
+  "why": "NVIDIA is one of the biggest companies in the world, and its leader is a big part of its story. Investors watch these meetings for any sign of new rules on chip sales or changes at the top of the company.",
+  "source": "Axios",
+  "url": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates"
  }
 ]

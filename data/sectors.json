@@ -13,7 +13,7 @@
  },
  {
   "sector": "Healthcare",
-  "change_pct": 1.09
+  "change_pct": 1.11
  },
  {
   "sector": "Consumer Defensive",
@@ -37,10 +37,10 @@
  },
  {
   "sector": "Communication Services",
-  "change_pct": -0.6
+  "change_pct": -0.61
  },
  {
   "sector": "Utilities",
-  "change_pct": -0.73
+  "change_pct": -0.72
  }
 ]
