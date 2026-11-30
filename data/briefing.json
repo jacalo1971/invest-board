@@ -1,37 +1,37 @@
 [
  {
   "kind": "takeaway",
-  "title": "A new week starts after a big bounce",
-  "text": "Good morning. The market opens today, Monday, at 9:30 a.m. Eastern time. Last week, the S&P 500 fund (SPY) rose about 5.6% and the Nasdaq 100 fund (QQQ) about 7%. Early this morning, stock futures pointed to a small gain at the open. Futures are bets on where prices will go before the market opens, so they can change fast. Today is also Cyber Monday, one of the biggest online shopping days of the year. The big events this week: NVIDIA's Jensen Huang answers questions from Congress on Tuesday, and the jobs report comes out on Friday."
+  "title": "A green Monday, led by Alphabet",
+  "text": "The market has closed for Monday, November 30. The S&P 500 fund (SPY) ended up 0.5% at $731.88, and the Nasdaq 100 fund (QQQ) rose 1.1% to $658.15. That adds a little more to last week's big bounce. Alphabet was the star of our list, jumping 7.3%. Not everything went up: Microsoft slipped 1.1% and the dividend fund SCHD fell 0.7%. Tomorrow, NVIDIA's Jensen Huang meets with Congress, and on Friday the jobs report comes out."
  },
  {
   "kind": "alert",
-  "title": "AI suppliers are still far below their highs",
-  "text": "The five AI supplier companies on our list (NVIDIA, Broadcom, TSMC, Vertiv and AMD) are about 38% below their highest price of the past year, on average. The four AI giants (Alphabet, Amazon, Microsoft and Meta) are only about 19% below theirs. Suppliers fell harder and also bounce harder. That is why their risk scores are higher: Vertiv is at 8.2 out of 10, AMD at 7.8 and NVIDIA at 6.5."
+  "title": "Alphabet had its best day on our list",
+  "text": "Alphabet (Google's parent company) rose 7.3% to $295.16. News reports said the whole AI group kept bouncing back, and Google talked about releasing new Gemini AI models faster. Even after today, the stock is still about 28% below its high of the past year ($408.61). Its P/E ratio is about 15, the lowest of the four AI giants. That means investors pay less for each dollar it earns."
  },
  {
   "kind": "alert",
-  "title": "NVIDIA faces questions from Congress this week",
-  "text": "NVIDIA closed Friday at $150.49. On Tuesday, December 1, Jensen Huang is set to sit for a private, recorded interview with House committees about his conduct and chip sales to China. A public Senate hearing may follow. News from these meetings could move the stock in either direction, so a bumpy week would not be a surprise."
+  "title": "AI suppliers keep bouncing",
+  "text": "Vertiv rose 4.9%, Broadcom 3.8% and TSMC 3.3% today. NVIDIA added 1.4% and AMD 0.8%. Even so, the five AI supplier companies are still about 37% below their highs, on average. The four AI giants are about 17% below theirs. Big drops and big bounces go together, which is why the suppliers have higher risk scores, like Vertiv at 8.1 out of 10."
  },
  {
   "kind": "alert",
-  "title": "Amazon takes aim at Microsoft Office",
-  "text": "Amazon's cloud business announced new AI office apps for documents, spreadsheets and slides, built to compete with Microsoft Word, Excel and PowerPoint. Amazon's yearly tech conference starts this week in Las Vegas, so more news may come. Competition can matter for both stocks over time, but one announcement rarely changes a big company overnight."
+  "title": "NVIDIA meets Congress tomorrow",
+  "text": "NVIDIA closed at $152.55, up 1.4%. On Tuesday, December 1, Jensen Huang is set to answer questions from House committees in a private, recorded interview. The topics include chip sales to China and his personal conduct. Any news from that meeting could move the stock up or down."
  },
  {
   "kind": "alert",
-  "title": "Interest rates may go up next week",
-  "text": "Most traders and Fed officials expect the Federal Reserve to raise its key interest rate by 0.25 percentage points at its December 8 to 9 meeting. The 10 year Treasury yield averaged 5.13% in October, up from 4.09% a year earlier. Friday's jobs report could change how big that move is. Higher rates usually weigh most on fast growing tech stocks."
+  "title": "A big week for interest rates",
+  "text": "The November jobs report comes out on Friday, December 4. The Federal Reserve meets on December 8 and 9, and most officials have signaled they expect to raise rates by 0.25 percentage points. The 10 year Treasury yield averaged 5.13% in October, the highest month on our chart. A strong jobs report could make a rate hike even more likely."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 72: What is a moat?",
-  "text": "Long ago, castles had a moat: a ring of water that kept attackers out. In investing, a moat is anything that protects a company from competitors. It could be a famous brand, a product people are used to, or a cost advantage. Microsoft Office has a strong moat because millions of people already know how to use it. Now Amazon is trying to cross that moat with new AI apps. A wide moat can help a company keep its profits for many years. When you study a company, ask: what stops a rival from copying it?"
+  "title": "Lesson 73: What is a catalyst?",
+  "text": "In science, a catalyst is something that makes a reaction happen faster. In investing, a catalyst is an event that can make a stock move. It might be an earnings report, a new product, a court decision, or a meeting with Congress. This week has a few: NVIDIA's meeting on Tuesday and the jobs report on Friday. A catalyst does not tell you which way a stock will go. It only tells you when a big move is more likely. Smart investors write down the catalysts coming up, so a big move does not surprise them."
  },
  {
   "kind": "coverage",
   "title": "What this update covers",
-  "text": "Prices are from Friday's close, November 27, a half day for U.S. markets; nothing has traded since then. Risk scores and price scenarios use those prices. Analyst price targets are shown for NVIDIA, TSMC, AMD, Alphabet, Amazon, Microsoft, Meta, Lockheed Martin and GE Aerospace; targets and some company numbers for Broadcom, Vertiv, Rocket Lab, Eli Lilly and Intuitive Surgical are not available on our free data plan. This is information for learning, not advice to buy or sell."
+  "text": "Prices are from Monday's close, November 30. Risk scores and price scenarios use those prices. Analyst price targets are shown for NVIDIA, TSMC, AMD, Alphabet, Amazon, Microsoft, Meta, Lockheed Martin and GE Aerospace; targets and some company numbers for Broadcom, Vertiv, Rocket Lab, Eli Lilly and Intuitive Surgical are not available on our free data plan. The 10 year Treasury chart uses monthly averages through October. This is information for learning, not advice to buy or sell."
  }
 ]

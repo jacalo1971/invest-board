@@ -2,14 +2,26 @@
  {
   "date": "2026-11-30",
   "tickers": [
+   "GOOGL"
+  ],
+  "effect": "good",
+  "title": "Alphabet jumps as AI stocks keep bouncing back",
+  "summary": "Alphabet shares rose sharply on Monday and were among the biggest gainers in the market. Reports pointed to a wider recovery in AI stocks after weeks of pressure, plus comments from Google about releasing new Gemini AI models faster. The stock closed up about 7%.",
+  "why": "When a whole group of stocks has fallen, good news can bring buyers back quickly. A one-day jump is exciting, but it does not erase a longer slide; Alphabet is still well below its high from earlier this year.",
+  "source": "The Motley Fool",
+  "url": "https://www.fool.com/investing/2026/11/30/why-alphabet-stock-popped-today-and-why-it-could-win-out-in-an-ai-related-shakeout/"
+ },
+ {
+  "date": "2026-11-30",
+  "tickers": [
    "ALL"
   ],
   "effect": "watch",
-  "title": "Futures point to a calm start after a strong week",
-  "summary": "Before Monday's open, stock futures were slightly higher, led by tech. The gains got smaller as the morning went on. Investors are looking ahead to Friday's November jobs report.",
-  "why": "Futures give an early hint about the open, but they are not a promise. After a week of big gains, some investors may sell to lock in profits, which can slow a rally.",
-  "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+  "title": "After a strong week, worries about AI spending and the Fed remain",
+  "summary": "Last week, the Nasdaq rose about 6.7% and the S&P 500 about 5.6% in a holiday-shortened week. Market writers say two worries have not gone away: how much companies are spending on AI, and what the Federal Reserve will do next.",
+  "why": "Big companies are spending huge amounts on AI data centers. If investors start to doubt that spending will pay off, AI stocks can fall fast. Interest rates matter too, because higher rates make future profits look less valuable today.",
+  "source": "Zacks (via Yahoo Finance)",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-nov-30-093200303.html"
  },
  {
   "date": "2026-11-30",
