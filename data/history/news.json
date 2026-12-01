@@ -2650,5 +2650,53 @@
   "why": "Big companies are spending huge amounts on AI data centers. If investors start to doubt that spending will pay off, AI stocks can fall fast. Interest rates matter too, because higher rates make future profits look less valuable today.",
   "source": "Zacks (via Yahoo Finance)",
   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-nov-30-093200303.html"
+ },
+ {
+  "date": "2026-11-30",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "watch",
+  "title": "Stocks end November with a third monthly loss",
+  "summary": "The S&P 500 gained about 0.6% on the last day of November as tech and AI stocks bounced. Even so, the index lost about 3.1% for the month, its third losing month in a row. Worries about how much companies are spending on AI, plus higher interest rates, weighed on prices.",
+  "why": "One good day does not erase a bad month. Looking at the month helps you see the bigger picture instead of reacting to every single day.",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+ },
+ {
+  "date": "2026-12-01",
+  "tickers": [
+   "NVDA"
+  ],
+  "effect": "watch",
+  "title": "NVIDIA's CEO answers questions from Congress",
+  "summary": "Jensen Huang is scheduled for a private, recorded interview with two House committees on Tuesday, and he will be under oath. Lawmakers are expected to ask about chip sales to China and export rules. He is also set to speak publicly to a Senate committee on Thursday.",
+  "why": "When a company's leader faces lawmakers, investors listen for any sign of new rules or limits on where the company can sell its products. That can change how much money people expect it to make.",
+  "source": "CBS News",
+  "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/"
+ },
+ {
+  "date": "2026-12-01",
+  "tickers": [
+   "AMZN"
+  ],
+  "effect": "watch",
+  "title": "Amazon's cloud conference is underway",
+  "summary": "AWS re:Invent, Amazon's yearly cloud computing conference, runs from November 30 to December 4 in Las Vegas. The main keynote by AWS CEO Matt Garman is on Tuesday, with a focus on AI agents and AI infrastructure.",
+  "why": "AWS, Amazon's cloud business, rents computer power to other companies and is a big source of Amazon's profit. New products shown here can affect how investors see Amazon's future growth.",
+  "source": "Amazon",
+  "url": "https://www.aboutamazon.com/aws-reinvent-news-updates"
+ },
+ {
+  "date": "2026-12-01",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "watch",
+  "title": "Factory survey due at 10 a.m.",
+  "summary": "The Institute for Supply Management publishes its manufacturing report on the first business day of each month at 10 a.m. Eastern time. Today's report covers November.",
+  "why": "This survey shows if factories are growing or shrinking. A strong reading can push interest rates higher, and a weak one can raise worries about the economy. Both can move the whole market.",
+  "source": "Institute for Supply Management",
+  "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
  }
 ]

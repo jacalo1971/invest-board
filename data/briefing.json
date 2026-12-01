@@ -1,37 +1,37 @@
 [
  {
   "kind": "takeaway",
-  "title": "A green Monday, led by Alphabet",
-  "text": "The market has closed for Monday, November 30. The S&P 500 fund (SPY) ended up 0.5% at $731.88, and the Nasdaq 100 fund (QQQ) rose 1.1% to $658.15. That adds a little more to last week's big bounce. Alphabet was the star of our list, jumping 7.3%. Not everything went up: Microsoft slipped 1.1% and the dividend fund SCHD fell 0.7%. Tomorrow, NVIDIA's Jensen Huang meets with Congress, and on Friday the jobs report comes out."
+  "title": "A new month starts with a busy Tuesday",
+  "text": "November is over, and it was a rough month. The S&P 500 fell about 3.1%, its third monthly loss in a row, even after a 0.6% gain on Monday. Our S&P 500 fund (SPY) closed Monday at $732.92 and the Nasdaq 100 fund (QQQ) at $658.15. Today, before and after the opening bell at 9:30 a.m. New York time, watch three things: NVIDIA's CEO speaking with Congress, a factory report at 10 a.m., and Amazon's big cloud event."
  },
  {
   "kind": "alert",
-  "title": "Alphabet had its best day on our list",
-  "text": "Alphabet (Google's parent company) rose 7.3% to $295.16. News reports said the whole AI group kept bouncing back, and Google talked about releasing new Gemini AI models faster. Even after today, the stock is still about 28% below its high of the past year ($408.61). Its P/E ratio is about 15, the lowest of the four AI giants. That means investors pay less for each dollar it earns."
+  "title": "NVIDIA's CEO answers Congress today",
+  "text": "Jensen Huang is set to answer questions from two House committees today in a private, recorded interview, under oath. Topics include chip sales to China and export rules. On Thursday he speaks again, this time in public, to a Senate committee. NVIDIA closed Monday at $152.55, about 37% below its high of the past year. News from these meetings could move the stock either way."
  },
  {
   "kind": "alert",
-  "title": "AI suppliers keep bouncing",
-  "text": "Vertiv rose 4.9%, Broadcom 3.8% and TSMC 3.3% today. NVIDIA added 1.4% and AMD 0.8%. Even so, the five AI supplier companies are still about 37% below their highs, on average. The four AI giants are about 17% below theirs. Big drops and big bounces go together, which is why the suppliers have higher risk scores, like Vertiv at 8.1 out of 10."
+  "title": "Factory report at 10 a.m.",
+  "text": "The ISM manufacturing survey comes out at 10 a.m. New York time. It asks factory managers if business is getting better or worse. A number above 50 means factories are growing. A very strong number can push interest rates up, which some stocks do not like."
  },
  {
   "kind": "alert",
-  "title": "NVIDIA meets Congress tomorrow",
-  "text": "NVIDIA closed at $152.55, up 1.4%. On Tuesday, December 1, Jensen Huang is set to answer questions from House committees in a private, recorded interview. The topics include chip sales to China and his personal conduct. Any news from that meeting could move the stock up or down."
+  "title": "Amazon's big cloud week",
+  "text": "Amazon's cloud conference, AWS re:Invent, runs through Friday in Las Vegas. The main keynote, a big speech with new product news, is today. Amazon closed at $258.74, only about 10% below its high, the closest of the four AI giants. The AI supplier companies on our list are still about 37% below their highs, on average."
  },
  {
   "kind": "alert",
-  "title": "A big week for interest rates",
-  "text": "The November jobs report comes out on Friday, December 4. The Federal Reserve meets on December 8 and 9, and most officials have signaled they expect to raise rates by 0.25 percentage points. The 10 year Treasury yield averaged 5.13% in October, the highest month on our chart. A strong jobs report could make a rate hike even more likely."
+  "title": "Jobs report Friday, Fed next week",
+  "text": "The November jobs report comes out on Friday, December 4. The Federal Reserve meets on December 8 and 9, and notes from its last meeting pointed to a possible rate increase. The 10 year Treasury yield averaged 5.13% in October, the highest month on our chart. Higher rates can make stocks less attractive compared with safe bonds."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 73: What is a catalyst?",
-  "text": "In science, a catalyst is something that makes a reaction happen faster. In investing, a catalyst is an event that can make a stock move. It might be an earnings report, a new product, a court decision, or a meeting with Congress. This week has a few: NVIDIA's meeting on Tuesday and the jobs report on Friday. A catalyst does not tell you which way a stock will go. It only tells you when a big move is more likely. Smart investors write down the catalysts coming up, so a big move does not surprise them."
+  "title": "Lesson 74: What is a PMI (factory survey)?",
+  "text": "PMI stands for Purchasing Managers' Index. Every month, people who buy supplies for factories answer simple questions. Are you getting more orders? Are you hiring? Are prices going up? The answers become one number. Above 50 means most factories are growing. Below 50 means most are shrinking. Investors watch it because factories often slow down or speed up before the rest of the economy does. It is like checking the weather before a trip: it does not tell you everything, but it helps you get ready."
  },
  {
   "kind": "coverage",
-  "title": "What this update covers",
-  "text": "Prices are from Monday's close, November 30. Risk scores and price scenarios use those prices. Analyst price targets are shown for NVIDIA, TSMC, AMD, Alphabet, Amazon, Microsoft, Meta, Lockheed Martin and GE Aerospace; targets and some company numbers for Broadcom, Vertiv, Rocket Lab, Eli Lilly and Intuitive Surgical are not available on our free data plan. The 10 year Treasury chart uses monthly averages through October. This is information for learning, not advice to buy or sell."
+  "title": "What this covers",
+  "text": "Prices are Monday's closing prices (November 30). Data comes from Financial Modeling Prep for prices, analyst targets and company numbers, and from Alpha Vantage for the 10 year Treasury yield (monthly average, latest month October). Analyst targets are only shown for NVDA, TSM, AMD, GOOGL, AMZN, MSFT, META, LMT and GE. News comes from public reports. This is for learning only, not financial advice."
  }
 ]

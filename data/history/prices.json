@@ -3572,7 +3572,7 @@
  {
   "date": "2026-11-30",
   "symbol": "SPY",
-  "price": 731.88,
+  "price": 732.92,
   "risk_score": 2.3
  },
  {
@@ -3584,7 +3584,7 @@
  {
   "date": "2026-11-30",
   "symbol": "SCHD",
-  "price": 35.42,
+  "price": 35.44,
   "risk_score": 1.7
  },
  {
@@ -3602,13 +3602,13 @@
  {
   "date": "2026-11-30",
   "symbol": "TSM",
-  "price": 365.03,
+  "price": 365.37,
   "risk_score": 4.9
  },
  {
   "date": "2026-11-30",
   "symbol": "VRT",
-  "price": 187.48,
+  "price": 187.74,
   "risk_score": 8.1
  },
  {
@@ -3650,13 +3650,13 @@
  {
   "date": "2026-11-30",
   "symbol": "LMT",
-  "price": 610.33,
+  "price": 610.65,
   "risk_score": 2.9
  },
  {
   "date": "2026-11-30",
   "symbol": "GE",
-  "price": 331.8,
+  "price": 331.7,
   "risk_score": 4.8
  },
  {
