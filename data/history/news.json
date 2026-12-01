@@ -2698,5 +2698,59 @@
   "why": "This survey shows if factories are growing or shrinking. A strong reading can push interest rates higher, and a weak one can raise worries about the economy. Both can move the whole market.",
   "source": "Institute for Supply Management",
   "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
+ },
+ {
+  "date": "2026-12-01",
+  "tickers": [
+   "AMD",
+   "GOOGL"
+  ],
+  "effect": "good",
+  "title": "Waymo picks AMD chips for its self-driving cars",
+  "summary": "Waymo, the robotaxi company owned by Alphabet, announced a partnership with AMD that will last several years. Waymo will use AMD processors in the computer that helps its cars see the road, plan a path and steer. AMD's stock jumped about 8% on the news.",
+  "why": "A big new customer can mean steady sales for years. It also shows that AMD chips are being used in more places than just data centers.",
+  "source": "The Motley Fool",
+  "url": "https://www.fool.com/investing/2026/12/01/amd-s-waymo-deal-is-a-bigger-than-it-looks/"
+ },
+ {
+  "date": "2026-12-01",
+  "tickers": [
+   "MSFT",
+   "AMZN"
+  ],
+  "effect": "watch",
+  "title": "Amazon launches apps that compete with Microsoft Office",
+  "summary": "At its AWS re:Invent conference, Amazon showed Quick Docs, Quick Sheets and Quick Slides. These AI tools do the same kind of work as Word, Excel and PowerPoint. Microsoft's stock slipped on Tuesday after the news.",
+  "why": "When a strong rival goes after a company's best product, investors worry about lost customers or lower prices. It can take years to know if the new product really wins users.",
+  "source": "GuruFocus",
+  "url": "https://www.gurufocus.com/news/9232891/microsoft-stocks-slip-177-as-amazon-takes-aim-at-office-with-ai-apps"
+ },
+ {
+  "date": "2026-12-01",
+  "tickers": [
+   "NVDA"
+  ],
+  "effect": "watch",
+  "title": "NVIDIA's CEO tells lawmakers the company followed export rules",
+  "summary": "Jensen Huang answered questions from two House committees in a private session. He said NVIDIA obeyed all export control laws and did not knowingly sell restricted chips that would end up in China. He is scheduled to speak at a public Senate hearing on Thursday.",
+  "why": "Export rules decide where NVIDIA is allowed to sell its best chips. Tighter rules could shrink its market, so investors pay close attention to these hearings.",
+  "source": "NBC News",
+  "url": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061"
+ },
+ {
+  "date": "2026-12-01",
+  "tickers": [
+   "NVDA",
+   "AMD",
+   "AVGO",
+   "VRT",
+   "TSM"
+  ],
+  "effect": "good",
+  "title": "Chip stocks bounce after a rough November",
+  "summary": "AI chip stocks led the market higher on the first trading day of December. NVIDIA, AMD and Broadcom all gained, and so did Vertiv, which makes power and cooling gear for data centers. The bounce came after a weak November for many AI stocks.",
+  "why": "Stocks that fell a lot often bounce hard on good days. That shows how jumpy these stocks are, which is why they get high risk scores on this page.",
+  "source": "TradingView (Benzinga)",
+  "url": "https://www.tradingview.com/news/benzinga:5fa40f646094b:0-what-s-going-on-with-nvidia-amd-broadcom-stocks-tuesday/"
  }
 ]

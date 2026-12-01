@@ -1,37 +1,37 @@
 [
  {
   "kind": "takeaway",
-  "title": "A new month starts with a busy Tuesday",
-  "text": "November is over, and it was a rough month. The S&P 500 fell about 3.1%, its third monthly loss in a row, even after a 0.6% gain on Monday. Our S&P 500 fund (SPY) closed Monday at $732.92 and the Nasdaq 100 fund (QQQ) at $658.15. Today, before and after the opening bell at 9:30 a.m. New York time, watch three things: NVIDIA's CEO speaking with Congress, a factory report at 10 a.m., and Amazon's big cloud event."
+  "title": "Chip stocks bounce back to start December",
+  "text": "Stocks closed higher on the first day of December. The Nasdaq 100 fund (QQQ) rose about 1.8% and the S&P 500 fund (SPY) about 0.8%. The biggest gains on our list came from chip and AI supply companies: AMD up 8.4%, Vertiv up 8.0% and Broadcom up 5.4%. Microsoft was the exception, down 2.4%, after Amazon showed new office apps that compete with Word and Excel. Health stocks Eli Lilly and Intuitive Surgical also slipped. One strong day after a weak November is good news, but it does not make a trend yet."
  },
  {
   "kind": "alert",
-  "title": "NVIDIA's CEO answers Congress today",
-  "text": "Jensen Huang is set to answer questions from two House committees today in a private, recorded interview, under oath. Topics include chip sales to China and export rules. On Thursday he speaks again, this time in public, to a Senate committee. NVIDIA closed Monday at $152.55, about 37% below its high of the past year. News from these meetings could move the stock either way."
+  "title": "AMD wins a self-driving car deal",
+  "text": "Waymo, the robotaxi company owned by Alphabet, picked AMD processors to help run the computers inside its self-driving cars. AMD rose 8.4% to about $464. A new customer like this can add sales for years, but AMD's price is still about 30% below its 52 week high, and its beta is the highest of our big chip names. Big moves can go both ways."
  },
  {
   "kind": "alert",
-  "title": "Factory report at 10 a.m.",
-  "text": "The ISM manufacturing survey comes out at 10 a.m. New York time. It asks factory managers if business is getting better or worse. A number above 50 means factories are growing. A very strong number can push interest rates up, which some stocks do not like."
+  "title": "Microsoft slips on new competition",
+  "text": "At its cloud conference, Amazon showed Quick Docs, Quick Sheets and Quick Slides, AI apps that go after Microsoft's Word, Excel and PowerPoint. Microsoft fell 2.4% to about $475 while Amazon rose 1.4%. New products take time to win customers, so this is something to watch, not a verdict."
  },
  {
   "kind": "alert",
-  "title": "Amazon's big cloud week",
-  "text": "Amazon's cloud conference, AWS re:Invent, runs through Friday in Las Vegas. The main keynote, a big speech with new product news, is today. Amazon closed at $258.74, only about 10% below its high, the closest of the four AI giants. The AI supplier companies on our list are still about 37% below their highs, on average."
+  "title": "NVIDIA's CEO faces more questions Thursday",
+  "text": "Jensen Huang spoke to two House committees in a closed-door session today and said NVIDIA followed all export rules. He is set to speak in public to a Senate committee on Thursday. NVIDIA rose 2.7% today. Anything said about selling chips to China could move the stock."
  },
  {
   "kind": "alert",
-  "title": "Jobs report Friday, Fed next week",
-  "text": "The November jobs report comes out on Friday, December 4. The Federal Reserve meets on December 8 and 9, and notes from its last meeting pointed to a possible rate increase. The 10 year Treasury yield averaged 5.13% in October, the highest month on our chart. Higher rates can make stocks less attractive compared with safe bonds."
+  "title": "Jobs report Friday",
+  "text": "The November jobs report comes out Friday morning. Interest rates are high: the 10 year Treasury yield averaged 5.13% in October, its highest in our 12 month chart. A strong or weak jobs number can change what people expect from the Fed and move the whole market."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 74: What is a PMI (factory survey)?",
-  "text": "PMI stands for Purchasing Managers' Index. Every month, people who buy supplies for factories answer simple questions. Are you getting more orders? Are you hiring? Are prices going up? The answers become one number. Above 50 means most factories are growing. Below 50 means most are shrinking. Investors watch it because factories often slow down or speed up before the rest of the economy does. It is like checking the weather before a trip: it does not tell you everything, but it helps you get ready."
+  "title": "Lesson 75: What is competition?",
+  "text": "Competition is when two or more companies try to sell to the same customers. Today Amazon showed apps that do the same job as Microsoft Word and Excel, and Microsoft's stock fell. Why? Investors worry that some customers might switch, and that Microsoft might need to lower prices to keep them. Either one could mean less profit. But competition does not always win. Microsoft has millions of loyal users, and changing tools is a hassle for a company. A good question to ask about any company: who else sells this, and why do customers pick this one?"
  },
  {
   "kind": "coverage",
   "title": "What this covers",
-  "text": "Prices are Monday's closing prices (November 30). Data comes from Financial Modeling Prep for prices, analyst targets and company numbers, and from Alpha Vantage for the 10 year Treasury yield (monthly average, latest month October). Analyst targets are only shown for NVDA, TSM, AMD, GOOGL, AMZN, MSFT, META, LMT and GE. News comes from public reports. This is for learning only, not financial advice."
+  "text": "Prices are from the close on December 1, 2026. Analyst targets cover NVDA, TSM, AMD, GOOGL, AMZN, MSFT, META, LMT and GE. The 10 year Treasury chart shows monthly averages through October. News comes from public reports. This page is for learning only. It is not advice to buy or sell anything."
  }
 ]
