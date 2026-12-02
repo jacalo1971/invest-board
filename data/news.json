@@ -2,55 +2,67 @@
  {
   "date": "2026-12-01",
   "tickers": [
-   "AMD",
-   "GOOGL"
-  ],
-  "effect": "good",
-  "title": "Waymo picks AMD chips for its self-driving cars",
-  "summary": "Waymo, the robotaxi company owned by Alphabet, announced a partnership with AMD that will last several years. Waymo will use AMD processors in the computer that helps its cars see the road, plan a path and steer. AMD's stock jumped about 8% on the news.",
-  "why": "A big new customer can mean steady sales for years. It also shows that AMD chips are being used in more places than just data centers.",
-  "source": "The Motley Fool",
-  "url": "https://www.fool.com/investing/2026/12/01/amd-s-waymo-deal-is-a-bigger-than-it-looks/"
- },
- {
-  "date": "2026-12-01",
-  "tickers": [
-   "MSFT",
-   "AMZN"
+   "ALL"
   ],
   "effect": "watch",
-  "title": "Amazon launches apps that compete with Microsoft Office",
-  "summary": "At its AWS re:Invent conference, Amazon showed Quick Docs, Quick Sheets and Quick Slides. These AI tools do the same kind of work as Word, Excel and PowerPoint. Microsoft's stock slipped on Tuesday after the news.",
-  "why": "When a strong rival goes after a company's best product, investors worry about lost customers or lower prices. It can take years to know if the new product really wins users.",
-  "source": "GuruFocus",
-  "url": "https://www.gurufocus.com/news/9232891/microsoft-stocks-slip-177-as-amazon-takes-aim-at-office-with-ai-apps"
+  "title": "Warren Buffett dies at 96",
+  "summary": "Berkshire Hathaway announced that Warren Buffett, who led the company for decades, died peacefully on December 1. Greg Abel stays on as CEO, so the company's leadership does not change. Berkshire plans to honor him at its next annual meeting.",
+  "why": "Buffett is a hero to many investors because he showed how patience and buying good businesses can build wealth over time. His death is a moment to remember those lessons, not a signal to buy or sell.",
+  "source": "Business Standard",
+  "url": "https://www.business-standard.com/amp/world-news/buffett-dies-at-96-read-berkshire-s-full-statement-and-greg-abel-s-tribute-126120200130_1.html"
  },
  {
   "date": "2026-12-01",
   "tickers": [
+   "AVGO",
    "NVDA"
   ],
   "effect": "watch",
-  "title": "NVIDIA's CEO tells lawmakers the company followed export rules",
-  "summary": "Jensen Huang answered questions from two House committees in a private session. He said NVIDIA obeyed all export control laws and did not knowingly sell restricted chips that would end up in China. He is scheduled to speak at a public Senate hearing on Thursday.",
-  "why": "Export rules decide where NVIDIA is allowed to sell its best chips. Tighter rules could shrink its market, so investors pay close attention to these hearings.",
-  "source": "NBC News",
-  "url": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061"
+  "title": "Marvell posts record sales but slips after hours",
+  "summary": "Marvell, which designs chips for AI data centers, said sales hit about $3.16 billion last quarter, a record, mostly thanks to data center customers. It expects about $3.9 billion next quarter. Even so, its stock moved lower in trading after the market closed.",
+  "why": "Marvell competes with Broadcom in custom AI chips. How investors react to its report gives a hint about how picky they are being with chip stocks before Broadcom reports on December 9.",
+  "source": "Marvell Technology (company release)",
+  "url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction"
  },
  {
   "date": "2026-12-01",
   "tickers": [
-   "NVDA",
    "AMD",
+   "NVDA",
    "AVGO",
-   "VRT",
    "TSM"
   ],
   "effect": "good",
-  "title": "Chip stocks bounce after a rough November",
-  "summary": "AI chip stocks led the market higher on the first trading day of December. NVIDIA, AMD and Broadcom all gained, and so did Vertiv, which makes power and cooling gear for data centers. The bounce came after a weak November for many AI stocks.",
-  "why": "Stocks that fell a lot often bounce hard on good days. That shows how jumpy these stocks are, which is why they get high risk scores on this page.",
-  "source": "TradingView (Benzinga)",
-  "url": "https://www.tradingview.com/news/benzinga:5fa40f646094b:0-what-s-going-on-with-nvidia-amd-broadcom-stocks-tuesday/"
+  "title": "Chip stocks lead a third straight up day",
+  "summary": "AI chip stocks bounced hard on the first trading day of December after a rough November. AMD closed up 8.4% at $463.70, helped by a new deal with Waymo, while NVIDIA and Broadcom also rose. The S&P 500 gained for a third day in a row.",
+  "why": "After a big drop, prices sometimes bounce quickly. A bounce is good news, but it takes more than a few days to know if the fall is really over.",
+  "source": "24/7 Wall St.",
+  "url": "https://247wallst.com/investing/2026/12/01/amd-had-a-negative-november-but-its-up-8-today-can-the-buyers-get-amd-stock-to-600-this-year/"
+ },
+ {
+  "date": "2026-12-02",
+  "tickers": [
+   "MSFT",
+   "AMZN",
+   "GOOGL"
+  ],
+  "effect": "watch",
+  "title": "Salesforce and Snowflake report tonight",
+  "summary": "Two big business software companies, Salesforce and Snowflake, share their quarterly results after the market closes today. Investors want to see if customers are paying more for AI tools.",
+  "why": "If businesses are spending more on AI software, that is a good sign for cloud companies like Microsoft, Amazon and Alphabet, which sell the computing power behind it.",
+  "source": "Stock Titan",
+  "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-november-30-2026"
+ },
+ {
+  "date": "2026-11-30",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "watch",
+  "title": "November jobs report arrives Friday",
+  "summary": "The government's monthly jobs report for November comes out Friday morning, December 4. It shows how many jobs were added and how fast pay is growing.",
+  "why": "Jobs data shapes what the Federal Reserve does with interest rates. Rates affect how much people pay to borrow, and they often move the whole stock market.",
+  "source": "Regards of Wall Street",
+  "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-november-30-2026"
  }
 ]

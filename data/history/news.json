@@ -2752,5 +2752,71 @@
   "why": "Stocks that fell a lot often bounce hard on good days. That shows how jumpy these stocks are, which is why they get high risk scores on this page.",
   "source": "TradingView (Benzinga)",
   "url": "https://www.tradingview.com/news/benzinga:5fa40f646094b:0-what-s-going-on-with-nvidia-amd-broadcom-stocks-tuesday/"
+ },
+ {
+  "date": "2026-12-01",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "watch",
+  "title": "Warren Buffett dies at 96",
+  "summary": "Berkshire Hathaway announced that Warren Buffett, who led the company for decades, died peacefully on December 1. Greg Abel stays on as CEO, so the company's leadership does not change. Berkshire plans to honor him at its next annual meeting.",
+  "why": "Buffett is a hero to many investors because he showed how patience and buying good businesses can build wealth over time. His death is a moment to remember those lessons, not a signal to buy or sell.",
+  "source": "Business Standard",
+  "url": "https://www.business-standard.com/amp/world-news/buffett-dies-at-96-read-berkshire-s-full-statement-and-greg-abel-s-tribute-126120200130_1.html"
+ },
+ {
+  "date": "2026-12-01",
+  "tickers": [
+   "AVGO",
+   "NVDA"
+  ],
+  "effect": "watch",
+  "title": "Marvell posts record sales but slips after hours",
+  "summary": "Marvell, which designs chips for AI data centers, said sales hit about $3.16 billion last quarter, a record, mostly thanks to data center customers. It expects about $3.9 billion next quarter. Even so, its stock moved lower in trading after the market closed.",
+  "why": "Marvell competes with Broadcom in custom AI chips. How investors react to its report gives a hint about how picky they are being with chip stocks before Broadcom reports on December 9.",
+  "source": "Marvell Technology (company release)",
+  "url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction"
+ },
+ {
+  "date": "2026-12-01",
+  "tickers": [
+   "AMD",
+   "NVDA",
+   "AVGO",
+   "TSM"
+  ],
+  "effect": "good",
+  "title": "Chip stocks lead a third straight up day",
+  "summary": "AI chip stocks bounced hard on the first trading day of December after a rough November. AMD closed up 8.4% at $463.70, helped by a new deal with Waymo, while NVIDIA and Broadcom also rose. The S&P 500 gained for a third day in a row.",
+  "why": "After a big drop, prices sometimes bounce quickly. A bounce is good news, but it takes more than a few days to know if the fall is really over.",
+  "source": "24/7 Wall St.",
+  "url": "https://247wallst.com/investing/2026/12/01/amd-had-a-negative-november-but-its-up-8-today-can-the-buyers-get-amd-stock-to-600-this-year/"
+ },
+ {
+  "date": "2026-12-02",
+  "tickers": [
+   "MSFT",
+   "AMZN",
+   "GOOGL"
+  ],
+  "effect": "watch",
+  "title": "Salesforce and Snowflake report tonight",
+  "summary": "Two big business software companies, Salesforce and Snowflake, share their quarterly results after the market closes today. Investors want to see if customers are paying more for AI tools.",
+  "why": "If businesses are spending more on AI software, that is a good sign for cloud companies like Microsoft, Amazon and Alphabet, which sell the computing power behind it.",
+  "source": "Stock Titan",
+  "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-november-30-2026"
+ },
+ {
+  "date": "2026-11-30",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "watch",
+  "title": "November jobs report arrives Friday",
+  "summary": "The government's monthly jobs report for November comes out Friday morning, December 4. It shows how many jobs were added and how fast pay is growing.",
+  "why": "Jobs data shapes what the Federal Reserve does with interest rates. Rates affect how much people pay to borrow, and they often move the whole stock market.",
+  "source": "Regards of Wall Street",
+  "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-november-30-2026"
  }
 ]
