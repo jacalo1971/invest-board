@@ -1,32 +1,32 @@
 [
  {
   "kind": "takeaway",
-  "title": "Can the chip bounce keep going?",
-  "text": "Yesterday stocks rose for a third day in a row. The S&P 500 fund (SPY) gained about 0.8% and the Nasdaq 100 fund (QQQ) about 1.8%, led by chip makers like AMD (up 8.4%), Vertiv (up 7.9%) and Broadcom (up 5.4%). At the open today, watch two things. First, whether chip stocks hold their gains after Marvell, another AI chip company, reported results last night and its stock slipped in after-hours trading. Second, how the market reacts to the news that Warren Buffett, maybe the most famous investor ever, has died at 96."
+  "title": "A quiet close with a big swap inside",
+  "text": "On the surface today looked calm. The S&P 500 fund (SPY) ended almost flat and the Nasdaq 100 fund (QQQ) slipped about 0.6%, ending a three day winning streak. Underneath, money moved around. NVIDIA fell 3.0% and Alphabet fell 2.8%, while Eli Lilly rose 2.5% and Lockheed Martin rose 1.2%. On Nasdaq, health care, industrial and utility stocks led, and communication stocks (like Google) lagged. When investors sell one group and buy another on the same day, the index can stay still even though a lot is happening."
  },
  {
   "kind": "alert",
-  "title": "Warren Buffett has died",
-  "text": "Berkshire Hathaway said its longtime leader died on December 1 at age 96. Greg Abel already runs the company, so nothing changes in who is in charge. Buffett is famous for buying good businesses and holding them for decades. His passing is sad news, but it is not, by itself, a reason for the whole market to move."
+  "title": "NVIDIA asked to help in a chip smuggling probe",
+  "text": "News reports say the U.S. Justice Department sent NVIDIA subpoenas, which are legal orders to hand over information. Officials said NVIDIA is a witness, not the company under investigation, and that it is cooperating. The probe is about AI chips that may have been sent to China against the rules. The stock still fell 3.0% to about $151.72, about 38% below its 52 week high. Uncertain legal news often weighs on a stock until the facts are clear."
  },
  {
   "kind": "alert",
-  "title": "Marvell beats, but the bar was high",
-  "text": "Marvell makes custom AI chips, much like Broadcom. It reported record sales of about $3.16 billion, up 52% from a year ago, and expects even more next quarter. Its stock still dipped after hours. When a stock has already risen on big hopes, good results may not be enough. Broadcom reports its own results next week, on December 9."
+  "title": "Hiring slowed a bit in November",
+  "text": "The payroll company ADP said private businesses added 76,000 jobs in November, a little under the 80,000 economists expected, and it lowered October's number to 67,000. Most new jobs were in education and health care. The official government jobs report comes Friday, and the Federal Reserve meets next week. Slower hiring can make the Fed more willing to cut interest rates, which many investors would welcome."
  },
  {
   "kind": "alert",
-  "title": "Salesforce reports tonight, jobs data Friday",
-  "text": "Salesforce and Snowflake share results after the close today. They will show whether businesses are really paying for AI software, which matters for Microsoft, Amazon and Alphabet too. On Friday the November jobs report comes out. The 10 year Treasury yield averaged 4.97% in November, still high, so a surprise in jobs could move rates and stocks."
+  "title": "Salesforce shows businesses still pay for AI software",
+  "text": "Salesforce reported record quarterly sales of about $11.6 billion, up 13% from a year ago, and its signed future business grew 14%. Its outlook for next quarter is $12.14 to $12.29 billion. This matters for Microsoft, Amazon and Alphabet, because they also sell AI and cloud tools to companies. Broadcom reports its results next week, on December 9."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 76: What does buy and hold mean?",
-  "text": "Buy and hold means you buy shares of a good company or fund and keep them for many years, even when the price drops for a while. Warren Buffett made this idea famous. He once said his favorite holding period is forever. Why does it work? Over long periods, strong businesses tend to grow their profits, and the stock price usually follows. Holding also means fewer fees, fewer taxes and fewer chances to panic at the wrong moment. The hard part is patience: our list shows Vertiv about 47% below its high, and a buy and hold investor has to sit through drops like that."
+  "title": "Lesson 77: What is headline risk?",
+  "text": "Headline risk is the chance that a stock moves because of news headlines, even before anyone knows the full story. Today is a good example. NVIDIA fell 3% after reports about government subpoenas, even though officials said the company is only a witness. Headlines can be scary, incomplete or later corrected. A helpful habit is to ask three questions: Does this news change how much money the company will make? Is it a one day story or a long problem? What do the official sources say? Long term investors try not to react to every headline, but they do watch whether a story keeps growing."
  },
  {
   "kind": "coverage",
   "title": "What this update covers",
-  "text": "Prices are from yesterday's close (December 1) for 17 stocks and funds. Analyst targets cover NVIDIA, TSMC, AMD, Alphabet, Amazon, Microsoft, Meta, Lockheed Martin and GE Aerospace. The 10 year Treasury chart uses monthly averages through November. Sector moves are for Nasdaq stocks. This is for learning only, not advice to buy or sell."
+  "text": "Prices are from today's close (December 2) for 17 stocks and funds. Analyst targets cover NVIDIA, TSMC, AMD, Alphabet, Amazon, Microsoft, Meta, Lockheed Martin and GE Aerospace. The 10 year Treasury chart uses monthly averages through November (4.97% last month). Sector moves are for Nasdaq stocks. This is for learning only, not advice to buy or sell."
  }
 ]

@@ -3772,5 +3772,107 @@
   "symbol": "ISRG",
   "price": 416.49,
   "risk_score": 5.7
+ },
+ {
+  "date": "2026-12-02",
+  "symbol": "SPY",
+  "price": 738.82,
+  "risk_score": 2.3
+ },
+ {
+  "date": "2026-12-02",
+  "symbol": "QQQ",
+  "price": 666.26,
+  "risk_score": 3.1
+ },
+ {
+  "date": "2026-12-02",
+  "symbol": "SCHD",
+  "price": 35.605,
+  "risk_score": 1.7
+ },
+ {
+  "date": "2026-12-02",
+  "symbol": "NVDA",
+  "price": 151.72,
+  "risk_score": 6.5
+ },
+ {
+  "date": "2026-12-02",
+  "symbol": "AVGO",
+  "price": 340.36,
+  "risk_score": 5.8
+ },
+ {
+  "date": "2026-12-02",
+  "symbol": "TSM",
+  "price": 370.73,
+  "risk_score": 4.9
+ },
+ {
+  "date": "2026-12-02",
+  "symbol": "VRT",
+  "price": 203.05,
+  "risk_score": 8.0
+ },
+ {
+  "date": "2026-12-02",
+  "symbol": "AMD",
+  "price": 457.75,
+  "risk_score": 7.7
+ },
+ {
+  "date": "2026-12-02",
+  "symbol": "GOOGL",
+  "price": 291.63,
+  "risk_score": 4.5
+ },
+ {
+  "date": "2026-12-02",
+  "symbol": "AMZN",
+  "price": 262.47,
+  "risk_score": 4.4
+ },
+ {
+  "date": "2026-12-02",
+  "symbol": "MSFT",
+  "price": 476.54,
+  "risk_score": 4.0
+ },
+ {
+  "date": "2026-12-02",
+  "symbol": "META",
+  "price": 646.3,
+  "risk_score": 4.3
+ },
+ {
+  "date": "2026-12-02",
+  "symbol": "RKLB",
+  "price": 58.56,
+  "risk_score": 9.8
+ },
+ {
+  "date": "2026-12-02",
+  "symbol": "LMT",
+  "price": 606.74,
+  "risk_score": 2.9
+ },
+ {
+  "date": "2026-12-02",
+  "symbol": "GE",
+  "price": 338.09,
+  "risk_score": 4.8
+ },
+ {
+  "date": "2026-12-02",
+  "symbol": "LLY",
+  "price": 1411.94,
+  "risk_score": 3.2
+ },
+ {
+  "date": "2026-12-02",
+  "symbol": "ISRG",
+  "price": 420.49,
+  "risk_score": 5.7
  }
 ]

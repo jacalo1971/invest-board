@@ -2818,5 +2818,58 @@
   "why": "Jobs data shapes what the Federal Reserve does with interest rates. Rates affect how much people pay to borrow, and they often move the whole stock market.",
   "source": "Regards of Wall Street",
   "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-november-30-2026"
+ },
+ {
+  "date": "2026-12-02",
+  "tickers": [
+   "NVDA"
+  ],
+  "effect": "bad",
+  "title": "NVIDIA receives subpoenas in a chip smuggling probe",
+  "summary": "Several news outlets reported that the U.S. Justice Department sent NVIDIA legal requests for information in an investigation into AI chips that may have been smuggled to China. Officials said NVIDIA is a witness, not a target, and that the company is cooperating. Two senators also asked questions about how the company reports some sales.",
+  "why": "Even when a company is not accused of anything, legal news can make investors nervous. NVIDIA is one of the biggest companies in the market, so its moves also pull on funds like QQQ and SPY.",
+  "source": "ABC News",
+  "url": "https://abcnews.com/Politics/nvidia-subpoenaed-justice-department-part-investigation-alleged-china/story?id=138602407"
+ },
+ {
+  "date": "2026-12-02",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "watch",
+  "title": "Private employers added 76,000 jobs in November",
+  "summary": "ADP, a company that runs paychecks for many businesses, said private employers added 76,000 jobs in November. That was slightly below what economists expected, and October's number was lowered to 67,000. Education and health care added the most jobs.",
+  "why": "Jobs data helps the Federal Reserve decide on interest rates. The official government report comes Friday, and the Fed meets next week, so investors are watching closely.",
+  "source": "Quartz",
+  "url": "https://qz.com/adp-private-employers-76000-jobs-november-120226"
+ },
+ {
+  "date": "2026-12-02",
+  "tickers": [
+   "MSFT",
+   "AMZN",
+   "GOOGL"
+  ],
+  "effect": "good",
+  "title": "Salesforce reports record quarterly sales",
+  "summary": "Salesforce, which sells business software, said sales reached about $11.6 billion last quarter, 13% more than a year ago. Its signed contracts for the coming year grew 14%. It expects $12.14 to $12.29 billion in sales next quarter.",
+  "why": "Salesforce is a big customer and partner of cloud companies. Strong results suggest businesses are still spending on software and AI, which is good news for Microsoft, Amazon and Alphabet's cloud businesses.",
+  "source": "Salesforce (company release)",
+  "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/"
+ },
+ {
+  "date": "2026-12-02",
+  "tickers": [
+   "ALL",
+   "LLY",
+   "LMT",
+   "GOOGL"
+  ],
+  "effect": "watch",
+  "title": "Nasdaq ends its winning streak as money moves to health care",
+  "summary": "The Nasdaq slipped and ended a three day rally as NVIDIA and Alphabet fell, while the Dow rose. Investors moved money into health care and other steadier stocks. Eli Lilly gained about 2.5% on the day.",
+  "why": "This shows sector rotation in action: the overall market can look calm while some groups rise and others fall. Owning different kinds of companies can smooth out days like this.",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
  }
 ]
