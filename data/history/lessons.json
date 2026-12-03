@@ -388,5 +388,10 @@
   "date": "2026-12-03",
   "title": "Lesson 78: What are export controls?",
   "text": "Export controls are government rules about what a company may sell to other countries. The United States limits sales of its most powerful AI chips to some countries, including China, for national security reasons. For a company like NVIDIA, these rules matter because they decide which customers it is allowed to sell to. If the rules get stricter, the company may lose some sales. If they get looser, it may gain some. That is why news from Washington can move a chip stock even when nothing changed inside the company itself."
+ },
+ {
+  "date": "2026-12-03",
+  "title": "Lesson 79: What is investor sentiment?",
+  "text": "Investor sentiment is the mood of the people buying and selling stocks. When people feel hopeful, they buy and prices tend to rise. When they feel worried, they sell and prices tend to fall. Today is a good example. Nothing changed inside Meta or Microsoft in one day, but worry about a future risk pushed their prices down. Meanwhile hope about AI sales lifted AMD. Mood can change fast, but a company's real business usually changes slowly. That is why long term investors try to look past one day of feelings and focus on how the business is doing."
  }
 ]

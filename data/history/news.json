@@ -2919,5 +2919,56 @@
   "why": "These reports show whether the job market and the economy are holding up. That affects what the Federal Reserve may do with interest rates, which moves the whole market.",
   "source": "XTB",
   "url": "https://www.xtb.com/en/market-analysis/economic-calendar-services-data-from-europe-and-the-u-s-in-the-spotlight"
+ },
+ {
+  "date": "2026-12-03",
+  "tickers": [
+   "NVDA"
+  ],
+  "effect": "watch",
+  "title": "NVIDIA's CEO tells senators the company did not break export rules",
+  "summary": "Jensen Huang testified in public to the Senate Banking Committee about limits on selling advanced AI chips to China. Asked if NVIDIA broke export control laws, he said no, and he described new steps such as a compliance chief and a board committee on export rules. Senators from both parties pushed back with tough questions.",
+  "why": "Export rules decide who NVIDIA is allowed to sell to. When lawmakers stay doubtful, the chance of new rules or penalties stays open, and that uncertainty can keep the stock bouncing around.",
+  "source": "CBS News",
+  "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
+ },
+ {
+  "date": "2026-12-03",
+  "tickers": [
+   "AMD",
+   "NVDA"
+  ],
+  "effect": "good",
+  "title": "AMD shares jump while NVIDIA slips",
+  "summary": "AMD rose about 7% on Thursday, one of the best moves among big chip companies. Reports linked the gain to an upbeat view of AMD's future AI chip sales and to investors shifting money toward other chip makers while NVIDIA was in the spotlight.",
+  "why": "Companies in the same industry do not always move together. News about one company can send investors to its competitors, which is why owning more than one stock in a group can smooth things out.",
+  "source": "Invezz",
+  "url": "https://invezz.com/ie/news/2026/12/03/why-amd-and-intel-stocks-are-rising-today/"
+ },
+ {
+  "date": "2026-12-03",
+  "tickers": [
+   "META",
+   "MSFT",
+   "AMZN"
+  ],
+  "effect": "bad",
+  "title": "Big tech stocks slide on worries about future code breaking computers",
+  "summary": "Meta, Microsoft and Amazon closed lower on Thursday. Reports tied the drop to concern that new kinds of computing could someday weaken the encryption that protects data online. A U.S. security agency said the threat is not immediate.",
+  "why": "Stock prices react to fears about the future, not only to what is happening now. When the fear fades, prices can recover, so a one day drop does not always mean something is wrong with the business.",
+  "source": "Invezz",
+  "url": "https://invezz.com/news/2026/12/03/why-are-meta-microsoft-alphabet-and-amazon-stocks-falling/"
+ },
+ {
+  "date": "2026-12-03",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "watch",
+  "title": "Weekly jobless claims fall to the lowest level since 1969",
+  "summary": "The Labor Department said about 181,000 people filed new claims for unemployment help in the week ended November 28. That was the lowest weekly number in decades.",
+  "why": "Few claims mean few layoffs, which is good for the economy. But a very strong job market can make the Federal Reserve wait longer to lower interest rates, and higher rates can weigh on stock prices.",
+  "source": "Zacks",
+  "url": "https://www.zacks.com/stock/news/3039461/new-jobless-claims-fall-to-1969-levels-huang-back-on-the-hill"
  }
 ]
