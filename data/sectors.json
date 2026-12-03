@@ -5,7 +5,7 @@
  },
  {
   "sector": "Industrials",
-  "change_pct": 2.18
+  "change_pct": 2.19
  },
  {
   "sector": "Healthcare",
@@ -17,7 +17,7 @@
  },
  {
   "sector": "Consumer Defensive",
-  "change_pct": 0.59
+  "change_pct": 0.6
  },
  {
   "sector": "Technology",
@@ -25,7 +25,7 @@
  },
  {
   "sector": "Consumer Cyclical",
-  "change_pct": -0.06
+  "change_pct": -0.05
  },
  {
   "sector": "Basic Materials",

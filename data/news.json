@@ -1,55 +1,50 @@
 [
  {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "tickers": [
    "NVDA"
   ],
-  "effect": "bad",
-  "title": "NVIDIA receives subpoenas in a chip smuggling probe",
-  "summary": "Several news outlets reported that the U.S. Justice Department sent NVIDIA legal requests for information in an investigation into AI chips that may have been smuggled to China. Officials said NVIDIA is a witness, not a target, and that the company is cooperating. Two senators also asked questions about how the company reports some sales.",
-  "why": "Even when a company is not accused of anything, legal news can make investors nervous. NVIDIA is one of the biggest companies in the market, so its moves also pull on funds like QQQ and SPY.",
-  "source": "ABC News",
-  "url": "https://abcnews.com/Politics/nvidia-subpoenaed-justice-department-part-investigation-alleged-china/story?id=138602407"
+  "effect": "watch",
+  "title": "NVIDIA's CEO faces Senate questions on chip exports",
+  "summary": "Jensen Huang is scheduled to testify before the Senate Banking Committee on Thursday morning. The hearing is about U.S. export controls on advanced AI chips, and he is the only witness. Senators are expected to ask whether rules on selling chips to China were followed.",
+  "why": "Export rules decide which customers NVIDIA may sell to. Tough questions or talk of stricter rules can push the stock around while the hearing is live.",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
  },
  {
   "date": "2026-12-02",
+  "tickers": [
+   "MSFT"
+  ],
+  "effect": "watch",
+  "title": "Salesforce stock slides on a soft outlook",
+  "summary": "Salesforce reported results for last quarter that beat Wall Street estimates. But its forecast for the current quarter came in below expectations, and the shares fell about 10% in early trading Thursday. The stock was already down more than 25% this year on worries about AI changing the software business.",
+  "why": "Salesforce is a large business software company. Its forecast gives clues about how much companies plan to spend on software and AI tools, which also matters for Microsoft.",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
+ },
+ {
+  "date": "2026-12-03",
   "tickers": [
    "ALL"
   ],
   "effect": "watch",
-  "title": "Private employers added 76,000 jobs in November",
-  "summary": "ADP, a company that runs paychecks for many businesses, said private employers added 76,000 jobs in November. That was slightly below what economists expected, and October's number was lowered to 67,000. Education and health care added the most jobs.",
-  "why": "Jobs data helps the Federal Reserve decide on interest rates. The official government report comes Friday, and the Fed meets next week, so investors are watching closely.",
-  "source": "Quartz",
-  "url": "https://qz.com/adp-private-employers-76000-jobs-november-120226"
+  "title": "Stock futures point lower before the open",
+  "summary": "Futures for the Dow, the S&P 500 and the Nasdaq 100 were down early Thursday. Traders were waiting for the NVIDIA hearing and reacting to the Salesforce forecast. Some chip makers and quantum computing stocks were rising before the bell.",
+  "why": "Futures are early bets on how the market will open. They can change a lot before 9:30 a.m., so they are a hint, not a promise.",
+  "source": "Benzinga",
+  "url": "https://www.benzinga.com/markets/equities/26/12/63820994/stock-market-today-dow-sp-500-futures-decline-as-scott-bessent-touts-unequivocal-success-in-irans-operation-economic-outcast-crm-snow-mstr-in-focus"
  },
  {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "tickers": [
-   "MSFT",
-   "AMZN",
-   "GOOGL"
-  ],
-  "effect": "good",
-  "title": "Salesforce reports record quarterly sales",
-  "summary": "Salesforce, which sells business software, said sales reached about $11.6 billion last quarter, 13% more than a year ago. Its signed contracts for the coming year grew 14%. It expects $12.14 to $12.29 billion in sales next quarter.",
-  "why": "Salesforce is a big customer and partner of cloud companies. Strong results suggest businesses are still spending on software and AI, which is good news for Microsoft, Amazon and Alphabet's cloud businesses.",
-  "source": "Salesforce (company release)",
-  "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/"
- },
- {
-  "date": "2026-12-02",
-  "tickers": [
-   "ALL",
-   "LLY",
-   "LMT",
-   "GOOGL"
+   "ALL"
   ],
   "effect": "watch",
-  "title": "Nasdaq ends its winning streak as money moves to health care",
-  "summary": "The Nasdaq slipped and ended a three day rally as NVIDIA and Alphabet fell, while the Dow rose. Investors moved money into health care and other steadier stocks. Eli Lilly gained about 2.5% on the day.",
-  "why": "This shows sector rotation in action: the overall market can look calm while some groups rise and others fall. Owning different kinds of companies can smooth out days like this.",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
+  "title": "Weekly jobless claims and services data due today",
+  "summary": "The government releases its weekly count of new unemployment claims at 8:30 a.m. Eastern. Last week's number was 189,000. A survey of service businesses, called ISM services, also comes out today.",
+  "why": "These reports show whether the job market and the economy are holding up. That affects what the Federal Reserve may do with interest rates, which moves the whole market.",
+  "source": "XTB",
+  "url": "https://www.xtb.com/en/market-analysis/economic-calendar-services-data-from-europe-and-the-u-s-in-the-spotlight"
  }
 ]

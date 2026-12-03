@@ -1,32 +1,32 @@
 [
  {
   "kind": "takeaway",
-  "title": "A quiet close with a big swap inside",
-  "text": "On the surface today looked calm. The S&P 500 fund (SPY) ended almost flat and the Nasdaq 100 fund (QQQ) slipped about 0.6%, ending a three day winning streak. Underneath, money moved around. NVIDIA fell 3.0% and Alphabet fell 2.8%, while Eli Lilly rose 2.5% and Lockheed Martin rose 1.2%. On Nasdaq, health care, industrial and utility stocks led, and communication stocks (like Google) lagged. When investors sell one group and buy another on the same day, the index can stay still even though a lot is happening."
+  "title": "What to watch at today's open",
+  "text": "Stock futures, which are early bets on where the market will open, pointed lower this morning. All eyes are on NVIDIA. Its CEO, Jensen Huang, speaks to a Senate committee at 10 a.m. Eastern about rules that limit AI chip sales to China. NVIDIA closed yesterday at $151.72, down 3.0%, and sits about 38% below its 52 week high. Other chip makers were rising before the bell, so the AI supplier group may not all move the same way today. Also watch the weekly jobless claims report at 8:30 a.m., which shows how many people newly asked for unemployment help."
  },
  {
   "kind": "alert",
-  "title": "NVIDIA asked to help in a chip smuggling probe",
-  "text": "News reports say the U.S. Justice Department sent NVIDIA subpoenas, which are legal orders to hand over information. Officials said NVIDIA is a witness, not the company under investigation, and that it is cooperating. The probe is about AI chips that may have been sent to China against the rules. The stock still fell 3.0% to about $151.72, about 38% below its 52 week high. Uncertain legal news often weighs on a stock until the facts are clear."
+  "title": "NVIDIA's CEO testifies to senators today",
+  "text": "The Senate Banking Committee will ask Jensen Huang about export controls and whether rules on selling top chips to China were followed. He is the only witness. The stock already fell 3.0% yesterday on worries that the hearing could lead to tighter rules. Stocks can swing a lot while a hearing is happening, because every answer is new information. A calm hearing could ease worries; tough questions could add pressure."
  },
  {
   "kind": "alert",
-  "title": "Hiring slowed a bit in November",
-  "text": "The payroll company ADP said private businesses added 76,000 jobs in November, a little under the 80,000 economists expected, and it lowered October's number to 67,000. Most new jobs were in education and health care. The official government jobs report comes Friday, and the Federal Reserve meets next week. Slower hiring can make the Fed more willing to cut interest rates, which many investors would welcome."
+  "title": "Salesforce drops on a weak forecast",
+  "text": "Salesforce beat expectations for last quarter, but its forecast for the current quarter came in below what analysts hoped. Its shares were down about 10% before the open. Salesforce is not on our list, but it sells business software, like Microsoft does. When a big software company sounds less sure about the next few months, investors often check whether other software and cloud companies could feel the same slowdown."
  },
  {
   "kind": "alert",
-  "title": "Salesforce shows businesses still pay for AI software",
-  "text": "Salesforce reported record quarterly sales of about $11.6 billion, up 13% from a year ago, and its signed future business grew 14%. Its outlook for next quarter is $12.14 to $12.29 billion. This matters for Microsoft, Amazon and Alphabet, because they also sell AI and cloud tools to companies. Broadcom reports its results next week, on December 9."
+  "title": "Health care and industrials led yesterday",
+  "text": "On Nasdaq yesterday, utilities rose about 2.4%, industrials about 2.2% and health care about 1.8%, while communication stocks fell about 1.5%. Eli Lilly gained 2.6% and is now only about 4% below its 52 week high. Lockheed Martin rose 1.2%. Money moving from fast growing tech toward steadier groups is something to keep watching today."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 77: What is headline risk?",
-  "text": "Headline risk is the chance that a stock moves because of news headlines, even before anyone knows the full story. Today is a good example. NVIDIA fell 3% after reports about government subpoenas, even though officials said the company is only a witness. Headlines can be scary, incomplete or later corrected. A helpful habit is to ask three questions: Does this news change how much money the company will make? Is it a one day story or a long problem? What do the official sources say? Long term investors try not to react to every headline, but they do watch whether a story keeps growing."
+  "title": "Lesson 78: What are export controls?",
+  "text": "Export controls are government rules about what a company may sell to other countries. The United States limits sales of its most powerful AI chips to some countries, including China, for national security reasons. For a company like NVIDIA, these rules matter because they decide which customers it is allowed to sell to. If the rules get stricter, the company may lose some sales. If they get looser, it may gain some. That is why news from Washington can move a chip stock even when nothing changed inside the company itself."
  },
  {
   "kind": "coverage",
   "title": "What this update covers",
-  "text": "Prices are from today's close (December 2) for 17 stocks and funds. Analyst targets cover NVIDIA, TSMC, AMD, Alphabet, Amazon, Microsoft, Meta, Lockheed Martin and GE Aerospace. The 10 year Treasury chart uses monthly averages through November (4.97% last month). Sector moves are for Nasdaq stocks. This is for learning only, not advice to buy or sell."
+  "text": "Prices are from yesterday's close (December 2, 2026) for 17 stocks and funds. Analyst targets and company numbers are shown for NVIDIA, TSMC, AMD, Alphabet, Amazon, Microsoft, Meta, Lockheed Martin and GE Aerospace. Sector moves are Nasdaq averages for December 2. The 10 year Treasury chart shows monthly averages through November 2026. News comes from public reports checked this morning. This is information for learning, not advice to buy or sell anything."
  }
 ]
