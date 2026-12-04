@@ -3878,7 +3878,7 @@
  {
   "date": "2026-12-03",
   "symbol": "SPY",
-  "price": 739.07,
+  "price": 739.18,
   "risk_score": 2.3
  },
  {
@@ -3890,7 +3890,7 @@
  {
   "date": "2026-12-03",
   "symbol": "SCHD",
-  "price": 35.575,
+  "price": 35.59,
   "risk_score": 1.7
  },
  {
@@ -3908,7 +3908,7 @@
  {
   "date": "2026-12-03",
   "symbol": "TSM",
-  "price": 375.87,
+  "price": 376.05,
   "risk_score": 4.9
  },
  {
@@ -3962,7 +3962,7 @@
  {
   "date": "2026-12-03",
   "symbol": "GE",
-  "price": 339.5,
+  "price": 339.54,
   "risk_score": 4.8
  },
  {

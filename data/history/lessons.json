@@ -393,5 +393,10 @@
   "date": "2026-12-03",
   "title": "Lesson 79: What is investor sentiment?",
   "text": "Investor sentiment is the mood of the people buying and selling stocks. When people feel hopeful, they buy and prices tend to rise. When they feel worried, they sell and prices tend to fall. Today is a good example. Nothing changed inside Meta or Microsoft in one day, but worry about a future risk pushed their prices down. Meanwhile hope about AI sales lifted AMD. Mood can change fast, but a company's real business usually changes slowly. That is why long term investors try to look past one day of feelings and focus on how the business is doing."
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Lesson 80: How can a private company move public stocks?",
+  "text": "A public company sells shares on the stock market, so anyone can buy a piece of it. A private company does not, so regular investors cannot buy its shares. OpenAI is private. Even so, news about it can move many public stocks. Why? Because companies are connected. OpenAI is a giant customer for chip makers like NVIDIA and AMD, and for cloud companies like Microsoft. When a big customer might spend less, its suppliers can sell less too. So when you study a company, it helps to ask: who are its biggest customers, and how healthy are they?"
  }
 ]

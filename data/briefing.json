@@ -1,37 +1,32 @@
 [
  {
   "kind": "takeaway",
-  "title": "How the day closed",
-  "text": "It was a calm day for the whole market but a busy day inside it. The S&P 500 fund SPY ended almost flat (+0.03%), while the Nasdaq 100 fund QQQ rose 0.89%. The big story was a split among chip makers: AMD jumped 7.1% to $490.43, while NVIDIA slipped 0.8% to $150.57 on the day its CEO answered questions from senators. Some of the biggest tech companies went the other way: Meta fell 2.9%, Microsoft 2.0% and Amazon 1.4%. Same industry, very different days."
+  "title": "What to watch at the open",
+  "text": "Friday could start rough for tech. Before the open, Nasdaq 100 futures were down more than 2% after a report that OpenAI's sales are running behind its own plan. Chip makers were hit hardest in early trading, including AMD, which jumped 7.1% to $490.43 on Thursday. At 8:30 a.m. the November jobs report comes out, and next week the Fed is expected to raise interest rates. Thursday's close was calm: SPY ended at $739.18 (+0.04%) and QQQ at $672.16 (+0.89%). Futures are only a hint, so the real open can look different."
  },
  {
   "kind": "alert",
-  "title": "AMD jumps 7% as NVIDIA slips",
-  "text": "AMD had one of its best days in weeks. News reports linked the jump to hope about AMD's future sales of AI data center chips, and to some investors moving money from NVIDIA to other chip makers during the hearing. AMD is now about 26% below its 52 week high. A big one day jump can partly reverse, so it helps to watch whether the gain holds over the next few days."
+  "title": "OpenAI news hits AI chip stocks",
+  "text": "The Wall Street Journal reported that OpenAI's yearly sales pace is about 20% below its goal for this quarter. OpenAI is one of the biggest buyers of AI chips and cloud computing. That is why AMD, Broadcom and other chip makers fell before the open, even though the news is about a different company. AMD has a high risk score (7.7 out of 10), so big swings in both directions are normal for it."
  },
  {
   "kind": "alert",
-  "title": "Huang tells senators NVIDIA did not break export laws",
-  "text": "NVIDIA's CEO, Jensen Huang, testified to the Senate Banking Committee about rules that limit selling top AI chips to China. When asked if NVIDIA broke those rules, he said no. He also said the company added a new compliance chief, which is the person in charge of following the rules, plus a board group focused on export rules. Senators from both parties sounded doubtful, so this story may keep moving the stock."
+  "title": "Jobs report at 8:30 a.m.",
+  "text": "Economists expect about 86,000 to 90,000 new jobs in November and an unemployment rate of 4.1%. A much stronger number could make investors expect more rate hikes. A much weaker number could raise worries about the economy. Either surprise can make prices jump around in the first minutes of trading."
  },
  {
   "kind": "alert",
-  "title": "Big tech stocks fall on security worries",
-  "text": "Meta, Microsoft and Amazon all closed lower. Reports pointed to worries about new kinds of computers that might one day crack the codes that keep data safe online. That threat is not here today, but fear about the future can move prices right now. Alphabet ended about flat."
- },
- {
-  "kind": "alert",
-  "title": "Fewer people asked for unemployment help",
-  "text": "The weekly jobless claims report showed about 181,000 new claims, the lowest level since 1969. Few new claims means few people are losing their jobs, which is a sign of a strong economy. A very strong job market can also make the Federal Reserve slower to cut interest rates."
+  "title": "Fed meeting next week",
+  "text": "The Federal Reserve meets on December 8 and 9, and most traders expect a quarter point rate increase. The 10 year Treasury yield averaged 4.97% in November, close to its highest level of the past year. Higher rates tend to weigh more on fast growing tech stocks than on steadier ones like Lockheed Martin (risk score 2.8) or the dividend fund SCHD (1.7)."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 79: What is investor sentiment?",
-  "text": "Investor sentiment is the mood of the people buying and selling stocks. When people feel hopeful, they buy and prices tend to rise. When they feel worried, they sell and prices tend to fall. Today is a good example. Nothing changed inside Meta or Microsoft in one day, but worry about a future risk pushed their prices down. Meanwhile hope about AI sales lifted AMD. Mood can change fast, but a company's real business usually changes slowly. That is why long term investors try to look past one day of feelings and focus on how the business is doing."
+  "title": "Lesson 80: How can a private company move public stocks?",
+  "text": "A public company sells shares on the stock market, so anyone can buy a piece of it. A private company does not, so regular investors cannot buy its shares. OpenAI is private. Even so, news about it can move many public stocks. Why? Because companies are connected. OpenAI is a giant customer for chip makers like NVIDIA and AMD, and for cloud companies like Microsoft. When a big customer might spend less, its suppliers can sell less too. So when you study a company, it helps to ask: who are its biggest customers, and how healthy are they?"
  },
  {
   "kind": "coverage",
   "title": "What this covers",
-  "text": "Prices, daily changes, beta and 52 week ranges for all 17 stocks and funds come from FMP at the close on Dec 3, 2026. Analyst price targets and ratios cover NVDA, TSM, AMD, GOOGL, AMZN, MSFT, META, LMT and GE; the free plan does not include them for AVGO, VRT, RKLB, LLY and ISRG. The 10 year Treasury data comes from Alpha Vantage (monthly averages). News comes from public reports. Risk scores and scenarios are simple math, not predictions. This is for learning, not financial advice."
+  "text": "Prices, daily changes, beta and 52 week ranges for all 17 stocks and funds come from FMP at the close on Dec 3, 2026, before Friday's open. Analyst price targets and ratios cover NVDA, TSM, AMD, GOOGL, AMZN, MSFT, META, LMT and GE; the free plan does not include them for AVGO, VRT, RKLB, LLY and ISRG. The 10 year Treasury data comes from Alpha Vantage (monthly averages). News comes from public reports; premarket moves can change by the open. Risk scores and scenarios are simple math, not predictions. This is for learning, not financial advice."
  }
 ]

@@ -2970,5 +2970,45 @@
   "why": "Few claims mean few layoffs, which is good for the economy. But a very strong job market can make the Federal Reserve wait longer to lower interest rates, and higher rates can weigh on stock prices.",
   "source": "Zacks",
   "url": "https://www.zacks.com/stock/news/3039461/new-jobless-claims-fall-to-1969-levels-huang-back-on-the-hill"
+ },
+ {
+  "date": "2026-12-04",
+  "tickers": [
+   "NVDA",
+   "AMD",
+   "AVGO",
+   "MSFT",
+   "QQQ"
+  ],
+  "effect": "bad",
+  "title": "Report on OpenAI sales pulls AI stocks lower before the open",
+  "summary": "The Wall Street Journal reported that OpenAI, the private company behind ChatGPT, is bringing in less money this quarter than it planned. Its yearly sales pace at the end of November was about 20% below its own goal. Futures for the Nasdaq 100 fell more than 2% early Friday, and chip makers such as AMD and Broadcom dropped in early trading.",
+  "why": "OpenAI buys huge amounts of AI chips and cloud computing. If its sales grow slower than hoped, investors worry it may spend less, which could mean fewer orders for the companies that supply it.",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+ },
+ {
+  "date": "2026-12-04",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "watch",
+  "title": "November jobs report comes out this morning",
+  "summary": "The government releases its monthly jobs report at 8:30 a.m. Eastern time. Economists expect employers added roughly 86,000 to 90,000 jobs in November, down from 165,000 in October, with the unemployment rate holding at 4.1%.",
+  "why": "The jobs report is one of the biggest clues about the health of the economy. A number far above or below the guess can move the whole market in minutes.",
+  "source": "Reuters (via KELO)",
+  "url": "https://kelo.com/2026/12/04/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns/"
+ },
+ {
+  "date": "2026-12-04",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "watch",
+  "title": "Traders expect the Fed to raise rates next week",
+  "summary": "The Federal Reserve meets on December 8 and 9. Trading in futures tied to the Fed's rate shows most investors expect a small increase of a quarter of a percentage point. Today's jobs report is one of the last big pieces of data before that meeting.",
+  "why": "When the Fed raises rates, borrowing gets more expensive for families and companies. Higher rates also make safe savings pay more, so some investors move money out of stocks, especially fast growing ones.",
+  "source": "Investing.com",
+  "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-flat-amid-cybersecurity-rate-hike-risks-payrolls-awaited-5065957"
  }
 ]
