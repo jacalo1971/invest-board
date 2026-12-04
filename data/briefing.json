@@ -1,32 +1,32 @@
 [
  {
   "kind": "takeaway",
-  "title": "What to watch at the open",
-  "text": "Friday could start rough for tech. Before the open, Nasdaq 100 futures were down more than 2% after a report that OpenAI's sales are running behind its own plan. Chip makers were hit hardest in early trading, including AMD, which jumped 7.1% to $490.43 on Thursday. At 8:30 a.m. the November jobs report comes out, and next week the Fed is expected to raise interest rates. Thursday's close was calm: SPY ended at $739.18 (+0.04%) and QQQ at $672.16 (+0.89%). Futures are only a hint, so the real open can look different."
+  "title": "How the day closed",
+  "text": "A rough Friday for AI stocks, but not for everyone. The S&P 500 fund SPY fell 1.49% and the Nasdaq 100 fund QQQ fell 2.62%. The biggest drops were chip makers: AMD fell 8.14%, Broadcom 7.82%, NVIDIA 7.81% and Vertiv 6.84%. Meanwhile, safer and steadier names went up: Eli Lilly gained 2.36%, Lockheed Martin 1.45% and the dividend fund SCHD 0.34%. The news reports said most US stocks actually rose. A few very large AI companies pulled the big indexes down."
  },
  {
   "kind": "alert",
-  "title": "OpenAI news hits AI chip stocks",
-  "text": "The Wall Street Journal reported that OpenAI's yearly sales pace is about 20% below its goal for this quarter. OpenAI is one of the biggest buyers of AI chips and cloud computing. That is why AMD, Broadcom and other chip makers fell before the open, even though the news is about a different company. AMD has a high risk score (7.7 out of 10), so big swings in both directions are normal for it."
+  "title": "NVIDIA's late paperwork worry",
+  "text": "News reports said NVIDIA might miss the deadline to file its quarterly report with the SEC, the US market watchdog. The company had not explained why. NVIDIA closed at $138.81, only about 12% of the way up from its 52 week low of $124.50. Late paperwork does not mean something is wrong, but investors hate not knowing. Watch for the filing or an explanation next week."
  },
  {
   "kind": "alert",
-  "title": "Jobs report at 8:30 a.m.",
-  "text": "Economists expect about 86,000 to 90,000 new jobs in November and an unemployment rate of 4.1%. A much stronger number could make investors expect more rate hikes. A much weaker number could raise worries about the economy. Either surprise can make prices jump around in the first minutes of trading."
+  "title": "Chip makers fell more than big tech",
+  "text": "Companies that sell parts for AI (NVIDIA, AMD, Broadcom, Vertiv, TSMC) fell between 4.7% and 8.1%. Companies that use AI in their own products fell much less: Meta 0.29%, Amazon 1.65%, Alphabet 2.17% and Microsoft 3.66%. This shows that stocks in the same theme can move very differently. Suppliers often swing harder than their customers."
  },
  {
   "kind": "alert",
-  "title": "Fed meeting next week",
-  "text": "The Federal Reserve meets on December 8 and 9, and most traders expect a quarter point rate increase. The 10 year Treasury yield averaged 4.97% in November, close to its highest level of the past year. Higher rates tend to weigh more on fast growing tech stocks than on steadier ones like Lockheed Martin (risk score 2.8) or the dividend fund SCHD (1.7)."
+  "title": "Weak jobs report, Fed meets next week",
+  "text": "The government said employers cut about 6,000 jobs in November, while experts expected a gain of around 80,000. The unemployment rate dipped to 4.0%. A cooler job market could make the Federal Reserve less eager to raise interest rates. The Fed meets on December 8 and 9, and many traders still expect a small rate increase."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 80: How can a private company move public stocks?",
-  "text": "A public company sells shares on the stock market, so anyone can buy a piece of it. A private company does not, so regular investors cannot buy its shares. OpenAI is private. Even so, news about it can move many public stocks. Why? Because companies are connected. OpenAI is a giant customer for chip makers like NVIDIA and AMD, and for cloud companies like Microsoft. When a big customer might spend less, its suppliers can sell less too. So when you study a company, it helps to ask: who are its biggest customers, and how healthy are they?"
+  "title": "Lesson 81: What is a 10-Q?",
+  "text": "A 10-Q is a report that every public company in the US must send to the SEC three times a year, after each of its first three quarters. It holds the full numbers: sales, profits, debts, cash, and a list of risks. The short earnings news release comes first; the 10-Q comes with all the details. Large companies usually have about 40 days after a quarter ends to file it. Filing late is rare for a big company, so when it happens, investors start asking questions. That is why NVIDIA's stock fell on Friday, even though nothing new about its sales was reported. Tip: you can read any 10-Q for free on the SEC website, called EDGAR."
  },
  {
   "kind": "coverage",
   "title": "What this covers",
-  "text": "Prices, daily changes, beta and 52 week ranges for all 17 stocks and funds come from FMP at the close on Dec 3, 2026, before Friday's open. Analyst price targets and ratios cover NVDA, TSM, AMD, GOOGL, AMZN, MSFT, META, LMT and GE; the free plan does not include them for AVGO, VRT, RKLB, LLY and ISRG. The 10 year Treasury data comes from Alpha Vantage (monthly averages). News comes from public reports; premarket moves can change by the open. Risk scores and scenarios are simple math, not predictions. This is for learning, not financial advice."
+  "text": "Prices, daily changes, beta and 52 week ranges for all 17 stocks and funds come from FMP at Friday's close, Dec 4, 2026. Analyst price targets and ratios cover NVDA, TSM, AMD, GOOGL, AMZN, MSFT, META, LMT and GE; the free plan does not include them for AVGO, VRT, RKLB, LLY and ISRG. The 10 year Treasury line uses monthly averages from Alpha Vantage. News comes from AP, CNBC and Yahoo Finance. This is for learning only, not advice to buy or sell."
  }
 ]

@@ -2,41 +2,42 @@
  {
   "date": "2026-12-04",
   "tickers": [
+   "NVDA"
+  ],
+  "effect": "bad",
+  "title": "NVIDIA may be late with its quarterly report",
+  "summary": "A news report said NVIDIA was expected to miss the deadline for its quarterly 10-Q filing with the SEC. The reason was not made public. NVIDIA had filed this report on time in its past several quarters, so the change worried investors.",
+  "why": "Big companies almost never file late. When it happens, people wonder if there is a problem in the numbers, and that doubt can push a stock down even without bad sales news.",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-slide-semafor-reports-143734087.html"
+ },
+ {
+  "date": "2026-12-04",
+  "tickers": [
    "NVDA",
-   "AMD",
    "AVGO",
-   "MSFT",
+   "AMD",
+   "TSM",
+   "VRT",
    "QQQ"
   ],
   "effect": "bad",
-  "title": "Report on OpenAI sales pulls AI stocks lower before the open",
-  "summary": "The Wall Street Journal reported that OpenAI, the private company behind ChatGPT, is bringing in less money this quarter than it planned. Its yearly sales pace at the end of November was about 20% below its own goal. Futures for the Nasdaq 100 fell more than 2% early Friday, and chip makers such as AMD and Broadcom dropped in early trading.",
-  "why": "OpenAI buys huge amounts of AI chips and cloud computing. If its sales grow slower than hoped, investors worry it may spend less, which could mean fewer orders for the companies that supply it.",
+  "title": "AI stocks pull Wall Street down while most stocks rise",
+  "summary": "NVIDIA, Broadcom and AMD fell sharply on Friday and dragged the main indexes lower. At the same time, most stocks in the US market actually went up. Worries about how fast AI companies can grow their sales hit the chip makers hardest.",
+  "why": "A few giant companies make up a big part of indexes like the S&P 500. When they fall, the index can drop even if most other companies are doing fine.",
+  "source": "AP (via HuffPost)",
+  "url": "https://www.huffpost.com/entry/financial-markets-nvidia_n_6b12daa9e4b0113c43a9bf64"
+ },
+ {
+  "date": "2026-12-04",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "watch",
+  "title": "Employers cut jobs in November",
+  "summary": "The government's monthly jobs report showed employers cut about 6,000 jobs in November. Experts had expected a gain of around 80,000. The unemployment rate slipped to 4.0%.",
+  "why": "Jobs data helps the Federal Reserve decide on interest rates. A weaker job market can mean fewer rate hikes ahead, which can help stocks, but it can also signal a slowing economy.",
   "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
- },
- {
-  "date": "2026-12-04",
-  "tickers": [
-   "ALL"
-  ],
-  "effect": "watch",
-  "title": "November jobs report comes out this morning",
-  "summary": "The government releases its monthly jobs report at 8:30 a.m. Eastern time. Economists expect employers added roughly 86,000 to 90,000 jobs in November, down from 165,000 in October, with the unemployment rate holding at 4.1%.",
-  "why": "The jobs report is one of the biggest clues about the health of the economy. A number far above or below the guess can move the whole market in minutes.",
-  "source": "Reuters (via KELO)",
-  "url": "https://kelo.com/2026/12/04/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns/"
- },
- {
-  "date": "2026-12-04",
-  "tickers": [
-   "ALL"
-  ],
-  "effect": "watch",
-  "title": "Traders expect the Fed to raise rates next week",
-  "summary": "The Federal Reserve meets on December 8 and 9. Trading in futures tied to the Fed's rate shows most investors expect a small increase of a quarter of a percentage point. Today's jobs report is one of the last big pieces of data before that meeting.",
-  "why": "When the Fed raises rates, borrowing gets more expensive for families and companies. Higher rates also make safe savings pay more, so some investors move money out of stocks, especially fast growing ones.",
-  "source": "Investing.com",
-  "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-flat-amid-cybersecurity-rate-hike-risks-payrolls-awaited-5065957"
+  "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
  }
 ]

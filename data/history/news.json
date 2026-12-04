@@ -3010,5 +3010,46 @@
   "why": "When the Fed raises rates, borrowing gets more expensive for families and companies. Higher rates also make safe savings pay more, so some investors move money out of stocks, especially fast growing ones.",
   "source": "Investing.com",
   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-flat-amid-cybersecurity-rate-hike-risks-payrolls-awaited-5065957"
+ },
+ {
+  "date": "2026-12-04",
+  "tickers": [
+   "NVDA"
+  ],
+  "effect": "bad",
+  "title": "NVIDIA may be late with its quarterly report",
+  "summary": "A news report said NVIDIA was expected to miss the deadline for its quarterly 10-Q filing with the SEC. The reason was not made public. NVIDIA had filed this report on time in its past several quarters, so the change worried investors.",
+  "why": "Big companies almost never file late. When it happens, people wonder if there is a problem in the numbers, and that doubt can push a stock down even without bad sales news.",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-slide-semafor-reports-143734087.html"
+ },
+ {
+  "date": "2026-12-04",
+  "tickers": [
+   "NVDA",
+   "AVGO",
+   "AMD",
+   "TSM",
+   "VRT",
+   "QQQ"
+  ],
+  "effect": "bad",
+  "title": "AI stocks pull Wall Street down while most stocks rise",
+  "summary": "NVIDIA, Broadcom and AMD fell sharply on Friday and dragged the main indexes lower. At the same time, most stocks in the US market actually went up. Worries about how fast AI companies can grow their sales hit the chip makers hardest.",
+  "why": "A few giant companies make up a big part of indexes like the S&P 500. When they fall, the index can drop even if most other companies are doing fine.",
+  "source": "AP (via HuffPost)",
+  "url": "https://www.huffpost.com/entry/financial-markets-nvidia_n_6b12daa9e4b0113c43a9bf64"
+ },
+ {
+  "date": "2026-12-04",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "watch",
+  "title": "Employers cut jobs in November",
+  "summary": "The government's monthly jobs report showed employers cut about 6,000 jobs in November. Experts had expected a gain of around 80,000. The unemployment rate slipped to 4.0%.",
+  "why": "Jobs data helps the Federal Reserve decide on interest rates. A weaker job market can mean fewer rate hikes ahead, which can help stocks, but it can also signal a slowing economy.",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
  }
 ]

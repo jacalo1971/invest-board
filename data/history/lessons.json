@@ -398,5 +398,10 @@
   "date": "2026-12-04",
   "title": "Lesson 80: How can a private company move public stocks?",
   "text": "A public company sells shares on the stock market, so anyone can buy a piece of it. A private company does not, so regular investors cannot buy its shares. OpenAI is private. Even so, news about it can move many public stocks. Why? Because companies are connected. OpenAI is a giant customer for chip makers like NVIDIA and AMD, and for cloud companies like Microsoft. When a big customer might spend less, its suppliers can sell less too. So when you study a company, it helps to ask: who are its biggest customers, and how healthy are they?"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Lesson 81: What is a 10-Q?",
+  "text": "A 10-Q is a report that every public company in the US must send to the SEC three times a year, after each of its first three quarters. It holds the full numbers: sales, profits, debts, cash, and a list of risks. The short earnings news release comes first; the 10-Q comes with all the details. Large companies usually have about 40 days after a quarter ends to file it. Filing late is rare for a big company, so when it happens, investors start asking questions. That is why NVIDIA's stock fell on Friday, even though nothing new about its sales was reported. Tip: you can read any 10-Q for free on the SEC website, called EDGAR."
  }
 ]
