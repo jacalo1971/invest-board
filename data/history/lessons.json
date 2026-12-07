@@ -403,5 +403,10 @@
   "date": "2026-12-04",
   "title": "Lesson 81: What is a 10-Q?",
   "text": "A 10-Q is a report that every public company in the US must send to the SEC three times a year, after each of its first three quarters. It holds the full numbers: sales, profits, debts, cash, and a list of risks. The short earnings news release comes first; the 10-Q comes with all the details. Large companies usually have about 40 days after a quarter ends to file it. Filing late is rare for a big company, so when it happens, investors start asking questions. That is why NVIDIA's stock fell on Friday, even though nothing new about its sales was reported. Tip: you can read any 10-Q for free on the SEC website, called EDGAR."
+ },
+ {
+  "date": "2026-12-07",
+  "title": "Lesson 82: What is the Fed's dot plot?",
+  "text": "The Federal Reserve is the US central bank, and it sets a key interest rate. Four times a year, after some of its meetings, it shares a chart called the dot plot. Each dot is one Fed official's guess for where that rate should be at the end of this year, next year and later. If most dots are higher, officials expect more rate increases. If they are lower, they expect cuts. The dots are guesses, not promises, and they often change. Investors still study them closely, because a surprise in the dots can move stocks and bonds more than the rate decision itself. This Wednesday's meeting includes a new dot plot."
  }
 ]

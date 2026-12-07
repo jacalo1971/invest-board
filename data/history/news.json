@@ -3051,5 +3051,56 @@
   "why": "Jobs data helps the Federal Reserve decide on interest rates. A weaker job market can mean fewer rate hikes ahead, which can help stocks, but it can also signal a slowing economy.",
   "source": "CNBC",
   "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+ },
+ {
+  "date": "2026-12-07",
+  "tickers": [
+   "NVDA"
+  ],
+  "effect": "bad",
+  "title": "NVIDIA slips again as investigations widen",
+  "summary": "NVIDIA shares fell in early trading on Monday, adding to Friday's 7.8% drop. Reports said the FBI opened a criminal probe into a former executive at another company who is linked to NVIDIA's CEO and to chip smuggling concerns. The US Attorney General said the CEO himself is not a target.",
+  "why": "When a company's leader is in the news for legal reasons, investors worry about surprises, even if sales are fine. That worry alone can push a stock down.",
+  "source": "Forbes",
+  "url": "https://www.forbes.com/sites/siladityaray/2026/12/07/nvidia-shares-fall-again-in-premarket-as-doj-reportedly-opens-probe-into-alice-huang/"
+ },
+ {
+  "date": "2026-12-07",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "watch",
+  "title": "Fed decision and inflation report this week",
+  "summary": "The Federal Reserve announces its interest rate decision on Wednesday, December 9, and most forecasters expect a quarter point increase. On Thursday, the government releases the November consumer price index, which tracks how fast prices are rising.",
+  "why": "Interest rates and inflation affect almost every stock. Higher rates make borrowing more expensive and can slow down companies that are growing fast.",
+  "source": "Gotrade",
+  "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-07/"
+ },
+ {
+  "date": "2026-12-02",
+  "tickers": [
+   "AVGO",
+   "NVDA",
+   "AMD",
+   "TSM"
+  ],
+  "effect": "watch",
+  "title": "Broadcom reports results on December 9",
+  "summary": "Broadcom will share its fourth quarter and full year results on Wednesday, December 9, after the market closes. It is one of the biggest suppliers of chips for AI data centers, so many investors will read its numbers as a check on AI demand.",
+  "why": "When a big company in a group reports, it can move the whole group. Good or bad news from Broadcom could also move other chip stocks.",
+  "source": "The Motley Fool",
+  "url": "https://fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9"
+ },
+ {
+  "date": "2026-12-04",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "watch",
+  "title": "US stocks can now trade almost all night",
+  "summary": "Starting Sunday night, December 6, major US exchanges planned to add an overnight session from 9 p.m. to 4 a.m. Eastern time, so stocks can trade about 23 hours on weekdays. Only limit orders are allowed in that session, to avoid wild price jumps.",
+  "why": "Prices may now change while most people sleep. Fewer traders are active at night, so prices can be jumpier, and a limit order lets you set the most you will pay.",
+  "source": "Axios",
+  "url": "https://axios.com/2026/12/04/overnight-trading-stocks-sec"
  }
 ]

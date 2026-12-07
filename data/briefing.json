@@ -1,32 +1,37 @@
 [
  {
   "kind": "takeaway",
-  "title": "How the day closed",
-  "text": "A rough Friday for AI stocks, but not for everyone. The S&P 500 fund SPY fell 1.49% and the Nasdaq 100 fund QQQ fell 2.62%. The biggest drops were chip makers: AMD fell 8.14%, Broadcom 7.82%, NVIDIA 7.81% and Vertiv 6.84%. Meanwhile, safer and steadier names went up: Eli Lilly gained 2.36%, Lockheed Martin 1.45% and the dividend fund SCHD 0.34%. The news reports said most US stocks actually rose. A few very large AI companies pulled the big indexes down."
+  "title": "What to watch at the open",
+  "text": "A big week starts after a rough Friday. Prices on this page are from Friday's close, Dec 4. Before Monday's open, futures (early bets on where the market will start) pointed lower for the Nasdaq 100, while the S&P 500 and Dow were mixed. NVIDIA was falling again in early trading. Three events could move prices this week: the Federal Reserve's interest rate decision on Wednesday, Broadcom's quarterly results on Wednesday after the close, and the inflation report (CPI) on Thursday. Calm stocks held up on Friday: Eli Lilly, Lockheed Martin and the dividend fund SCHD all rose."
  },
  {
   "kind": "alert",
-  "title": "NVIDIA's late paperwork worry",
-  "text": "News reports said NVIDIA might miss the deadline to file its quarterly report with the SEC, the US market watchdog. The company had not explained why. NVIDIA closed at $138.81, only about 12% of the way up from its 52 week low of $124.50. Late paperwork does not mean something is wrong, but investors hate not knowing. Watch for the filing or an explanation next week."
+  "title": "NVIDIA's headline trouble grows",
+  "text": "Over the weekend, reports said the FBI opened a criminal investigation into a former executive at another company who is connected to NVIDIA's CEO and to worries about chips being smuggled into China. On Sunday the US Attorney General said the CEO himself is not a target. NVIDIA still has not filed its 10-Q report, and its CEO faces a closed-door hearing in Congress on Tuesday. The stock closed Friday at $138.81, about 43% below its 52 week high, with a risk score of 6.7 (High). News like this can move a stock a lot, even when sales have not changed."
  },
  {
   "kind": "alert",
-  "title": "Chip makers fell more than big tech",
-  "text": "Companies that sell parts for AI (NVIDIA, AMD, Broadcom, Vertiv, TSMC) fell between 4.7% and 8.1%. Companies that use AI in their own products fell much less: Meta 0.29%, Amazon 1.65%, Alphabet 2.17% and Microsoft 3.66%. This shows that stocks in the same theme can move very differently. Suppliers often swing harder than their customers."
+  "title": "The Fed decides on Wednesday",
+  "text": "Most experts expect the Federal Reserve to raise its main interest rate by a quarter of a percentage point on December 9, even after a weak jobs report. Higher rates make borrowing cost more and can cool down stock prices, especially fast growing tech companies. The 10 year Treasury yield, a key interest rate, averaged 4.97% in November, a bit lower than 5.13% in October. Investors will also watch the Fed's forecasts for next year."
  },
  {
   "kind": "alert",
-  "title": "Weak jobs report, Fed meets next week",
-  "text": "The government said employers cut about 6,000 jobs in November, while experts expected a gain of around 80,000. The unemployment rate dipped to 4.0%. A cooler job market could make the Federal Reserve less eager to raise interest rates. The Fed meets on December 8 and 9, and many traders still expect a small rate increase."
+  "title": "Broadcom reports on Wednesday",
+  "text": "Broadcom, a big maker of chips used in AI data centers, shares its results on December 9 after the market closes. Its stock fell 7.82% on Friday to $317.18, only about 18% of the way up from its 52 week low of $278. Its numbers will show whether demand for AI chips is still strong, so they could also move NVIDIA, AMD and TSMC the next day."
+ },
+ {
+  "kind": "alert",
+  "title": "Steady stocks near their highs",
+  "text": "While chip stocks fell hard, some calmer names are close to their best prices of the year. Eli Lilly is only 3.5% below its 52 week high, and SCHD is just 1.8% below its high. Both have low risk scores (3.2 and 1.7). This is diversification at work: owning different kinds of companies means one bad day for one group does not sink everything."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 81: What is a 10-Q?",
-  "text": "A 10-Q is a report that every public company in the US must send to the SEC three times a year, after each of its first three quarters. It holds the full numbers: sales, profits, debts, cash, and a list of risks. The short earnings news release comes first; the 10-Q comes with all the details. Large companies usually have about 40 days after a quarter ends to file it. Filing late is rare for a big company, so when it happens, investors start asking questions. That is why NVIDIA's stock fell on Friday, even though nothing new about its sales was reported. Tip: you can read any 10-Q for free on the SEC website, called EDGAR."
+  "title": "Lesson 82: What is the Fed's dot plot?",
+  "text": "The Federal Reserve is the US central bank, and it sets a key interest rate. Four times a year, after some of its meetings, it shares a chart called the dot plot. Each dot is one Fed official's guess for where that rate should be at the end of this year, next year and later. If most dots are higher, officials expect more rate increases. If they are lower, they expect cuts. The dots are guesses, not promises, and they often change. Investors still study them closely, because a surprise in the dots can move stocks and bonds more than the rate decision itself. This Wednesday's meeting includes a new dot plot."
  },
  {
   "kind": "coverage",
   "title": "What this covers",
-  "text": "Prices, daily changes, beta and 52 week ranges for all 17 stocks and funds come from FMP at Friday's close, Dec 4, 2026. Analyst price targets and ratios cover NVDA, TSM, AMD, GOOGL, AMZN, MSFT, META, LMT and GE; the free plan does not include them for AVGO, VRT, RKLB, LLY and ISRG. The 10 year Treasury line uses monthly averages from Alpha Vantage. News comes from AP, CNBC and Yahoo Finance. This is for learning only, not advice to buy or sell."
+  "text": "Prices, daily changes, beta and 52 week ranges for all 17 stocks and funds come from FMP at Friday's close, Dec 4, 2026, because markets have not opened yet. Analyst price targets and ratios cover NVDA, TSM, AMD, GOOGL, AMZN, MSFT, META, LMT and GE; the free plan does not include them for AVGO, VRT, RKLB, LLY and ISRG. The 10 year Treasury yield comes from Alpha Vantage (monthly, through November). Sector moves are Friday's averages on the Nasdaq exchange. News comes from public reports. This is for learning only, not financial advice."
  }
 ]
