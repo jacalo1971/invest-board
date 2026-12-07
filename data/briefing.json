@@ -1,37 +1,37 @@
 [
  {
   "kind": "takeaway",
-  "title": "What to watch at the open",
-  "text": "A big week starts after a rough Friday. Prices on this page are from Friday's close, Dec 4. Before Monday's open, futures (early bets on where the market will start) pointed lower for the Nasdaq 100, while the S&P 500 and Dow were mixed. NVIDIA was falling again in early trading. Three events could move prices this week: the Federal Reserve's interest rate decision on Wednesday, Broadcom's quarterly results on Wednesday after the close, and the inflation report (CPI) on Thursday. Calm stocks held up on Friday: Eli Lilly, Lockheed Martin and the dividend fund SCHD all rose."
+  "title": "How the day closed",
+  "text": "Monday ended with two very different stories. Chip stocks fell again: NVIDIA lost 5.76% to $130.82, AMD fell 4.98%, TSMC fell 4.93% and Vertiv dropped 8.76%. But the big companies that use AI did well: Meta rose 3.98%, Microsoft rose 1.90% and Alphabet rose 0.90%. Overall the S&P 500 fund SPY slipped 0.94% and the Nasdaq 100 fund QQQ fell 1.56%. The rest of the week still has three big events: the Fed's rate decision and Broadcom's results on Wednesday, and the inflation report on Thursday."
  },
  {
   "kind": "alert",
-  "title": "NVIDIA's headline trouble grows",
-  "text": "Over the weekend, reports said the FBI opened a criminal investigation into a former executive at another company who is connected to NVIDIA's CEO and to worries about chips being smuggled into China. On Sunday the US Attorney General said the CEO himself is not a target. NVIDIA still has not filed its 10-Q report, and its CEO faces a closed-door hearing in Congress on Tuesday. The stock closed Friday at $138.81, about 43% below its 52 week high, with a risk score of 6.7 (High). News like this can move a stock a lot, even when sales have not changed."
+  "title": "NVIDIA is close to its lowest price of the year",
+  "text": "NVIDIA closed at $130.82, only about 5% above its 52 week low of $124.50 and about 46% below its high. Its risk score rose to 6.8 (High). The company has said its quarterly report (the 10-Q) will be late, and its CEO is in the news for legal reasons. Analysts' average price target is now $252.63, a little lower than this morning. A price target is a guess, not a promise, and guesses can be cut when news is bad."
  },
  {
   "kind": "alert",
-  "title": "The Fed decides on Wednesday",
-  "text": "Most experts expect the Federal Reserve to raise its main interest rate by a quarter of a percentage point on December 9, even after a weak jobs report. Higher rates make borrowing cost more and can cool down stock prices, especially fast growing tech companies. The 10 year Treasury yield, a key interest rate, averaged 4.97% in November, a bit lower than 5.13% in October. Investors will also watch the Fed's forecasts for next year."
+  "title": "Chip makers down, AI users up",
+  "text": "Today showed why it helps to own different kinds of companies. Companies that make AI parts, like NVIDIA, AMD, TSMC and Vertiv, all fell more than 4%. Companies that use AI to run their apps and clouds, like Meta, Microsoft and Alphabet, went up. If you only owned chip stocks, today hurt a lot more than if you owned both groups."
  },
  {
   "kind": "alert",
-  "title": "Broadcom reports on Wednesday",
-  "text": "Broadcom, a big maker of chips used in AI data centers, shares its results on December 9 after the market closes. Its stock fell 7.82% on Friday to $317.18, only about 18% of the way up from its 52 week low of $278. Its numbers will show whether demand for AI chips is still strong, so they could also move NVIDIA, AMD and TSMC the next day."
+  "title": "Broadcom reports Wednesday after the close",
+  "text": "Broadcom fell 2.19% to $310.22, about 15% of the way up from its 52 week low. Its results on Wednesday will be a big test of how much AI chip demand is left. The news could move NVIDIA, AMD and TSMC the next morning too."
  },
  {
   "kind": "alert",
-  "title": "Steady stocks near their highs",
-  "text": "While chip stocks fell hard, some calmer names are close to their best prices of the year. Eli Lilly is only 3.5% below its 52 week high, and SCHD is just 1.8% below its high. Both have low risk scores (3.2 and 1.7). This is diversification at work: owning different kinds of companies means one bad day for one group does not sink everything."
+  "title": "Calm stocks stay near their highs",
+  "text": "Eli Lilly rose 0.30% and is only about 3% below its 52 week high. The dividend fund SCHD dipped 0.70% but is still within about 3% of its high. Their risk scores are low (3.2 and 1.7), which means their prices usually move less than chip stocks."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 82: What is the Fed's dot plot?",
-  "text": "The Federal Reserve is the US central bank, and it sets a key interest rate. Four times a year, after some of its meetings, it shares a chart called the dot plot. Each dot is one Fed official's guess for where that rate should be at the end of this year, next year and later. If most dots are higher, officials expect more rate increases. If they are lower, they expect cuts. The dots are guesses, not promises, and they often change. Investors still study them closely, because a surprise in the dots can move stocks and bonds more than the rate decision itself. This Wednesday's meeting includes a new dot plot."
+  "title": "Lesson 83: What is a material weakness?",
+  "text": "Every public company has rules and checks to make sure its money numbers are correct, like a teacher double checking test scores. Those checks are called internal controls. A material weakness means the company found a gap in those checks that is big enough that a mistake in its reports could slip through. It does not mean the numbers are wrong. It means investors cannot be as sure they are right. Companies must say so publicly and explain how they will fix it. Investors often sell first and ask questions later, so the stock can drop even before anyone knows if a real mistake happened."
  },
  {
   "kind": "coverage",
-  "title": "What this covers",
-  "text": "Prices, daily changes, beta and 52 week ranges for all 17 stocks and funds come from FMP at Friday's close, Dec 4, 2026, because markets have not opened yet. Analyst price targets and ratios cover NVDA, TSM, AMD, GOOGL, AMZN, MSFT, META, LMT and GE; the free plan does not include them for AVGO, VRT, RKLB, LLY and ISRG. The 10 year Treasury yield comes from Alpha Vantage (monthly, through November). Sector moves are Friday's averages on the Nasdaq exchange. News comes from public reports. This is for learning only, not financial advice."
+  "title": "What this update covers",
+  "text": "Prices are from the close on Monday, December 7, 2026, for all 17 stocks and funds on the list. Analyst price targets are shown for NVIDIA, TSMC, AMD, Alphabet, Amazon, Microsoft, Meta, Lockheed Martin and GE Aerospace; the free data plan does not include them for Broadcom, Vertiv, Rocket Lab, Eli Lilly or Intuitive Surgical. The 10 year Treasury yield is the monthly average, latest November 2026 at 4.97%. This is for learning only, not advice to buy or sell."
  }
 ]

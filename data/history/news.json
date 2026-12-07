@@ -3102,5 +3102,33 @@
   "why": "Prices may now change while most people sleep. Fewer traders are active at night, so prices can be jumpier, and a limit order lets you set the most you will pay.",
   "source": "Axios",
   "url": "https://axios.com/2026/12/04/overnight-trading-stocks-sec"
+ },
+ {
+  "date": "2026-12-04",
+  "tickers": [
+   "NVDA"
+  ],
+  "effect": "bad",
+  "title": "NVIDIA says its quarterly report will be late",
+  "summary": "NVIDIA told regulators it could not file its third quarter report, called a 10-Q, on time. The company also said it found material weaknesses in its checks over financial reporting. It said it plans to file within the short extra time the rules allow.",
+  "why": "A late report and weak internal checks make investors less sure about the numbers. Less certainty often means a lower stock price, at least for a while.",
+  "source": "StockAnalysis",
+  "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
+ },
+ {
+  "date": "2026-12-04",
+  "tickers": [
+   "NVDA",
+   "AMD",
+   "TSM",
+   "AVGO",
+   "VRT"
+  ],
+  "effect": "bad",
+  "title": "Chip stocks slide on worries about AI spending",
+  "summary": "Chip stocks fell hard on Friday and kept falling on Monday. A Wall Street Journal report said OpenAI was falling behind its revenue goals, which made investors worry that AI companies may spend less on chips and data centers.",
+  "why": "Chip makers earn money when AI companies buy their products. If buyers might slow down, investors pay less for the sellers' stocks today.",
+  "source": "StockAnalysis",
+  "url": "https://stockanalysis.com/news/stocks-fall-chip-selloff-openai-nvidia-jobs/"
  }
 ]
