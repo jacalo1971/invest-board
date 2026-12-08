@@ -418,5 +418,10 @@
   "date": "2026-12-08",
   "title": "Lesson 84: What does \"priced in\" mean?",
   "text": "A stock price is not just about today. It already includes what people expect to happen next. When almost everyone expects something, we say it is \"priced in\". For example, most traders already expect the Fed to raise rates this Wednesday, so prices have mostly adjusted. If the Fed does exactly that, stocks may barely move. What moves prices is the surprise: news that is better or worse than expected. That is why a stock can fall on good news, or rise on bad news that was \"less bad\" than people feared. Next time you see a big move, ask: what did people expect, and what actually happened?"
+ },
+ {
+  "date": "2026-12-08",
+  "title": "Lesson 85: What is a divergence?",
+  "text": "A divergence is when things you expect to move together go in different directions. Today is a good example. Microsoft and NVIDIA are both called AI stocks, yet Microsoft rose almost 4% while NVIDIA slipped. Microsoft sells software and cloud services that use AI. NVIDIA sells the chips that power it. On a given day, news can help one group and hurt the other. A divergence reminds us that a label like \"AI stock\" hides real differences, so it helps to know what each company actually sells."
  }
 ]

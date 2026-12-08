@@ -2,51 +2,41 @@
  {
   "date": "2026-12-08",
   "tickers": [
-   "ALL"
-  ],
-  "effect": "watch",
-  "title": "Futures bounce as the Fed's two-day meeting begins",
-  "summary": "Before Tuesday's open, futures pointed to gains of about half a percent for the S&P 500 and close to one percent for the Nasdaq 100. Chip stocks were recovering a bit after two days of heavy selling. The Fed begins its meeting today and announces its decision Wednesday.",
-  "why": "Futures are like an early guess about where prices will start. A bounce after big drops is common, but it does not tell us how the day or week will end.",
-  "source": "Seeking Alpha",
-  "url": "https://seekingalpha.com/news/4680236-sp-500-dow-jones-nasdaq-stock-market"
- },
- {
-  "date": "2026-12-04",
-  "tickers": [
-   "ALL"
-  ],
-  "effect": "watch",
-  "title": "Markets see about a 95% chance of a Fed rate hike Wednesday",
-  "summary": "After the November jobs report, CME Group said futures traders priced a 94.6% chance of a quarter point rate hike at the December 9 meeting. The rest of the odds were on a bigger half point hike. The Fed will also publish its new dot plot with the decision.",
-  "why": "Higher rates make loans cost more for people and companies, which can slow growth. Since a hike is widely expected, the market will care most about any surprise.",
-  "source": "CME Group",
-  "url": "https://www.cmegroup.com/videos/2026/12/04/a-94-6-hike-probability-sets-the-stage-for-the-fed-and-cpi-12-.html"
- },
- {
-  "date": "2026-12-07",
-  "tickers": [
-   "NVDA",
-   "QQQ",
-   "SPY"
-  ],
-  "effect": "bad",
-  "title": "Stocks end Monday lower as NVIDIA keeps falling",
-  "summary": "US stocks closed lower on Monday, with NVIDIA down for another day and Tesla falling after its merger talks with SpaceX were called off. The S&P 500 fund SPY fell about 1% and the Nasdaq 100 fund QQQ fell about 1.6%.",
-  "why": "When a few very large companies drop at the same time, they can pull the whole index down, because big companies count for more in the index.",
-  "source": "TipRanks",
-  "url": "https://www.tipranks.com/news/stocks-close-deep-in-the-red-as-spacex-and-tesla-call-off-merger-and-nvidia-shares-fall"
- },
- {
-  "date": "2026-12-05",
-  "tickers": [
+   "ALL",
+   "MSFT",
+   "AMD",
    "NVDA"
   ],
   "effect": "watch",
-  "title": "NVIDIA's late quarterly report is due Wednesday",
-  "summary": "NVIDIA told regulators it could not file its quarterly report on time and said older sign-offs on its internal checks should no longer be relied upon. It plans to file within the extra five days the rules allow, which points to Wednesday, December 9.",
-  "why": "Investors like clear, on-time reports. Once the report is filed, people can see if anything changed, and that often reduces worry, or adds to it if there are surprises.",
-  "source": "24/7 Wall St.",
-  "url": "https://247wallst.com/investing/2026/12/05/nvidia-delays-its-10-q-and-says-past-internal-control-sign-offs-should-no-longer-be-relied-upon/"
+  "title": "Software stocks lead a rebound while chip stocks lag",
+  "summary": "After two days of losses, the market bounced on Tuesday. Software companies such as Microsoft did most of the lifting, while several chip makers ended lower. Many investors held back ahead of Wednesday's Fed decision.",
+  "why": "Not every part of the market moves the same way on the same day. Seeing which groups lead and which lag helps you understand what investors are worried or hopeful about.",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+ },
+ {
+  "date": "2026-12-08",
+  "tickers": [
+   "MSFT",
+   "NVDA"
+  ],
+  "effect": "watch",
+  "title": "Report: Microsoft, NVIDIA and OpenAI plan a group to connect AI agents",
+  "summary": "According to a Bloomberg report described by other outlets, Microsoft, NVIDIA and OpenAI plan to form a group so that AI agents from different companies can work with each other. The companies had not shared full details. The news was cited as one reason software stocks felt better on Tuesday.",
+  "why": "An AI agent is a program that can do tasks for you. When big companies agree on shared rules, more products can work together, which could help them sell more. It is only a plan for now, so it may change.",
+  "source": "Invezz (citing Bloomberg)",
+  "url": "https://invezz.com/news/2026/12/08/why-microsoft-stock-is-up-in-premarket-trading-on-tuesday/"
+ },
+ {
+  "date": "2026-12-08",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "watch",
+  "title": "Fed decision day arrives Wednesday",
+  "summary": "The Federal Reserve wraps up its two-day meeting on Wednesday and will announce whether it changes interest rates. Traders widely expect a quarter point hike. Investors will also listen closely to what the Fed says about next year.",
+  "why": "Interest rates affect how much it costs to borrow money, for people and for companies. Higher rates can slow the economy and often weigh on stock prices, especially for fast-growing companies.",
+  "source": "TipRanks",
+  "url": "https://www.tipranks.com/news/u-s-stocks-edge-higher-as-investors-focus-on-feds-rate-decision"
  }
 ]

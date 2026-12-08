@@ -3180,5 +3180,45 @@
   "why": "Investors like clear, on-time reports. Once the report is filed, people can see if anything changed, and that often reduces worry, or adds to it if there are surprises.",
   "source": "24/7 Wall St.",
   "url": "https://247wallst.com/investing/2026/12/05/nvidia-delays-its-10-q-and-says-past-internal-control-sign-offs-should-no-longer-be-relied-upon/"
+ },
+ {
+  "date": "2026-12-08",
+  "tickers": [
+   "ALL",
+   "MSFT",
+   "AMD",
+   "NVDA"
+  ],
+  "effect": "watch",
+  "title": "Software stocks lead a rebound while chip stocks lag",
+  "summary": "After two days of losses, the market bounced on Tuesday. Software companies such as Microsoft did most of the lifting, while several chip makers ended lower. Many investors held back ahead of Wednesday's Fed decision.",
+  "why": "Not every part of the market moves the same way on the same day. Seeing which groups lead and which lag helps you understand what investors are worried or hopeful about.",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+ },
+ {
+  "date": "2026-12-08",
+  "tickers": [
+   "MSFT",
+   "NVDA"
+  ],
+  "effect": "watch",
+  "title": "Report: Microsoft, NVIDIA and OpenAI plan a group to connect AI agents",
+  "summary": "According to a Bloomberg report described by other outlets, Microsoft, NVIDIA and OpenAI plan to form a group so that AI agents from different companies can work with each other. The companies had not shared full details. The news was cited as one reason software stocks felt better on Tuesday.",
+  "why": "An AI agent is a program that can do tasks for you. When big companies agree on shared rules, more products can work together, which could help them sell more. It is only a plan for now, so it may change.",
+  "source": "Invezz (citing Bloomberg)",
+  "url": "https://invezz.com/news/2026/12/08/why-microsoft-stock-is-up-in-premarket-trading-on-tuesday/"
+ },
+ {
+  "date": "2026-12-08",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "watch",
+  "title": "Fed decision day arrives Wednesday",
+  "summary": "The Federal Reserve wraps up its two-day meeting on Wednesday and will announce whether it changes interest rates. Traders widely expect a quarter point hike. Investors will also listen closely to what the Fed says about next year.",
+  "why": "Interest rates affect how much it costs to borrow money, for people and for companies. Higher rates can slow the economy and often weigh on stock prices, especially for fast-growing companies.",
+  "source": "TipRanks",
+  "url": "https://www.tipranks.com/news/u-s-stocks-edge-higher-as-investors-focus-on-feds-rate-decision"
  }
 ]
