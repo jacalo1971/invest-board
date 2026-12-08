@@ -1,37 +1,37 @@
 [
  {
   "kind": "takeaway",
-  "title": "How the day closed",
-  "text": "Monday ended with two very different stories. Chip stocks fell again: NVIDIA lost 5.76% to $130.82, AMD fell 4.98%, TSMC fell 4.93% and Vertiv dropped 8.76%. But the big companies that use AI did well: Meta rose 3.98%, Microsoft rose 1.90% and Alphabet rose 0.90%. Overall the S&P 500 fund SPY slipped 0.94% and the Nasdaq 100 fund QQQ fell 1.56%. The rest of the week still has three big events: the Fed's rate decision and Broadcom's results on Wednesday, and the inflation report on Thursday."
+  "title": "What to watch at the open",
+  "text": "Stock futures (bets on where prices will start) were higher early Tuesday: about 0.5% for the S&P 500 and about 0.9% for the Nasdaq 100. That would be a bounce after two rough days for chip stocks. Monday's closing prices: NVIDIA $130.87 (down 5.72%), Vertiv $174.77 (down 8.76%), but Meta $650.60 (up 3.98%) and Microsoft $458.57 (up 1.90%). Today the Fed starts its two-day meeting. Its decision comes Wednesday, the same day Broadcom reports results and NVIDIA's late quarterly report is due. The inflation report comes Thursday."
  },
  {
   "kind": "alert",
-  "title": "NVIDIA is close to its lowest price of the year",
-  "text": "NVIDIA closed at $130.82, only about 5% above its 52 week low of $124.50 and about 46% below its high. Its risk score rose to 6.8 (High). The company has said its quarterly report (the 10-Q) will be late, and its CEO is in the news for legal reasons. Analysts' average price target is now $252.63, a little lower than this morning. A price target is a guess, not a promise, and guesses can be cut when news is bad."
+  "title": "NVIDIA sits about 5% above its yearly low",
+  "text": "NVIDIA closed at $130.87. Its lowest price in the past year is $124.50, so it is only about 5% above that floor and about 46% below its high. Its risk score is 6.8 (High). The company said its quarterly report (the 10-Q) would be late and expects to file it by Wednesday. Until then, any news about the report can move the stock a lot in either direction."
  },
  {
   "kind": "alert",
-  "title": "Chip makers down, AI users up",
-  "text": "Today showed why it helps to own different kinds of companies. Companies that make AI parts, like NVIDIA, AMD, TSMC and Vertiv, all fell more than 4%. Companies that use AI to run their apps and clouds, like Meta, Microsoft and Alphabet, went up. If you only owned chip stocks, today hurt a lot more than if you owned both groups."
+  "title": "A Fed rate hike is mostly expected",
+  "text": "Before this week, futures traders put the odds of a quarter point rate hike on Wednesday at about 95%, according to CME Group. A rate hike makes borrowing more expensive. Because so many people already expect it, the bigger surprise would be a larger hike, no hike, or a change in what the Fed says about next year."
  },
  {
   "kind": "alert",
-  "title": "Broadcom reports Wednesday after the close",
-  "text": "Broadcom fell 2.19% to $310.22, about 15% of the way up from its 52 week low. Its results on Wednesday will be a big test of how much AI chip demand is left. The news could move NVIDIA, AMD and TSMC the next morning too."
+  "title": "Vertiv and Rocket Lab are the bumpiest rides",
+  "text": "Vertiv fell 8.76% on Monday and is 54% below its 52 week high. Rocket Lab is 64% below its high. Their risk scores are 8.3 and 9.8, the highest on the list. High scores mean big swings both ways, so a small slice is plenty for stocks like these."
  },
  {
   "kind": "alert",
-  "title": "Calm stocks stay near their highs",
-  "text": "Eli Lilly rose 0.30% and is only about 3% below its 52 week high. The dividend fund SCHD dipped 0.70% but is still within about 3% of its high. Their risk scores are low (3.2 and 1.7), which means their prices usually move less than chip stocks."
+  "title": "Steady names stay near their highs",
+  "text": "Eli Lilly closed at $1,428.54, about 3% below its 52 week high. The dividend fund SCHD is about 2.5% below its high. Lockheed Martin has a very low beta (0.10), which means it usually does not follow the market's daily moves. These names are a reminder that not every stock moves with AI news."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 83: What is a material weakness?",
-  "text": "Every public company has rules and checks to make sure its money numbers are correct, like a teacher double checking test scores. Those checks are called internal controls. A material weakness means the company found a gap in those checks that is big enough that a mistake in its reports could slip through. It does not mean the numbers are wrong. It means investors cannot be as sure they are right. Companies must say so publicly and explain how they will fix it. Investors often sell first and ask questions later, so the stock can drop even before anyone knows if a real mistake happened."
+  "title": "Lesson 84: What does \"priced in\" mean?",
+  "text": "A stock price is not just about today. It already includes what people expect to happen next. When almost everyone expects something, we say it is \"priced in\". For example, most traders already expect the Fed to raise rates this Wednesday, so prices have mostly adjusted. If the Fed does exactly that, stocks may barely move. What moves prices is the surprise: news that is better or worse than expected. That is why a stock can fall on good news, or rise on bad news that was \"less bad\" than people feared. Next time you see a big move, ask: what did people expect, and what actually happened?"
  },
  {
   "kind": "coverage",
-  "title": "What this update covers",
-  "text": "Prices are from the close on Monday, December 7, 2026, for all 17 stocks and funds on the list. Analyst price targets are shown for NVIDIA, TSMC, AMD, Alphabet, Amazon, Microsoft, Meta, Lockheed Martin and GE Aerospace; the free data plan does not include them for Broadcom, Vertiv, Rocket Lab, Eli Lilly or Intuitive Surgical. The 10 year Treasury yield is the monthly average, latest November 2026 at 4.97%. This is for learning only, not advice to buy or sell."
+  "title": "Where the data comes from",
+  "text": "Prices, beta, the 52 week range and company size come from Financial Modeling Prep for all 17 names. Analyst price targets and company ratios are only available on our free plan for NVIDIA, TSMC, AMD, Alphabet, Amazon, Microsoft, Meta, Lockheed Martin and GE. The 10 year Treasury yield comes from Alpha Vantage. News was checked on the web. Prices are from Monday's close. Nothing here is advice to buy or sell."
  }
 ]
