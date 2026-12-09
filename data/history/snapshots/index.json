@@ -586,5 +586,12 @@
   "session": "evening",
   "label": "Dec 8, 2026 (after the close)",
   "updated_at": "2026-12-08T21:13:00Z"
+ },
+ {
+  "id": "2026-12-09-morning",
+  "date": "2026-12-09",
+  "session": "morning",
+  "label": "Dec 9, 2026 (before the open)",
+  "updated_at": "2026-12-09T11:57:15Z"
  }
 ]

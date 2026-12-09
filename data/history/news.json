@@ -3220,5 +3220,56 @@
   "why": "Interest rates affect how much it costs to borrow money, for people and for companies. Higher rates can slow the economy and often weigh on stock prices, especially for fast-growing companies.",
   "source": "TipRanks",
   "url": "https://www.tipranks.com/news/u-s-stocks-edge-higher-as-investors-focus-on-feds-rate-decision"
+ },
+ {
+  "date": "2026-12-09",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "watch",
+  "title": "Fed expected to raise rates by a quarter point today",
+  "summary": "The Federal Reserve ends its two-day meeting this afternoon. Futures traders put the chances of a 0.25 point hike, to a range of 4.00% to 4.25%, at about 95%. Investors will also listen closely to what Chair Kevin Warsh says about 2027.",
+  "why": "When the Fed raises rates, borrowing gets more expensive for families and companies. That can slow growth and make investors pay less for stocks, especially fast-growing ones.",
+  "source": "Kiplinger",
+  "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+ },
+ {
+  "date": "2026-12-09",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "watch",
+  "title": "Futures slip after Tuesday's rebound",
+  "summary": "Stock futures were a bit lower early Wednesday, giving back part of Tuesday's tech-led gain. Traders were cautious with a Fed decision and big tech news all landing on the same day.",
+  "why": "Futures are bets on where stocks will open. They show the mood before the bell, but the mood can change quickly once real trading and real news arrive.",
+  "source": "Benzinga",
+  "url": "https://www.benzinga.com/markets/equities/26/12/63983966/stock-market-today-dow-jones-sp-500-futures-fall-ahead-of-fed-rate-decision-mod-snps-casy-in-focus"
+ },
+ {
+  "date": "2026-12-09",
+  "tickers": [
+   "NVDA"
+  ],
+  "effect": "watch",
+  "title": "NVIDIA's extra time for its quarterly report runs out",
+  "summary": "NVIDIA told regulators on December 4 that its quarterly report would be late. The notice pointed to a board investigation and to weaknesses in its financial controls. The extension period ends around today, so investors are waiting to see the filing.",
+  "why": "Companies must file honest reports on time. A late report with control problems makes investors less sure about the numbers, and uncertainty often pushes a stock's price down until things are cleared up.",
+  "source": "Investing.com",
+  "url": "https://investing.com/news/economy-news/nvidia-10q-filing-deadline-fed-decision-ahead--whats-moving-markets-5075663"
+ },
+ {
+  "date": "2026-12-02",
+  "tickers": [
+   "AVGO",
+   "NVDA",
+   "TSM",
+   "AMD"
+  ],
+  "effect": "watch",
+  "title": "Broadcom results due after Wednesday's close",
+  "summary": "Broadcom shares its quarterly results after the market closes on Wednesday, December 9. The company had forecast about $34.8 billion in sales, with $21.7 billion from AI chips. Investors also want to hear whether a reported cut in orders from Google is real.",
+  "why": "Broadcom builds custom AI chips for big tech companies. Its results act like a report card for AI spending, so they can move other chip stocks too.",
+  "source": "The Motley Fool",
+  "url": "https://fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9"
  }
 ]

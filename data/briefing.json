@@ -1,37 +1,37 @@
 [
  {
   "kind": "takeaway",
-  "title": "How the day closed",
-  "text": "Stocks ended Tuesday a little higher after two down days. The S&P 500 fund SPY rose 0.43% to $724.21 and the Nasdaq 100 fund QQQ rose 0.86% to $649.73. Software led: Microsoft jumped 3.99% to $476.88. Chip makers lagged: AMD fell 2.27%, TSMC 0.95% and NVIDIA 0.72% to $129.93. Wednesday is packed: the Fed announces its rate decision, Broadcom reports results after the close, and NVIDIA's late quarterly report is due."
+  "title": "What to watch at the open",
+  "text": "Today is Fed day. Stock futures were pointing a little lower early Wednesday, after Tuesday's bounce led by software. At Tuesday's close the S&P 500 fund SPY was at $724.36 and the Nasdaq 100 fund QQQ at $649.73. Three things can move prices today: the Fed's rate decision at 2 p.m. Eastern, Broadcom's results after the close, and NVIDIA's late quarterly report, which is due around today. Big news days often bring big swings, so the first hour may be bumpy."
  },
  {
   "kind": "alert",
-  "title": "Software up, chips down",
-  "text": "The AI giants mostly rose: Microsoft up 3.99%, Amazon up 1.63% and Meta up 1.54%. Alphabet was the exception, down 1.11%. The AI suppliers mostly fell: AMD down 2.27%, TSMC down 0.95%, NVIDIA down 0.72%. Companies that use AI and companies that build the chips for it do not always move together, which is one reason to own a mix."
+  "title": "The Fed is expected to raise rates",
+  "text": "Futures traders see about a 95% chance that the Fed raises its key rate by a quarter point, to a range of 4.00% to 4.25%. Because almost everyone expects it, the hike itself may not surprise anyone. What can move stocks is what the Fed says about next year. The 10 year Treasury yield averaged 4.97% in November, up from 4.14% a year earlier, which is one sign that borrowing has become more expensive."
  },
  {
   "kind": "alert",
-  "title": "Wednesday brings three big events",
-  "text": "First, the Fed decision. Futures traders have put the odds of a quarter point rate hike at about 95%, according to CME Group, so a different outcome would be the surprise. Second, Broadcom reports results after the close; it ended today at $312.04, about 12% above its yearly low. Third, NVIDIA's delayed 10-Q (its quarterly report to regulators) is due. Any of these can move prices a lot."
+  "title": "Broadcom reports after the close",
+  "text": "Broadcom ended Tuesday at $312.04, about 37% below its 52 week high and about 12% above its low. The company has guided to about $34.8 billion in sales this quarter, with $21.7 billion from AI chips. Guidance is the forecast a company gives about itself. If results or the next forecast miss what investors hope for, the stock can move a lot after hours, and other chip stocks may move with it."
  },
  {
   "kind": "alert",
-  "title": "NVIDIA stays close to its yearly low",
-  "text": "NVIDIA closed at $129.93, only about 4% above its 52 week low of $124.50 and about 47% below its high. Its risk score is 6.8 (High). Analysts' average target is $252.63, but targets are guesses, and they can be cut quickly when news changes."
+  "title": "NVIDIA's report deadline",
+  "text": "NVIDIA closed at $129.86, only about 4.5% above its 52 week low of $124.50 and about 47% below its high. Its extra time to file its quarterly report with regulators runs out around today. The delay is tied to a board investigation and to weaknesses in its money tracking controls. Its risk score is 6.8 (High). Analysts' average target is $252.63, but targets are opinions and can change fast."
  },
  {
   "kind": "alert",
-  "title": "Rocket Lab bounces, but it is still the bumpiest",
-  "text": "Rocket Lab rose 4.86% to $57.14 and Vertiv rose 2.32%. Even so, Rocket Lab is about 62% below its high and has the top risk score on the list, 9.8. One good day does not undo a big drop. On the calm side, Eli Lilly is about 3.5% below its high and the dividend fund SCHD about 2.3% below its high."
+  "title": "AI users vs AI builders",
+  "text": "On Tuesday the AI giants mostly rose: Microsoft up 3.99%, Amazon up 1.63%, Meta up 1.54%, while Alphabet fell 1.11%. The AI suppliers mostly fell: AMD down 2.27%, TSMC down 0.93%, NVIDIA down 0.77%. Today's Broadcom and NVIDIA news lands mostly on the supplier side, so that group may swing more than the giants."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 85: What is a divergence?",
-  "text": "A divergence is when things you expect to move together go in different directions. Today is a good example. Microsoft and NVIDIA are both called AI stocks, yet Microsoft rose almost 4% while NVIDIA slipped. Microsoft sells software and cloud services that use AI. NVIDIA sells the chips that power it. On a given day, news can help one group and hurt the other. A divergence reminds us that a label like \"AI stock\" hides real differences, so it helps to know what each company actually sells."
+  "title": "Lesson 86: What is a basis point?",
+  "text": "A basis point is a tiny unit used to talk about interest rates. One basis point is one hundredth of one percent, or 0.01%. So 25 basis points equals 0.25%, a quarter of a percent. People use basis points because saying \"rates rose 1%\" can be confusing: does it mean from 4% to 5%, or from 4% to 4.04%? Basis points remove that doubt. Today the Fed is expected to raise rates by 25 basis points. That sounds small, but on a $300,000 home loan, 0.25% more interest is about $750 more per year at the start."
  },
  {
   "kind": "coverage",
   "title": "Where the data comes from",
-  "text": "Prices, beta, the 52 week range and company size come from Financial Modeling Prep for all 17 names. Analyst price targets and company ratios are only available on our free plan for NVIDIA, TSMC, AMD, Alphabet, Amazon, Microsoft, Meta, Lockheed Martin and GE. The 10 year Treasury yield comes from Alpha Vantage. News was checked on the web. Prices are from Tuesday's close. Nothing here is advice to buy or sell; it is information for learning."
+  "text": "Prices, beta, the 52 week range and company size come from Financial Modeling Prep for all 17 names. Analyst price targets and company ratios are only available on our free plan for NVIDIA, TSMC, AMD, Alphabet, Amazon, Microsoft, Meta, Lockheed Martin and GE. The 10 year Treasury yield comes from Alpha Vantage. News was checked on the web. Prices are from Tuesday's close (December 8). Nothing here is advice to buy or sell; it is information for learning."
  }
 ]

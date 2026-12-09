@@ -423,5 +423,10 @@
   "date": "2026-12-08",
   "title": "Lesson 85: What is a divergence?",
   "text": "A divergence is when things you expect to move together go in different directions. Today is a good example. Microsoft and NVIDIA are both called AI stocks, yet Microsoft rose almost 4% while NVIDIA slipped. Microsoft sells software and cloud services that use AI. NVIDIA sells the chips that power it. On a given day, news can help one group and hurt the other. A divergence reminds us that a label like \"AI stock\" hides real differences, so it helps to know what each company actually sells."
+ },
+ {
+  "date": "2026-12-09",
+  "title": "Lesson 86: What is a basis point?",
+  "text": "A basis point is a tiny unit used to talk about interest rates. One basis point is one hundredth of one percent, or 0.01%. So 25 basis points equals 0.25%, a quarter of a percent. People use basis points because saying \"rates rose 1%\" can be confusing: does it mean from 4% to 5%, or from 4% to 4.04%? Basis points remove that doubt. Today the Fed is expected to raise rates by 25 basis points. That sounds small, but on a $300,000 home loan, 0.25% more interest is about $750 more per year at the start."
  }
 ]
