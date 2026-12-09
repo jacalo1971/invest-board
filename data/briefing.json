@@ -1,37 +1,37 @@
 [
  {
   "kind": "takeaway",
-  "title": "What to watch at the open",
-  "text": "Today is Fed day. Stock futures were pointing a little lower early Wednesday, after Tuesday's bounce led by software. At Tuesday's close the S&P 500 fund SPY was at $724.36 and the Nasdaq 100 fund QQQ at $649.73. Three things can move prices today: the Fed's rate decision at 2 p.m. Eastern, Broadcom's results after the close, and NVIDIA's late quarterly report, which is due around today. Big news days often bring big swings, so the first hour may be bumpy."
+  "title": "How the day closed",
+  "text": "The Fed raised interest rates today, but the big index funds barely moved. SPY ended up 0.05% and QQQ up 0.61%. Under the surface it was a split day: chip and AI hardware stocks rose (AMD +4.6%, Vertiv +3.4%, NVIDIA +2.3%), while Microsoft fell 4.0%. Broadcom reports its results after the close, so tomorrow can look different."
  },
  {
   "kind": "alert",
-  "title": "The Fed is expected to raise rates",
-  "text": "Futures traders see about a 95% chance that the Fed raises its key rate by a quarter point, to a range of 4.00% to 4.25%. Because almost everyone expects it, the hike itself may not surprise anyone. What can move stocks is what the Fed says about next year. The 10 year Treasury yield averaged 4.97% in November, up from 4.14% a year earlier, which is one sign that borrowing has become more expensive."
+  "title": "The Fed raised rates",
+  "text": "The Federal Reserve raised its key rate by 0.25 points, to a range of 4.00% to 4.25%. All 12 voting members agreed. Officials also signaled more hikes are possible in 2027. Higher rates make borrowing more expensive, which can slow down companies and the economy."
  },
  {
   "kind": "alert",
-  "title": "Broadcom reports after the close",
-  "text": "Broadcom ended Tuesday at $312.04, about 37% below its 52 week high and about 12% above its low. The company has guided to about $34.8 billion in sales this quarter, with $21.7 billion from AI chips. Guidance is the forecast a company gives about itself. If results or the next forecast miss what investors hope for, the stock can move a lot after hours, and other chip stocks may move with it."
+  "title": "Microsoft had a rough day",
+  "text": "Microsoft dropped 4.0% to $457.89. News reports pointed to new rules in Europe for its Azure cloud business and doubts from some analysts about how much money its AI tools will make. One bad day does not change a company, but it shows how fast feelings can shift."
  },
  {
   "kind": "alert",
-  "title": "NVIDIA's report deadline",
-  "text": "NVIDIA closed at $129.86, only about 4.5% above its 52 week low of $124.50 and about 47% below its high. Its extra time to file its quarterly report with regulators runs out around today. The delay is tied to a board investigation and to weaknesses in its money tracking controls. Its risk score is 6.8 (High). Analysts' average target is $252.63, but targets are opinions and can change fast."
+  "title": "Broadcom reports tonight",
+  "text": "Broadcom shares its quarterly results after the market closes. The company told investors to expect about $34.8 billion in sales, with $21.7 billion from AI chips. Its numbers can move NVIDIA, TSMC and AMD too, because they all sell to the same AI customers."
  },
  {
   "kind": "alert",
-  "title": "AI users vs AI builders",
-  "text": "On Tuesday the AI giants mostly rose: Microsoft up 3.99%, Amazon up 1.63%, Meta up 1.54%, while Alphabet fell 1.11%. The AI suppliers mostly fell: AMD down 2.27%, TSMC down 0.93%, NVIDIA down 0.77%. Today's Broadcom and NVIDIA news lands mostly on the supplier side, so that group may swing more than the giants."
+  "title": "AI builders beat AI users today",
+  "text": "Companies that make the parts for AI (chips, power and cooling) rose today. Companies that use AI in their products, like Microsoft, Meta, Amazon and Alphabet, all fell. This is a good reminder that two groups can both be 'AI stocks' and still move in opposite directions."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 86: What is a basis point?",
-  "text": "A basis point is a tiny unit used to talk about interest rates. One basis point is one hundredth of one percent, or 0.01%. So 25 basis points equals 0.25%, a quarter of a percent. People use basis points because saying \"rates rose 1%\" can be confusing: does it mean from 4% to 5%, or from 4% to 4.04%? Basis points remove that doubt. Today the Fed is expected to raise rates by 25 basis points. That sounds small, but on a $300,000 home loan, 0.25% more interest is about $750 more per year at the start."
+  "title": "Lesson 87: What is a regulator?",
+  "text": "A regulator is a government group that writes and enforces the rules for a business area. In Europe, regulators just put Microsoft's Azure cloud under stricter rules meant to keep competition fair. New rules can mean extra costs or limits on how a company sells, so investors watch regulators closely. It is a risk you cannot see on a price chart, which is one more reason not to put all your money in one company."
  },
  {
   "kind": "coverage",
   "title": "Where the data comes from",
-  "text": "Prices, beta, the 52 week range and company size come from Financial Modeling Prep for all 17 names. Analyst price targets and company ratios are only available on our free plan for NVIDIA, TSMC, AMD, Alphabet, Amazon, Microsoft, Meta, Lockheed Martin and GE. The 10 year Treasury yield comes from Alpha Vantage. News was checked on the web. Prices are from Tuesday's close (December 8). Nothing here is advice to buy or sell; it is information for learning."
+  "text": "Prices, 52-week ranges, beta and analyst targets come from Financial Modeling Prep (end of day, Dec 9). Analyst targets cover NVDA, TSM, AMD, GOOGL, AMZN, MSFT, META, LMT and GE only. The 10-year Treasury yield comes from Alpha Vantage (monthly). News comes from public reports. This is for learning, not financial advice."
  }
 ]

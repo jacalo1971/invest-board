@@ -4,39 +4,27 @@
   "tickers": [
    "ALL"
   ],
-  "effect": "watch",
-  "title": "Fed expected to raise rates by a quarter point today",
-  "summary": "The Federal Reserve ends its two-day meeting this afternoon. Futures traders put the chances of a 0.25 point hike, to a range of 4.00% to 4.25%, at about 95%. Investors will also listen closely to what Chair Kevin Warsh says about 2027.",
-  "why": "When the Fed raises rates, borrowing gets more expensive for families and companies. That can slow growth and make investors pay less for stocks, especially fast-growing ones.",
-  "source": "Kiplinger",
-  "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+  "effect": "bad",
+  "title": "The Fed raises rates and hints at more in 2027",
+  "summary": "The Federal Reserve lifted its main interest rate by a quarter point, to a range of 4.00% to 4.25%. The vote was 12 to 0. Officials' projections point to more increases next year.",
+  "why": "When rates go up, loans for people and companies cost more. That can slow growth, and it often weighs on stocks that are priced for big future profits.",
+  "source": "Reuters via U.S. News",
+  "url": "https://money.usnews.com/investing/news/articles/2026-12-09/us-stock-futures-edge-down-after-recovery-fed-in-focus"
  },
  {
   "date": "2026-12-09",
   "tickers": [
-   "ALL"
+   "MSFT"
   ],
-  "effect": "watch",
-  "title": "Futures slip after Tuesday's rebound",
-  "summary": "Stock futures were a bit lower early Wednesday, giving back part of Tuesday's tech-led gain. Traders were cautious with a Fed decision and big tech news all landing on the same day.",
-  "why": "Futures are bets on where stocks will open. They show the mood before the bell, but the mood can change quickly once real trading and real news arrive.",
-  "source": "Benzinga",
-  "url": "https://www.benzinga.com/markets/equities/26/12/63983966/stock-market-today-dow-jones-sp-500-futures-fall-ahead-of-fed-rate-decision-mod-snps-casy-in-focus"
+  "effect": "bad",
+  "title": "Microsoft slides about 4% as software stocks sink",
+  "summary": "Microsoft shares fell about 4% on Wednesday, in a weak day for software companies. Reports pointed to stricter European rules for its Azure cloud and analyst doubts about its AI products.",
+  "why": "Even giant companies can drop fast when investors worry about new rules or about whether a new product will pay off. That is why owning many companies helps.",
+  "source": "Forbes Middle East",
+  "url": "https://www.forbesmiddleeast.com/money/markets/microsoft-falls-4-as-software-stocks-sink"
  },
  {
   "date": "2026-12-09",
-  "tickers": [
-   "NVDA"
-  ],
-  "effect": "watch",
-  "title": "NVIDIA's extra time for its quarterly report runs out",
-  "summary": "NVIDIA told regulators on December 4 that its quarterly report would be late. The notice pointed to a board investigation and to weaknesses in its financial controls. The extension period ends around today, so investors are waiting to see the filing.",
-  "why": "Companies must file honest reports on time. A late report with control problems makes investors less sure about the numbers, and uncertainty often pushes a stock's price down until things are cleared up.",
-  "source": "Investing.com",
-  "url": "https://investing.com/news/economy-news/nvidia-10q-filing-deadline-fed-decision-ahead--whats-moving-markets-5075663"
- },
- {
-  "date": "2026-12-02",
   "tickers": [
    "AVGO",
    "NVDA",
@@ -44,10 +32,10 @@
    "AMD"
   ],
   "effect": "watch",
-  "title": "Broadcom results due after Wednesday's close",
-  "summary": "Broadcom shares its quarterly results after the market closes on Wednesday, December 9. The company had forecast about $34.8 billion in sales, with $21.7 billion from AI chips. Investors also want to hear whether a reported cut in orders from Google is real.",
-  "why": "Broadcom builds custom AI chips for big tech companies. Its results act like a report card for AI spending, so they can move other chip stocks too.",
-  "source": "The Motley Fool",
-  "url": "https://fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9"
+  "title": "Broadcom reports results after the close",
+  "summary": "Broadcom shares its quarterly results after Wednesday's close. In its last report, the company said it expected about $34.8 billion in sales this quarter, including $21.7 billion from AI chips.",
+  "why": "Broadcom sells to the same big AI customers as NVIDIA, TSMC and AMD. Its report is a clue about how much companies are still spending on AI.",
+  "source": "Broadcom (SEC filing)",
+  "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000076/avgo-08022026x8kxex99.htm"
  }
 ]
