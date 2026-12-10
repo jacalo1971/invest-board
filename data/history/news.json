@@ -3349,5 +3349,53 @@
   "why": "Inflation is what the Fed is fighting. If prices are still rising fast, the Fed may raise rates again, which can make stocks fall. A cooler report could help stocks.",
   "source": "Continuum Economics",
   "url": "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm"
+ },
+ {
+  "date": "2026-12-10",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "watch",
+  "title": "Core inflation stays above the Fed's goal",
+  "summary": "The government's November price report showed total prices dipped 0.1% for the month, mostly because gasoline got much cheaper. Without food and energy, prices still rose 0.2% for the month and 2.9% over the year. Overall prices are up 3.7% from a year ago.",
+  "why": "The Fed raised interest rates the day before to fight inflation. Sticky core inflation makes more rate hikes more likely, and higher rates usually weigh on stock prices.",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+ },
+ {
+  "date": "2026-12-10",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "bad",
+  "title": "Almost every stock falls in a broad selloff",
+  "summary": "Stocks dropped sharply across the board after the inflation report. The S&P 500 fell more than 2%, and nearly all of the companies in it ended lower. Tech and chip stocks were hit the hardest.",
+  "why": "When almost everything falls together, the cause is usually big news about the whole economy, like inflation or interest rates, not one company's problems.",
+  "source": "AP",
+  "url": "https://lancasteronline.com/business/stock_market/dow-drops-1-000-points-following-the-latest-reminder-that-inflation-remains-too-high/article_e5449ae8-26d3-5a64-88da-eb9ac2f9c131.html"
+ },
+ {
+  "date": "2026-12-10",
+  "tickers": [
+   "NVDA"
+  ],
+  "effect": "watch",
+  "title": "NVIDIA's CEO faces a secret House hearing",
+  "summary": "Jensen Huang went before the House Intelligence Committee in a classified session, his third trip to Congress in about a week. Lawmakers want to know if Chinese spying aimed at NVIDIA put national security at risk. Because the hearing is closed, little of what was said may become public.",
+  "why": "Questions from the government can lead to new rules on who NVIDIA may sell chips to. That uncertainty is one reason the stock is at its lowest price in a year.",
+  "source": "NPR",
+  "url": "https://www.npr.org/2026/12/10/nx-s1-6069777/nvidias-ceo-jensen-huang-returns-to-the-hill-for-another-congressional-hearing"
+ },
+ {
+  "date": "2026-12-10",
+  "tickers": [
+   "AVGO"
+  ],
+  "effect": "good",
+  "title": "Broadcom rises while the market drops",
+  "summary": "Broadcom's stock gained about 2% on a day when most stocks fell. Investors were reacting to its strong AI chip results from the night before. News reports said Broadcom helped keep the market's losses from being even bigger.",
+  "why": "A stock that rises on a bad day shows that real results can matter more than the general mood. It is a good example of company news versus market news.",
+  "source": "AP",
+  "url": "https://www.rutlandherald.com/news/business/most-us-stocks-fall-following-the-latest-inflation-update-but-broadcom-helps-keep-losses-in/article_62d4cf1f-7e31-5858-af18-e89765488c6a.html"
  }
 ]

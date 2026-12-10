@@ -1,32 +1,37 @@
 [
  {
   "kind": "takeaway",
-  "title": "What to watch at the open",
-  "text": "Today starts with two big tests. At 8:30 a.m. New York time, the government shares its monthly inflation report, just one day after the Fed raised rates. Overnight, Broadcom posted a huge AI quarter and NVIDIA filed its late quarterly report, which lists several government investigations. Yesterday SPY closed at $724.75 and QQQ at $653.69. Expect a jumpy morning, and remember that the first hour of trading is often the noisiest."
+  "title": "How the day closed",
+  "text": "It was a rough day. The S&P 500 fund (SPY) fell 2.9% and the Nasdaq 100 fund (QQQ) fell 3.3%. Almost every stock dropped. The trigger was this morning's inflation report: prices are still rising faster than the Fed wants, one day after the Fed raised interest rates. Chip and AI stocks fell the most. Broadcom was the one stock on our list that went up. Days like this feel scary, but big drops have happened many times before, and the market has always moved on from them over time."
  },
  {
   "kind": "alert",
-  "title": "Inflation report at 8:30 a.m.",
-  "text": "The Consumer Price Index (CPI) measures how fast everyday prices are rising. The Fed raised rates yesterday to fight inflation, so a hot number could make people expect even more hikes, and a cool number could bring relief. The 10-year Treasury yield averaged 4.97% in November, up from 4.14% a year earlier, which already puts pressure on stock prices."
+  "title": "NVIDIA is at its 52-week low",
+  "text": "NVIDIA fell 5.5% to $125.57. That is right at the bottom of its 52-week range (the lowest price in the past year was $124.50). Its CEO spoke to a closed-door House committee today, and the company just filed a late report that lists government investigations. Analysts' average price target is still about $253, roughly double today's price, which shows how much people disagree about this stock right now."
  },
  {
   "kind": "alert",
-  "title": "Broadcom's big AI quarter",
-  "text": "Broadcom said it sold $22.3 billion of AI chips last quarter, about 245% more than a year ago, and expects about $26.0 billion next quarter. Shares rose only a little after hours. The stock closed at $316.37, near the bottom of its 52-week range, so investors are weighing great results against worries about how long the AI building boom can last."
+  "title": "AI hardware fell harder than AI giants",
+  "text": "The companies that make AI parts fell the most: Vertiv dropped 7.9%, AMD 6.9%, NVIDIA 5.5% and TSMC 4.7%. The big companies that use AI, like Microsoft (down 3.6%), Alphabet (down 3.7%) and Amazon (down 3.0%), fell less. Meta barely moved (down 0.3%). Stocks with a high beta, meaning they usually swing more than the market, did exactly that today."
  },
  {
   "kind": "alert",
-  "title": "NVIDIA's late report is in",
-  "text": "NVIDIA filed its quarterly report on December 9, after missing the normal deadline for the first time since 2006. The report says the SEC, the Justice Department and the Commerce Department are investigating matters tied to some customers. NVIDIA also said earlier checks of its money controls should no longer be relied on. The stock closed at $132.82, only 7% above its 52-week low."
+  "title": "Broadcom went up on a down day",
+  "text": "Broadcom rose 2.0% to $322.66 while almost everything else fell. Last night it reported a very strong quarter for AI chip sales. When one stock rises while the whole market drops, it usually means investors care a lot about that company's own news."
+ },
+ {
+  "kind": "alert",
+  "title": "Safer holdings fell less",
+  "text": "Lockheed Martin fell only 0.6% and the dividend fund SCHD fell 2.4%. Industrials and consumer staples were the least bad sectors on Nasdaq (both down about 0.7%), while real estate (down 2.9%) and technology (down 2.6%) were the worst. Mixing different kinds of investments is what softens days like this."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 88: What is an auditor?",
-  "text": "An auditor is an outside accounting firm that checks a company's financial reports, a bit like a teacher grading homework. When the auditor signs off, investors can trust the numbers more. If that sign-off is pulled back, as just happened with one of NVIDIA's past control reports, it does not mean the numbers are wrong. It means investors should be more careful until the problems are fixed."
+  "title": "Lesson 89: What is core inflation?",
+  "text": "Inflation is how fast prices rise. Core inflation is the same idea, but it leaves out food and energy, like groceries and gasoline. Those prices jump around a lot, so removing them shows the steadier trend underneath. In November, gas got much cheaper, so total prices fell a little for the month. But core prices still rose 0.2%, and core inflation is 2.9% over the past year, above the Fed's 2% goal. That is why the Fed watches core so closely, and why the market did not cheer today."
  },
  {
   "kind": "coverage",
   "title": "Where the data comes from",
-  "text": "Prices, daily changes, 52-week ranges, beta and analyst targets come from Financial Modeling Prep (end of day, Dec 9). Analyst targets cover NVDA, TSM, AMD, GOOGL, AMZN, MSFT, META, LMT and GE only. The 10-year Treasury yield comes from Alpha Vantage (monthly, through November). News comes from company filings and public reports. This page is for learning only; it is not financial advice."
+  "text": "Prices, daily changes, 52-week ranges, beta and analyst targets come from Financial Modeling Prep (close of Dec 10). Analyst targets cover NVDA, TSM, AMD, GOOGL, AMZN, MSFT, META, LMT and GE only. Sector moves are averages for Nasdaq stocks. The 10-year Treasury yield comes from Alpha Vantage (monthly, through November). News comes from news reports, each linked to its source. Risk scores and scenarios are simple math, not predictions. This is for learning only, not financial advice."
  }
 ]

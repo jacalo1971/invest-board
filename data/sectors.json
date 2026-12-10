@@ -1,46 +1,46 @@
 [
  {
+  "sector": "Consumer Defensive",
+  "change_pct": -0.68
+ },
+ {
   "sector": "Industrials",
-  "change_pct": 3.0
- },
- {
-  "sector": "Real Estate",
-  "change_pct": 2.59
- },
- {
-  "sector": "Utilities",
-  "change_pct": 1.64
- },
- {
-  "sector": "Technology",
-  "change_pct": 1.42
- },
- {
-  "sector": "Energy",
-  "change_pct": 0.87
+  "change_pct": -0.68
  },
  {
   "sector": "Basic Materials",
-  "change_pct": 0.6
- },
- {
-  "sector": "Financial Services",
-  "change_pct": -0.11
- },
- {
-  "sector": "Healthcare",
-  "change_pct": -0.2
- },
- {
-  "sector": "Consumer Defensive",
-  "change_pct": -0.35
- },
- {
-  "sector": "Communication Services",
-  "change_pct": -1.1
+  "change_pct": -1.13
  },
  {
   "sector": "Consumer Cyclical",
-  "change_pct": -1.43
+  "change_pct": -1.28
+ },
+ {
+  "sector": "Financial Services",
+  "change_pct": -1.42
+ },
+ {
+  "sector": "Energy",
+  "change_pct": -1.51
+ },
+ {
+  "sector": "Healthcare",
+  "change_pct": -1.63
+ },
+ {
+  "sector": "Utilities",
+  "change_pct": -1.77
+ },
+ {
+  "sector": "Communication Services",
+  "change_pct": -1.84
+ },
+ {
+  "sector": "Technology",
+  "change_pct": -2.64
+ },
+ {
+  "sector": "Real Estate",
+  "change_pct": -2.86
  }
 ]
