@@ -3310,5 +3310,44 @@
   "why": "Broadcom sells to the same big AI customers as NVIDIA, TSMC and AMD. Its report is a clue about how much companies are still spending on AI.",
   "source": "Broadcom (SEC filing)",
   "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000076/avgo-08022026x8kxex99.htm"
+ },
+ {
+  "date": "2026-12-09",
+  "tickers": [
+   "AVGO",
+   "NVDA",
+   "TSM",
+   "AMD"
+  ],
+  "effect": "good",
+  "title": "Broadcom's AI chip sales jump 245%",
+  "summary": "Broadcom reported quarterly sales of about $35.4 billion, with $22.3 billion coming from AI chips. That AI number is about 245% higher than a year ago. The company expects about $26.0 billion in AI chip sales next quarter.",
+  "why": "Broadcom sells custom AI chips to the same big tech companies that buy from NVIDIA, AMD and TSMC. Strong demand at Broadcom is a sign that companies are still spending heavily on AI hardware.",
+  "source": "Broadcom (SEC filing)",
+  "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+ },
+ {
+  "date": "2026-12-09",
+  "tickers": [
+   "NVDA"
+  ],
+  "effect": "bad",
+  "title": "NVIDIA files its late report and lists investigations",
+  "summary": "NVIDIA turned in its quarterly report after missing the usual deadline, the first time since 2006. The report says three government agencies are looking into matters tied to some customers. It also says some earlier reviews of its internal money controls should no longer be relied on.",
+  "why": "Investigations and weak controls add uncertainty, and investors usually pay less for a stock when there is more uncertainty. This does not mean the business is failing, but it is a risk worth watching.",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+ },
+ {
+  "date": "2026-12-10",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "watch",
+  "title": "November inflation report comes out today",
+  "summary": "The government releases its Consumer Price Index for November at 8:30 a.m. New York time. It comes one day after the Fed raised interest rates. Forecasters expect gas prices to ease while other prices stay firm.",
+  "why": "Inflation is what the Fed is fighting. If prices are still rising fast, the Fed may raise rates again, which can make stocks fall. A cooler report could help stocks.",
+  "source": "Continuum Economics",
+  "url": "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm"
  }
 ]

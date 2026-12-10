@@ -1,37 +1,32 @@
 [
  {
   "kind": "takeaway",
-  "title": "How the day closed",
-  "text": "The Fed raised interest rates today, but the big index funds barely moved. SPY ended up 0.05% and QQQ up 0.61%. Under the surface it was a split day: chip and AI hardware stocks rose (AMD +4.6%, Vertiv +3.4%, NVIDIA +2.3%), while Microsoft fell 4.0%. Broadcom reports its results after the close, so tomorrow can look different."
+  "title": "What to watch at the open",
+  "text": "Today starts with two big tests. At 8:30 a.m. New York time, the government shares its monthly inflation report, just one day after the Fed raised rates. Overnight, Broadcom posted a huge AI quarter and NVIDIA filed its late quarterly report, which lists several government investigations. Yesterday SPY closed at $724.75 and QQQ at $653.69. Expect a jumpy morning, and remember that the first hour of trading is often the noisiest."
  },
  {
   "kind": "alert",
-  "title": "The Fed raised rates",
-  "text": "The Federal Reserve raised its key rate by 0.25 points, to a range of 4.00% to 4.25%. All 12 voting members agreed. Officials also signaled more hikes are possible in 2027. Higher rates make borrowing more expensive, which can slow down companies and the economy."
+  "title": "Inflation report at 8:30 a.m.",
+  "text": "The Consumer Price Index (CPI) measures how fast everyday prices are rising. The Fed raised rates yesterday to fight inflation, so a hot number could make people expect even more hikes, and a cool number could bring relief. The 10-year Treasury yield averaged 4.97% in November, up from 4.14% a year earlier, which already puts pressure on stock prices."
  },
  {
   "kind": "alert",
-  "title": "Microsoft had a rough day",
-  "text": "Microsoft dropped 4.0% to $457.89. News reports pointed to new rules in Europe for its Azure cloud business and doubts from some analysts about how much money its AI tools will make. One bad day does not change a company, but it shows how fast feelings can shift."
+  "title": "Broadcom's big AI quarter",
+  "text": "Broadcom said it sold $22.3 billion of AI chips last quarter, about 245% more than a year ago, and expects about $26.0 billion next quarter. Shares rose only a little after hours. The stock closed at $316.37, near the bottom of its 52-week range, so investors are weighing great results against worries about how long the AI building boom can last."
  },
  {
   "kind": "alert",
-  "title": "Broadcom reports tonight",
-  "text": "Broadcom shares its quarterly results after the market closes. The company told investors to expect about $34.8 billion in sales, with $21.7 billion from AI chips. Its numbers can move NVIDIA, TSMC and AMD too, because they all sell to the same AI customers."
- },
- {
-  "kind": "alert",
-  "title": "AI builders beat AI users today",
-  "text": "Companies that make the parts for AI (chips, power and cooling) rose today. Companies that use AI in their products, like Microsoft, Meta, Amazon and Alphabet, all fell. This is a good reminder that two groups can both be 'AI stocks' and still move in opposite directions."
+  "title": "NVIDIA's late report is in",
+  "text": "NVIDIA filed its quarterly report on December 9, after missing the normal deadline for the first time since 2006. The report says the SEC, the Justice Department and the Commerce Department are investigating matters tied to some customers. NVIDIA also said earlier checks of its money controls should no longer be relied on. The stock closed at $132.82, only 7% above its 52-week low."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 87: What is a regulator?",
-  "text": "A regulator is a government group that writes and enforces the rules for a business area. In Europe, regulators just put Microsoft's Azure cloud under stricter rules meant to keep competition fair. New rules can mean extra costs or limits on how a company sells, so investors watch regulators closely. It is a risk you cannot see on a price chart, which is one more reason not to put all your money in one company."
+  "title": "Lesson 88: What is an auditor?",
+  "text": "An auditor is an outside accounting firm that checks a company's financial reports, a bit like a teacher grading homework. When the auditor signs off, investors can trust the numbers more. If that sign-off is pulled back, as just happened with one of NVIDIA's past control reports, it does not mean the numbers are wrong. It means investors should be more careful until the problems are fixed."
  },
  {
   "kind": "coverage",
   "title": "Where the data comes from",
-  "text": "Prices, 52-week ranges, beta and analyst targets come from Financial Modeling Prep (end of day, Dec 9). Analyst targets cover NVDA, TSM, AMD, GOOGL, AMZN, MSFT, META, LMT and GE only. The 10-year Treasury yield comes from Alpha Vantage (monthly). News comes from public reports. This is for learning, not financial advice."
+  "text": "Prices, daily changes, 52-week ranges, beta and analyst targets come from Financial Modeling Prep (end of day, Dec 9). Analyst targets cover NVDA, TSM, AMD, GOOGL, AMZN, MSFT, META, LMT and GE only. The 10-year Treasury yield comes from Alpha Vantage (monthly, through November). News comes from company filings and public reports. This page is for learning only; it is not financial advice."
  }
 ]
