@@ -1,32 +1,37 @@
 [
  {
   "kind": "takeaway",
-  "title": "What to watch at the open",
-  "text": "Thursday was a hard day. The S&P 500 fund (SPY) fell 2.9% and the Nasdaq 100 fund (QQQ) fell 3.2%. Overnight, stock markets in Asia and Europe also dropped, and oil got cheaper. The S&P 500 is now about 10% below its record high. When trading starts this morning, watch the chip stocks that fell the most yesterday, like NVIDIA, AMD and Vertiv: do they keep sliding, or bounce back a little? The next big inflation report, on prices that businesses pay, comes out Tuesday."
+  "title": "How the day closed",
+  "text": "Friday brought a small bounce after Thursday's big drop. The S&P 500 fund (SPY) rose 0.3% to $705.32 and the Nasdaq 100 fund (QQQ) rose 1.2% to $640.34. Chip and tech stocks led the way: Broadcom jumped 8.7%, Meta 5.9% and AMD 3.1%. Not everything went up. Utility stocks and Alphabet fell. One good day does not erase a bad one: SPY is still about 10% below its high. Next week, the big date is Tuesday, when a new report shows the prices businesses pay."
  },
  {
   "kind": "alert",
-  "title": "NVIDIA is right at its one-year low",
-  "text": "NVIDIA closed at $125.57. Its lowest price in the past year is $124.50, so it is only about 1% above that floor. It is also 48% below its high of $243.37 from October. If it closes under $124.50, that would be a new 52-week low. Analysts' average price target is about $253, roughly double today's price, which shows how much people disagree about this stock right now."
+  "title": "Broadcom leads the bounce",
+  "text": "Broadcom closed at $350.80, up 8.7%, its second strong day after its quarterly results. Sales grew 97% from a year ago, and the company raised its forecast for AI chip sales next year to $125 billion, up from $115 billion. It also raised its dividend and plans a $20 billion stock buyback. Even after this jump, the stock is still 29% below its high of $495."
  },
  {
   "kind": "alert",
-  "title": "Rocket Lab and Vertiv are furthest from their highs",
-  "text": "Rocket Lab is 62% below its 52-week high and Vertiv is 55% below. They also have the highest risk scores on our list (9.8 and 8.3 out of 10). That makes sense: both have a high beta, which means they usually swing much more than the overall market, in both directions."
+  "title": "NVIDIA touched a new one-year low, then bounced",
+  "text": "NVIDIA's lowest price of the past year is now $123.88, a bit under the old low of $124.50. That means it dipped to a new low before buyers stepped in. It closed at $127.32, up 1.4%. It is still 48% below its October high of $243.37, and it carries a high risk score of 6.8 out of 10."
  },
  {
   "kind": "alert",
-  "title": "The steadier names are holding up",
-  "text": "Some holdings are much closer to their highs: the dividend fund SCHD is only 6% below its high, Eli Lilly 7%, SPY 10% and Lockheed Martin 11%. These also have low risk scores (between 1.8 and 3.3). Owning a mix of calm and wild investments is one way to make hard weeks feel less bumpy."
+  "title": "Alphabet is close to its one-year low",
+  "text": "Alphabet (Google) fell 1.2% to $268.85 on a day when most tech stocks rose. Its lowest price in the past year is $262.07, so it is only about 3% above that floor, and 34% below its high. Analysts' average target is about $402, which shows how much people disagree about where it goes next."
+ },
+ {
+  "kind": "alert",
+  "title": "Utility stocks had the worst day",
+  "text": "Utilities were the weakest group on the Nasdaq, down 3.4% on average. Utilities are companies that sell electricity, gas and water. They often struggle when interest rates rise, and the Federal Reserve raised its key rate this week to a range of 4% to 4.25%. Today's lesson explains why."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 90: What is a drawdown?",
-  "text": "A drawdown is how far something has fallen from its highest point. If a stock hit $100 and now trades at $70, its drawdown is 30%. Here is the tricky part: to get back to $100 from $70, it has to rise about 43%, not 30%, because it is growing from a smaller number. That is why big drops take a long time to recover from. Right now NVIDIA is in a 48% drawdown, while the S&P 500 fund is in about a 10% drawdown. Looking at drawdowns helps you understand how bumpy a stock can get before you own it."
+  "title": "Lesson 91: Why do utility stocks dislike higher interest rates?",
+  "text": "Utility companies run power plants and pipes, which cost a lot to build, so they borrow a lot of money. When interest rates go up, those loans get more expensive, and that eats into profits. Many people also buy utility stocks for their steady dividends, the cash a company pays its owners. But when safe bonds start paying close to 5%, as the 10-year Treasury did in recent months, some of those people switch to bonds instead. Both things can push utility stocks down when rates rise. This is a good example of how one big number, interest rates, can move a whole group of stocks at once."
  },
  {
   "kind": "coverage",
   "title": "Where the data comes from",
-  "text": "Prices, daily changes, 52-week ranges, beta and analyst targets come from Financial Modeling Prep (close of Dec 10; markets had not opened yet when this was written). Analyst targets cover NVDA, TSM, AMD, GOOGL, AMZN, MSFT, META, LMT and GE only. P/E and debt numbers are carried over from the last update. Sector moves are averages for Nasdaq stocks. The 10-year Treasury yield comes from Alpha Vantage (monthly averages). News comes from AP, Bloomberg and the U.S. Bureau of Labor Statistics. This is information for learning, not financial advice."
+  "text": "Prices, daily changes, 52-week ranges, beta and analyst targets come from Financial Modeling Prep (close of Dec 11). Analyst targets cover NVDA, TSM, AMD, GOOGL, AMZN, MSFT, META, LMT and GE only. P/E and debt numbers are carried over from the last update. Sector moves are averages for Nasdaq stocks. The 10-year Treasury yield comes from Alpha Vantage (monthly averages). News comes from The Motley Fool, the Federal Reserve, NPR, Wisevoter and the U.S. Bureau of Labor Statistics. This is information for learning, not financial advice."
  }
 ]

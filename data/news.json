@@ -1,39 +1,44 @@
 [
  {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "tickers": [
-   "ALL"
+   "AVGO",
+   "NVDA",
+   "TSM",
+   "AMD"
   ],
-  "effect": "watch",
-  "title": "The S&P 500 ends about 10% below its record",
-  "summary": "Thursday's selloff pulled the S&P 500 down 2.9%, the Dow down 1,586 points (3.1%) and the Nasdaq down 3%. Nearly every stock in the S&P 500 lost ground. That leaves the index 9.9% under its all-time high.",
-  "why": "A drop of about 10% from a peak is often called a correction. Corrections are a normal part of investing and happen fairly often, even in good decades. Knowing that can make a scary day easier to sit through.",
-  "source": "AP",
-  "url": "https://www.timesfreepress.com/news/2026/dec/10/the-sp-500-sinks-2-9-and-the-dow-drops-1500-in-a-wipeout-on-wall-street/"
+  "effect": "good",
+  "title": "Broadcom jumps again after strong results",
+  "summary": "Broadcom shares rose for a second day, closing up about 8.7%. The chip maker said sales grew 97% from a year earlier and raised its forecast for AI chip sales next year to $125 billion. It also raised its dividend and announced a $20 billion plan to buy back its own shares.",
+  "why": "When a big chip company says demand for AI chips is still growing, investors often feel better about other chip makers too. That is part of why NVIDIA, AMD and TSMC also rose today.",
+  "source": "The Motley Fool",
+  "url": "https://www.fool.com/investing/2026/12/11/why-broadcom-stock-is-jumping-again/"
  },
  {
   "date": "2026-12-11",
   "tickers": [
-   "ALL"
+   "ALL",
+   "QQQ",
+   "SPY"
   ],
   "effect": "watch",
-  "title": "Markets in Asia and Europe follow Wall Street lower",
-  "summary": "On Friday, stocks in Asia and Europe fell after the big U.S. drop. Oil prices also went down. Investors around the world are worried that inflation will keep interest rates high.",
-  "why": "Markets around the world are connected, so a bad day in one place often spreads. Cheaper oil is a small bright spot, because lower fuel costs can help slow inflation over time.",
-  "source": "AP (via U.S. News)",
-  "url": "https://www.usnews.com/news/business/articles/2026-12-10/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling"
+  "title": "Stocks bounce back a little after Thursday's drop",
+  "summary": "After one of the worst days of the year on Thursday, U.S. stocks rose on Friday, led by chip and big tech stocks. The bounce was much smaller than the drop: the S&P 500 fund closed up only 0.3%, while the Nasdaq 100 fund gained 1.2%.",
+  "why": "A small rise after a big fall is called a rebound. It is nice to see, but it does not mean the worries are gone. Investors are still watching inflation and interest rates.",
+  "source": "Wisevoter",
+  "url": "https://wisevoter.com/world/us/2026/12/11/dow-rebounds-after-thursday-sell-off"
  },
  {
-  "date": "2026-12-10",
+  "date": "2026-12-09",
   "tickers": [
-   "NVDA"
+   "ALL"
   ],
-  "effect": "watch",
-  "title": "An AI data center builder's cash problems weigh on tech",
-  "summary": "Nscale, a private company that builds AI data centers and has financing from NVIDIA, has warned in a filing that it will need more money. Bloomberg reported that worries about its cash crunch pushed Nasdaq 100 futures lower on Thursday.",
-  "why": "Companies like Nscale buy huge amounts of AI chips. If they struggle to pay for their plans, investors worry that demand for chips from NVIDIA and others could slow down.",
-  "source": "Bloomberg",
-  "url": "https://bloomberg.com/news/articles/2026-12-10/nasdaq-100-futures-fall-as-nscale-s-cash-crunch-hits-sentiment"
+  "effect": "bad",
+  "title": "The Fed raises rates and hints at more in 2027",
+  "summary": "The Federal Reserve raised its main interest rate by a quarter of a percentage point, to a range of 4% to 4.25%. All 12 voting members agreed. The Fed said inflation is still too high, and its members' forecasts point to more increases next year.",
+  "why": "Higher interest rates make borrowing more expensive for people and companies. That can slow the economy and lower stock prices, especially for companies that borrow a lot, like utilities.",
+  "source": "Federal Reserve",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
  },
  {
   "date": "2026-12-11",
@@ -42,8 +47,8 @@
   ],
   "effect": "watch",
   "title": "Next inflation check comes Tuesday",
-  "summary": "The U.S. Bureau of Labor Statistics will publish the November Producer Price Index (PPI) on Tuesday, December 15, at 8:30 a.m. Eastern time. PPI tracks the prices businesses receive for the things they sell.",
-  "why": "Rising business costs often get passed on to shoppers later. After this week's hot consumer inflation report, investors will watch PPI for clues about what the Fed may do next.",
+  "summary": "The government will publish its producer price index on Tuesday. This report tracks the prices that businesses pay for goods and services. It comes after a consumer inflation report that was hotter than hoped.",
+  "why": "Prices that businesses pay often get passed on to shoppers later. If this report is high, investors may expect the Fed to keep raising rates, which can push stocks down.",
   "source": "U.S. Bureau of Labor Statistics",
   "url": "https://www.bls.gov/schedule/news_release/ppi.htm"
  }

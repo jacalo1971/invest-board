@@ -3445,5 +3445,34 @@
   "why": "Rising business costs often get passed on to shoppers later. After this week's hot consumer inflation report, investors will watch PPI for clues about what the Fed may do next.",
   "source": "U.S. Bureau of Labor Statistics",
   "url": "https://www.bls.gov/schedule/news_release/ppi.htm"
+ },
+ {
+  "date": "2026-12-11",
+  "tickers": [
+   "AVGO",
+   "NVDA",
+   "TSM",
+   "AMD"
+  ],
+  "effect": "good",
+  "title": "Broadcom jumps again after strong results",
+  "summary": "Broadcom shares rose for a second day, closing up about 8.7%. The chip maker said sales grew 97% from a year earlier and raised its forecast for AI chip sales next year to $125 billion. It also raised its dividend and announced a $20 billion plan to buy back its own shares.",
+  "why": "When a big chip company says demand for AI chips is still growing, investors often feel better about other chip makers too. That is part of why NVIDIA, AMD and TSMC also rose today.",
+  "source": "The Motley Fool",
+  "url": "https://www.fool.com/investing/2026/12/11/why-broadcom-stock-is-jumping-again/"
+ },
+ {
+  "date": "2026-12-11",
+  "tickers": [
+   "ALL",
+   "QQQ",
+   "SPY"
+  ],
+  "effect": "watch",
+  "title": "Stocks bounce back a little after Thursday's drop",
+  "summary": "After one of the worst days of the year on Thursday, U.S. stocks rose on Friday, led by chip and big tech stocks. The bounce was much smaller than the drop: the S&P 500 fund closed up only 0.3%, while the Nasdaq 100 fund gained 1.2%.",
+  "why": "A small rise after a big fall is called a rebound. It is nice to see, but it does not mean the worries are gone. Investors are still watching inflation and interest rates.",
+  "source": "Wisevoter",
+  "url": "https://wisevoter.com/world/us/2026/12/11/dow-rebounds-after-thursday-sell-off"
  }
 ]

@@ -448,5 +448,10 @@
   "date": "2026-12-11",
   "title": "Lesson 90: What is a drawdown?",
   "text": "A drawdown is how far something has fallen from its highest point. If a stock hit $100 and now trades at $70, its drawdown is 30%. Here is the tricky part: to get back to $100 from $70, it has to rise about 43%, not 30%, because it is growing from a smaller number. That is why big drops take a long time to recover from. Right now NVIDIA is in a 48% drawdown, while the S&P 500 fund is in about a 10% drawdown. Looking at drawdowns helps you understand how bumpy a stock can get before you own it."
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Lesson 91: Why do utility stocks dislike higher interest rates?",
+  "text": "Utility companies run power plants and pipes, which cost a lot to build, so they borrow a lot of money. When interest rates go up, those loans get more expensive, and that eats into profits. Many people also buy utility stocks for their steady dividends, the cash a company pays its owners. But when safe bonds start paying close to 5%, as the 10-year Treasury did in recent months, some of those people switch to bonds instead. Both things can push utility stocks down when rates rise. This is a good example of how one big number, interest rates, can move a whole group of stocks at once."
  }
 ]
