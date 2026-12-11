@@ -1,11 +1,11 @@
 [
  {
-  "sector": "Consumer Defensive",
-  "change_pct": -0.68
+  "sector": "Industrials",
+  "change_pct": -0.62
  },
  {
-  "sector": "Industrials",
-  "change_pct": -0.68
+  "sector": "Consumer Defensive",
+  "change_pct": -0.69
  },
  {
   "sector": "Basic Materials",
@@ -13,7 +13,7 @@
  },
  {
   "sector": "Consumer Cyclical",
-  "change_pct": -1.28
+  "change_pct": -1.26
  },
  {
   "sector": "Financial Services",

@@ -1,37 +1,32 @@
 [
  {
   "kind": "takeaway",
-  "title": "How the day closed",
-  "text": "It was a rough day. The S&P 500 fund (SPY) fell 2.9% and the Nasdaq 100 fund (QQQ) fell 3.3%. Almost every stock dropped. The trigger was this morning's inflation report: prices are still rising faster than the Fed wants, one day after the Fed raised interest rates. Chip and AI stocks fell the most. Broadcom was the one stock on our list that went up. Days like this feel scary, but big drops have happened many times before, and the market has always moved on from them over time."
+  "title": "What to watch at the open",
+  "text": "Thursday was a hard day. The S&P 500 fund (SPY) fell 2.9% and the Nasdaq 100 fund (QQQ) fell 3.2%. Overnight, stock markets in Asia and Europe also dropped, and oil got cheaper. The S&P 500 is now about 10% below its record high. When trading starts this morning, watch the chip stocks that fell the most yesterday, like NVIDIA, AMD and Vertiv: do they keep sliding, or bounce back a little? The next big inflation report, on prices that businesses pay, comes out Tuesday."
  },
  {
   "kind": "alert",
-  "title": "NVIDIA is at its 52-week low",
-  "text": "NVIDIA fell 5.5% to $125.57. That is right at the bottom of its 52-week range (the lowest price in the past year was $124.50). Its CEO spoke to a closed-door House committee today, and the company just filed a late report that lists government investigations. Analysts' average price target is still about $253, roughly double today's price, which shows how much people disagree about this stock right now."
+  "title": "NVIDIA is right at its one-year low",
+  "text": "NVIDIA closed at $125.57. Its lowest price in the past year is $124.50, so it is only about 1% above that floor. It is also 48% below its high of $243.37 from October. If it closes under $124.50, that would be a new 52-week low. Analysts' average price target is about $253, roughly double today's price, which shows how much people disagree about this stock right now."
  },
  {
   "kind": "alert",
-  "title": "AI hardware fell harder than AI giants",
-  "text": "The companies that make AI parts fell the most: Vertiv dropped 7.9%, AMD 6.9%, NVIDIA 5.5% and TSMC 4.7%. The big companies that use AI, like Microsoft (down 3.6%), Alphabet (down 3.7%) and Amazon (down 3.0%), fell less. Meta barely moved (down 0.3%). Stocks with a high beta, meaning they usually swing more than the market, did exactly that today."
+  "title": "Rocket Lab and Vertiv are furthest from their highs",
+  "text": "Rocket Lab is 62% below its 52-week high and Vertiv is 55% below. They also have the highest risk scores on our list (9.8 and 8.3 out of 10). That makes sense: both have a high beta, which means they usually swing much more than the overall market, in both directions."
  },
  {
   "kind": "alert",
-  "title": "Broadcom went up on a down day",
-  "text": "Broadcom rose 2.0% to $322.66 while almost everything else fell. Last night it reported a very strong quarter for AI chip sales. When one stock rises while the whole market drops, it usually means investors care a lot about that company's own news."
- },
- {
-  "kind": "alert",
-  "title": "Safer holdings fell less",
-  "text": "Lockheed Martin fell only 0.6% and the dividend fund SCHD fell 2.4%. Industrials and consumer staples were the least bad sectors on Nasdaq (both down about 0.7%), while real estate (down 2.9%) and technology (down 2.6%) were the worst. Mixing different kinds of investments is what softens days like this."
+  "title": "The steadier names are holding up",
+  "text": "Some holdings are much closer to their highs: the dividend fund SCHD is only 6% below its high, Eli Lilly 7%, SPY 10% and Lockheed Martin 11%. These also have low risk scores (between 1.8 and 3.3). Owning a mix of calm and wild investments is one way to make hard weeks feel less bumpy."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 89: What is core inflation?",
-  "text": "Inflation is how fast prices rise. Core inflation is the same idea, but it leaves out food and energy, like groceries and gasoline. Those prices jump around a lot, so removing them shows the steadier trend underneath. In November, gas got much cheaper, so total prices fell a little for the month. But core prices still rose 0.2%, and core inflation is 2.9% over the past year, above the Fed's 2% goal. That is why the Fed watches core so closely, and why the market did not cheer today."
+  "title": "Lesson 90: What is a drawdown?",
+  "text": "A drawdown is how far something has fallen from its highest point. If a stock hit $100 and now trades at $70, its drawdown is 30%. Here is the tricky part: to get back to $100 from $70, it has to rise about 43%, not 30%, because it is growing from a smaller number. That is why big drops take a long time to recover from. Right now NVIDIA is in a 48% drawdown, while the S&P 500 fund is in about a 10% drawdown. Looking at drawdowns helps you understand how bumpy a stock can get before you own it."
  },
  {
   "kind": "coverage",
   "title": "Where the data comes from",
-  "text": "Prices, daily changes, 52-week ranges, beta and analyst targets come from Financial Modeling Prep (close of Dec 10). Analyst targets cover NVDA, TSM, AMD, GOOGL, AMZN, MSFT, META, LMT and GE only. Sector moves are averages for Nasdaq stocks. The 10-year Treasury yield comes from Alpha Vantage (monthly, through November). News comes from news reports, each linked to its source. Risk scores and scenarios are simple math, not predictions. This is for learning only, not financial advice."
+  "text": "Prices, daily changes, 52-week ranges, beta and analyst targets come from Financial Modeling Prep (close of Dec 10; markets had not opened yet when this was written). Analyst targets cover NVDA, TSM, AMD, GOOGL, AMZN, MSFT, META, LMT and GE only. P/E and debt numbers are carried over from the last update. Sector moves are averages for Nasdaq stocks. The 10-year Treasury yield comes from Alpha Vantage (monthly averages). News comes from AP, Bloomberg and the U.S. Bureau of Labor Statistics. This is information for learning, not financial advice."
  }
 ]

@@ -443,5 +443,10 @@
   "date": "2026-12-10",
   "title": "Lesson 89: What is core inflation?",
   "text": "Inflation is how fast prices rise. Core inflation is the same idea, but it leaves out food and energy, like groceries and gasoline. Those prices jump around a lot, so removing them shows the steadier trend underneath. In November, gas got much cheaper, so total prices fell a little for the month. But core prices still rose 0.2%, and core inflation is 2.9% over the past year, above the Fed's 2% goal. That is why the Fed watches core so closely, and why the market did not cheer today."
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Lesson 90: What is a drawdown?",
+  "text": "A drawdown is how far something has fallen from its highest point. If a stock hit $100 and now trades at $70, its drawdown is 30%. Here is the tricky part: to get back to $100 from $70, it has to rise about 43%, not 30%, because it is growing from a smaller number. That is why big drops take a long time to recover from. Right now NVIDIA is in a 48% drawdown, while the S&P 500 fund is in about a 10% drawdown. Looking at drawdowns helps you understand how bumpy a stock can get before you own it."
  }
 ]

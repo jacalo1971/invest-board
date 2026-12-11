@@ -5,23 +5,23 @@
    "ALL"
   ],
   "effect": "watch",
-  "title": "Core inflation stays above the Fed's goal",
-  "summary": "The government's November price report showed total prices dipped 0.1% for the month, mostly because gasoline got much cheaper. Without food and energy, prices still rose 0.2% for the month and 2.9% over the year. Overall prices are up 3.7% from a year ago.",
-  "why": "The Fed raised interest rates the day before to fight inflation. Sticky core inflation makes more rate hikes more likely, and higher rates usually weigh on stock prices.",
-  "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+  "title": "The S&P 500 ends about 10% below its record",
+  "summary": "Thursday's selloff pulled the S&P 500 down 2.9%, the Dow down 1,586 points (3.1%) and the Nasdaq down 3%. Nearly every stock in the S&P 500 lost ground. That leaves the index 9.9% under its all-time high.",
+  "why": "A drop of about 10% from a peak is often called a correction. Corrections are a normal part of investing and happen fairly often, even in good decades. Knowing that can make a scary day easier to sit through.",
+  "source": "AP",
+  "url": "https://www.timesfreepress.com/news/2026/dec/10/the-sp-500-sinks-2-9-and-the-dow-drops-1500-in-a-wipeout-on-wall-street/"
  },
  {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "tickers": [
    "ALL"
   ],
-  "effect": "bad",
-  "title": "Almost every stock falls in a broad selloff",
-  "summary": "Stocks dropped sharply across the board after the inflation report. The S&P 500 fell more than 2%, and nearly all of the companies in it ended lower. Tech and chip stocks were hit the hardest.",
-  "why": "When almost everything falls together, the cause is usually big news about the whole economy, like inflation or interest rates, not one company's problems.",
-  "source": "AP",
-  "url": "https://lancasteronline.com/business/stock_market/dow-drops-1-000-points-following-the-latest-reminder-that-inflation-remains-too-high/article_e5449ae8-26d3-5a64-88da-eb9ac2f9c131.html"
+  "effect": "watch",
+  "title": "Markets in Asia and Europe follow Wall Street lower",
+  "summary": "On Friday, stocks in Asia and Europe fell after the big U.S. drop. Oil prices also went down. Investors around the world are worried that inflation will keep interest rates high.",
+  "why": "Markets around the world are connected, so a bad day in one place often spreads. Cheaper oil is a small bright spot, because lower fuel costs can help slow inflation over time.",
+  "source": "AP (via U.S. News)",
+  "url": "https://www.usnews.com/news/business/articles/2026-12-10/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling"
  },
  {
   "date": "2026-12-10",
@@ -29,22 +29,22 @@
    "NVDA"
   ],
   "effect": "watch",
-  "title": "NVIDIA's CEO faces a secret House hearing",
-  "summary": "Jensen Huang went before the House Intelligence Committee in a classified session, his third trip to Congress in about a week. Lawmakers want to know if Chinese spying aimed at NVIDIA put national security at risk. Because the hearing is closed, little of what was said may become public.",
-  "why": "Questions from the government can lead to new rules on who NVIDIA may sell chips to. That uncertainty is one reason the stock is at its lowest price in a year.",
-  "source": "NPR",
-  "url": "https://www.npr.org/2026/12/10/nx-s1-6069777/nvidias-ceo-jensen-huang-returns-to-the-hill-for-another-congressional-hearing"
+  "title": "An AI data center builder's cash problems weigh on tech",
+  "summary": "Nscale, a private company that builds AI data centers and has financing from NVIDIA, has warned in a filing that it will need more money. Bloomberg reported that worries about its cash crunch pushed Nasdaq 100 futures lower on Thursday.",
+  "why": "Companies like Nscale buy huge amounts of AI chips. If they struggle to pay for their plans, investors worry that demand for chips from NVIDIA and others could slow down.",
+  "source": "Bloomberg",
+  "url": "https://bloomberg.com/news/articles/2026-12-10/nasdaq-100-futures-fall-as-nscale-s-cash-crunch-hits-sentiment"
  },
  {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "tickers": [
-   "AVGO"
+   "ALL"
   ],
-  "effect": "good",
-  "title": "Broadcom rises while the market drops",
-  "summary": "Broadcom's stock gained about 2% on a day when most stocks fell. Investors were reacting to its strong AI chip results from the night before. News reports said Broadcom helped keep the market's losses from being even bigger.",
-  "why": "A stock that rises on a bad day shows that real results can matter more than the general mood. It is a good example of company news versus market news.",
-  "source": "AP",
-  "url": "https://www.rutlandherald.com/news/business/most-us-stocks-fall-following-the-latest-inflation-update-but-broadcom-helps-keep-losses-in/article_62d4cf1f-7e31-5858-af18-e89765488c6a.html"
+  "effect": "watch",
+  "title": "Next inflation check comes Tuesday",
+  "summary": "The U.S. Bureau of Labor Statistics will publish the November Producer Price Index (PPI) on Tuesday, December 15, at 8:30 a.m. Eastern time. PPI tracks the prices businesses receive for the things they sell.",
+  "why": "Rising business costs often get passed on to shoppers later. After this week's hot consumer inflation report, investors will watch PPI for clues about what the Fed may do next.",
+  "source": "U.S. Bureau of Labor Statistics",
+  "url": "https://www.bls.gov/schedule/news_release/ppi.htm"
  }
 ]
