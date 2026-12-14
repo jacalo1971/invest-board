@@ -1,37 +1,32 @@
 [
  {
   "kind": "takeaway",
-  "title": "What to watch at the open",
-  "text": "Monday starts on a calmer note. Stock futures, which are bets on where the market will open, pointed higher this morning, and markets in Asia rose, led by tech companies. That follows a rough week: the S&P 500 fund (SPY) lost about 3.1% and the Nasdaq 100 fund (QQQ) about 2.1%. Futures are not a promise, so the open can still look different. The big event today comes after the market closes, when Oracle shares its results. Later this week we get a report on prices businesses pay (Tuesday), a report on shopping in stores (Wednesday) and results from the memory chip maker Micron (Thursday)."
+  "title": "How the day closed",
+  "text": "Monday ended in the red. The S&P 500 fund (SPY) fell 1.1% to $697.37 and the Nasdaq 100 fund (QQQ) fell 1.4% to $631.80. The market started the morning higher, then slipped. Bank stocks and big tech companies pulled it down. Only 3 of our 17 names rose: Rocket Lab, Intuitive Surgical and Amazon. Utility companies, which sell electricity and water, were the best group on Nasdaq (up 2.3%). Right after the close, Oracle shared strong results, so Tuesday could start differently from how Monday ended."
  },
  {
   "kind": "alert",
-  "title": "A split week for AI chip stocks",
-  "text": "Companies that make parts for AI did not move together last week. Broadcom rose about 10.6% after strong results. NVIDIA fell about 8.1%, AMD about 6.8%, TSMC about 7.7% and Vertiv about 10.1%. Same industry, very different weeks. This is a good reminder that owning one company is not the same as owning the whole industry."
+  "title": "NVIDIA closes at its lowest price of the past year",
+  "text": "NVIDIA fell 3.1% to $123.62. Its lowest price of the past 52 weeks is $123.59, so today it basically touched that floor. It is about 49% below its high of $243.37. The average analyst target is $246.18, about twice today's price, but a target is only a guess, not a promise. Its risk score is 6.9 out of 10 (high), which means big swings both ways are normal for it."
  },
  {
   "kind": "alert",
-  "title": "NVIDIA is only about 3% above its one-year low",
-  "text": "NVIDIA ended Friday near $127.53. Its lowest price of the past year is $123.88, so it sits only about 3% above that floor, and about 48% below its high of $243.37. It has a high risk score of 6.8 out of 10, which means its price can swing a lot in both directions."
+  "title": "Meta and Microsoft led the drop among the big AI spenders",
+  "text": "Meta fell 4.0% to $659.14 and Microsoft fell 2.7% to $428.19. Alphabet slipped 0.8% to $266.59 and is now only about 1.7% above its lowest price of the past year. Amazon was the only one of the four that rose (up 0.4%). Last week Meta was the winner of this group; today it was the biggest loser. One day does not make a trend."
  },
  {
   "kind": "alert",
-  "title": "Meta had a strong week, Alphabet a weak one",
-  "text": "Among the big AI spenders, Meta gained about 9.9% last week to $687.34. Alphabet (Google) went the other way, down about 5.8% to $268.85. Alphabet is now only about 2.6% above its lowest price of the past year, $262.07. Two big tech companies can tell very different stories in the same week."
- },
- {
-  "kind": "alert",
-  "title": "Oracle reports after today's close",
-  "text": "Oracle runs large cloud data centers and buys many AI chips to fill them. It shares its quarterly results today after the market closes. What it says about its spending plans could move chip makers like NVIDIA and AMD on Tuesday, even though Oracle is not on our list."
+  "title": "Oracle reports big cloud growth after the bell",
+  "text": "Oracle said its sales grew 38% to $22.1 billion last quarter, and its cloud computer rental business grew 146%. It also signed $42 billion in new cloud deals with customers that include Google and Meta. Oracle is not on our list, but it buys many AI chips. That is why NVIDIA and AMD could react on Tuesday."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 92: What is an economic calendar?",
-  "text": "An economic calendar is a schedule of the big reports and events coming up, like a school calendar with test dates. This week it includes producer prices on Tuesday, retail sales on Wednesday and Micron's results on Thursday. Investors look at it because these dates often bring big price moves. Knowing the dates ahead of time helps you avoid surprises. It also reminds you that a sudden jump or drop on a report day is often about the news, not about something being wrong with your plan."
+  "title": "Lesson 93: What is a backlog?",
+  "text": "A backlog is work a company has already agreed to do but has not finished or been paid for yet. Think of a bakery with a stack of cake orders for next month. Oracle calls its backlog remaining performance obligations, and it said that number reached $638 billion. A big backlog suggests future sales, but it is not cash in the bank yet. Customers can delay, shrink or cancel orders, and the company still has to spend money to deliver."
  },
  {
   "kind": "coverage",
   "title": "Where the data comes from",
-  "text": "Prices, daily changes, 52-week ranges, beta and analyst targets come from Financial Modeling Prep (close of Dec 11, the last trading day). Analyst targets cover NVDA, TSM, AMD, GOOGL, AMZN, MSFT, META, LMT and GE only. P/E and debt numbers are carried over from the last update. Weekly changes compare with our saved prices from Dec 4. Sector moves are averages for Nasdaq stocks. The 10-year Treasury yield comes from Alpha Vantage (monthly averages). News comes from AP, Oracle, Micron and Unusual Whales. This is information for learning, not financial advice."
+  "text": "Prices, daily changes, 52-week ranges, beta and analyst targets come from Financial Modeling Prep (close of Dec 14). Analyst targets cover NVDA, TSM, AMD, GOOGL, AMZN, MSFT, META, LMT and GE only. P/E is updated to today's price using each company's last reported earnings; debt and margin numbers are carried over from the last update. The 10-year Treasury chart shows monthly averages through November from Alpha Vantage. News comes from Oracle and AP, found with web search. This is information to learn from, not advice to buy or sell."
  }
 ]

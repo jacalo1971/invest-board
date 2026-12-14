@@ -2,28 +2,29 @@
  {
   "date": "2026-12-14",
   "tickers": [
-   "ALL"
-  ],
-  "effect": "good",
-  "title": "Asian markets rise as the week begins",
-  "summary": "Stock markets in Japan, South Korea and Taiwan rose on Monday, with tech companies leading the way. U.S. stock futures also pointed higher. This came after a week when worries about AI spending pushed many stocks lower around the world.",
-  "why": "Markets around the world often affect each other. A calmer start in Asia can help U.S. stocks open on a better note, but it does not decide how the whole day goes.",
-  "source": "AP",
-  "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-mostly-gain-wall-041905718.html"
- },
- {
-  "date": "2026-12-07",
-  "tickers": [
    "NVDA",
    "AMD",
-   "AVGO"
+   "GOOGL",
+   "META"
   ],
   "effect": "watch",
-  "title": "Oracle shares its results after today's close",
-  "summary": "Oracle said it will release its quarterly results on Monday, December 14, after the market closes. The company will hold a call with investors that afternoon. Oracle is a big cloud company that has been spending heavily on data centers for AI.",
-  "why": "Oracle buys a lot of AI chips. If it says it will keep spending, chip makers can rise. If it plans to slow down, they can fall, even though they did not report anything themselves.",
-  "source": "Oracle",
-  "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
+  "title": "Oracle reports fast cloud growth and big new deals",
+  "summary": "Oracle said its sales rose 38% to $22.1 billion last quarter, while its cloud infrastructure business grew 146% to $10.0 billion. The company also signed $42 billion in new cloud contracts with customers that include Google and Meta. Its total backlog of signed work reached $638 billion.",
+  "why": "Oracle rents out computer power for AI, so it buys a lot of chips. Strong demand at Oracle can be a good sign for chip makers like NVIDIA and AMD. It also shows Google and Meta are still spending heavily on AI.",
+  "source": "Oracle (PR Newswire)",
+  "url": "https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html"
+ },
+ {
+  "date": "2026-12-14",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "bad",
+  "title": "Stocks give up an early gain as banks fall",
+  "summary": "The S&P 500 rose in the morning but ended the day lower. Bank stocks such as JPMorgan Chase fell, and drug maker Bristol Myers Squibb dropped sharply after a disappointing trial of a new medicine. Some AI companies rose, but not enough to make up for the losses.",
+  "why": "A market can change direction during the day. When big groups like banks fall together, they can pull the whole market down, even if other companies are doing well.",
+  "source": "AP",
+  "url": "http://www.reflector.com/news/national/wall-street-wobbles-as-bank-stocks-fall-and-tech-stocks-swing/article_720dbf4f-0d69-5475-9ba2-85c1fdbd09e9.html"
  },
  {
   "date": "2026-12-13",
