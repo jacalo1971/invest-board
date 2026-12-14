@@ -3474,5 +3474,57 @@
   "why": "A small rise after a big fall is called a rebound. It is nice to see, but it does not mean the worries are gone. Investors are still watching inflation and interest rates.",
   "source": "Wisevoter",
   "url": "https://wisevoter.com/world/us/2026/12/11/dow-rebounds-after-thursday-sell-off"
+ },
+ {
+  "date": "2026-12-14",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "good",
+  "title": "Asian markets rise as the week begins",
+  "summary": "Stock markets in Japan, South Korea and Taiwan rose on Monday, with tech companies leading the way. U.S. stock futures also pointed higher. This came after a week when worries about AI spending pushed many stocks lower around the world.",
+  "why": "Markets around the world often affect each other. A calmer start in Asia can help U.S. stocks open on a better note, but it does not decide how the whole day goes.",
+  "source": "AP",
+  "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-mostly-gain-wall-041905718.html"
+ },
+ {
+  "date": "2026-12-07",
+  "tickers": [
+   "NVDA",
+   "AMD",
+   "AVGO"
+  ],
+  "effect": "watch",
+  "title": "Oracle shares its results after today's close",
+  "summary": "Oracle said it will release its quarterly results on Monday, December 14, after the market closes. The company will hold a call with investors that afternoon. Oracle is a big cloud company that has been spending heavily on data centers for AI.",
+  "why": "Oracle buys a lot of AI chips. If it says it will keep spending, chip makers can rise. If it plans to slow down, they can fall, even though they did not report anything themselves.",
+  "source": "Oracle",
+  "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
+ },
+ {
+  "date": "2026-12-13",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "watch",
+  "title": "A busy week of reports on prices and shopping",
+  "summary": "The government will share the producer price index on Tuesday, which tracks what businesses pay for goods and services. On Wednesday comes retail sales, which shows how much people spent in stores and online in November. Both come right after the Federal Reserve raised interest rates.",
+  "why": "These reports help the Fed decide whether to raise rates again. If prices are still rising fast, people may expect more rate increases, which can be hard on stocks.",
+  "source": "Unusual Whales",
+  "url": "https://unusualwhales.com/news/week-ahead-november-ppi-retail-sales-fed-hike-odds-oracle-micron-2026-12-13"
+ },
+ {
+  "date": "2026-11-19",
+  "tickers": [
+   "NVDA",
+   "AMD",
+   "TSM"
+  ],
+  "effect": "watch",
+  "title": "Micron reports results on Thursday",
+  "summary": "Micron, which makes memory chips used in AI computers, will share its quarterly results on Thursday, December 17. It will hold a call with investors that afternoon. Memory is one of the key parts inside AI servers.",
+  "why": "Micron's sales show how much AI equipment companies are really buying. Strong or weak numbers can move other chip companies on our list.",
+  "source": "Micron Technology",
+  "url": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026"
  }
 ]
