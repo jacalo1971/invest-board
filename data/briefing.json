@@ -1,32 +1,32 @@
 [
  {
   "kind": "takeaway",
-  "title": "How the day closed",
-  "text": "Monday ended in the red. The S&P 500 fund (SPY) fell 1.1% to $697.37 and the Nasdaq 100 fund (QQQ) fell 1.4% to $631.80. The market started the morning higher, then slipped. Bank stocks and big tech companies pulled it down. Only 3 of our 17 names rose: Rocket Lab, Intuitive Surgical and Amazon. Utility companies, which sell electricity and water, were the best group on Nasdaq (up 2.3%). Right after the close, Oracle shared strong results, so Tuesday could start differently from how Monday ended."
+  "title": "What to watch at the open",
+  "text": "Tuesday starts after a weak Monday. The S&P 500 fund (SPY) closed at $697.43, down 1.1%, and the Nasdaq 100 fund (QQQ) closed at $631.80, down 1.4%. Overnight, stocks in Japan and Taiwan fell too. At 8:30 a.m. New York time, the government shares its wholesale price report (PPI), which shows if prices are still rising fast. Also watch how chip stocks open, because NVIDIA closed right at its lowest price of the past year."
  },
  {
   "kind": "alert",
-  "title": "NVIDIA closes at its lowest price of the past year",
-  "text": "NVIDIA fell 3.1% to $123.62. Its lowest price of the past 52 weeks is $123.59, so today it basically touched that floor. It is about 49% below its high of $243.37. The average analyst target is $246.18, about twice today's price, but a target is only a guess, not a promise. Its risk score is 6.9 out of 10 (high), which means big swings both ways are normal for it."
+  "title": "NVIDIA sits at its 52 week low",
+  "text": "NVIDIA fell 3.1% on Monday to $123.62. Its lowest price of the past year is $123.54, so it is only 8 cents above that floor. It is about 49% below its high of $243.37. Reports tied the drop to worries about possible fines over chip export rules. Its risk score stays High at 6.9 out of 10."
  },
  {
   "kind": "alert",
-  "title": "Meta and Microsoft led the drop among the big AI spenders",
-  "text": "Meta fell 4.0% to $659.14 and Microsoft fell 2.7% to $428.19. Alphabet slipped 0.8% to $266.59 and is now only about 1.7% above its lowest price of the past year. Amazon was the only one of the four that rose (up 0.4%). Last week Meta was the winner of this group; today it was the biggest loser. One day does not make a trend."
+  "title": "Meta drops 4% in one day",
+  "text": "Meta fell 4% to $659.14, the biggest drop on our list. Its apps had an outage over the weekend, and some investors also sold after a strong week. Even after the fall, Meta is in the middle of its 52 week range (about 54% of the way from low to high). Its risk score is Medium at 4.3."
  },
  {
   "kind": "alert",
-  "title": "Oracle reports big cloud growth after the bell",
-  "text": "Oracle said its sales grew 38% to $22.1 billion last quarter, and its cloud computer rental business grew 146%. It also signed $42 billion in new cloud deals with customers that include Google and Meta. Oracle is not on our list, but it buys many AI chips. That is why NVIDIA and AMD could react on Tuesday."
+  "title": "Alphabet is close to its yearly low",
+  "text": "Alphabet (Google) closed at $266.59, just 1.7% above its 52 week low of $262.07. Its P/E ratio is about 13.7, which is low for a big tech company. A low price can be a chance, or a sign that investors see a problem. Today's lesson explains how to tell the difference."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 93: What is a backlog?",
-  "text": "A backlog is work a company has already agreed to do but has not finished or been paid for yet. Think of a bakery with a stack of cake orders for next month. Oracle calls its backlog remaining performance obligations, and it said that number reached $638 billion. A big backlog suggests future sales, but it is not cash in the bank yet. Customers can delay, shrink or cancel orders, and the company still has to spend money to deliver."
+  "title": "Lesson 94: What is a value trap?",
+  "text": "A value trap is a stock that looks cheap but keeps getting cheaper. Imagine a toy on sale for half price. It looks like a deal, but maybe it is on sale because it breaks easily. Stocks can work the same way. A low P/E ratio or a price near the 52 week low can mean a bargain, or it can mean the business is in trouble. To tell the difference, check if sales and profits are still growing and if the company has a plan for its problems. Cheap is a starting question, not an answer."
  },
  {
   "kind": "coverage",
-  "title": "Where the data comes from",
-  "text": "Prices, daily changes, 52-week ranges, beta and analyst targets come from Financial Modeling Prep (close of Dec 14). Analyst targets cover NVDA, TSM, AMD, GOOGL, AMZN, MSFT, META, LMT and GE only. P/E is updated to today's price using each company's last reported earnings; debt and margin numbers are carried over from the last update. The 10-year Treasury chart shows monthly averages through November from Alpha Vantage. News comes from Oracle and AP, found with web search. This is information to learn from, not advice to buy or sell."
+  "title": "About this data",
+  "text": "Prices are Monday's closing prices from Financial Modeling Prep (FMP). Analyst targets and ratios cover NVIDIA, TSMC, AMD, Alphabet, Amazon, Microsoft, Meta, Lockheed Martin and GE Aerospace; the other names show only price data. The 10 year Treasury yield comes from Alpha Vantage, with November as the latest month (4.97%). Risk scores and scenarios are simple math, not predictions. This is for learning, not financial advice."
  }
 ]

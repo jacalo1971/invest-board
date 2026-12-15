@@ -1,55 +1,68 @@
 [
  {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
+  "tickers": [
+   "ALL",
+   "TSM"
+  ],
+  "effect": "bad",
+  "title": "Stocks in Asia slide after Wall Street's shaky day",
+  "summary": "Markets in Asia fell on Tuesday after U.S. stocks ended lower on Monday. Japan's Nikkei 225 lost 1.1% and Taiwan's main index dropped 2.5%. Chip companies were among the biggest losers as worries about AI spending came back.",
+  "why": "Markets around the world are connected. When chip stocks in Taiwan fall, it can hint at a weak start for chip companies in the U.S., like TSMC, which is based in Taiwan.",
+  "source": "AP",
+  "url": "https://www.clickorlando.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
+ },
+ {
+  "date": "2026-12-15",
   "tickers": [
    "NVDA",
    "AMD",
    "GOOGL",
-   "META"
+   "META",
+   "MSFT",
+   "AMZN"
   ],
   "effect": "watch",
-  "title": "Oracle reports fast cloud growth and big new deals",
-  "summary": "Oracle said its sales rose 38% to $22.1 billion last quarter, while its cloud infrastructure business grew 146% to $10.0 billion. The company also signed $42 billion in new cloud contracts with customers that include Google and Meta. Its total backlog of signed work reached $638 billion.",
-  "why": "Oracle rents out computer power for AI, so it buys a lot of chips. Strong demand at Oracle can be a good sign for chip makers like NVIDIA and AMD. It also shows Google and Meta are still spending heavily on AI.",
-  "source": "Oracle (PR Newswire)",
-  "url": "https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html"
+  "title": "Oracle's strong results do not calm AI worries",
+  "summary": "Oracle reported quarterly sales of $22.1 billion, up 38% from a year earlier. Even so, stocks in Asia moved toward a three week low. Many investors still wonder if the huge spending on AI will pay off.",
+  "why": "Good news from one company does not always lift the market. If investors fear that AI spending is too big, they may sell chip makers and the big tech companies that buy those chips.",
+  "source": "Reuters (via Business Standard)",
+  "url": "https://www.business-standard.com/amp/markets/news/asian-stocks-near-3-week-low-as-oracle-results-fail-to-ease-ai-concerns-126121500119_1.html"
  },
  {
   "date": "2026-12-14",
   "tickers": [
-   "ALL"
+   "NVDA"
   ],
   "effect": "bad",
-  "title": "Stocks give up an early gain as banks fall",
-  "summary": "The S&P 500 rose in the morning but ended the day lower. Bank stocks such as JPMorgan Chase fell, and drug maker Bristol Myers Squibb dropped sharply after a disappointing trial of a new medicine. Some AI companies rose, but not enough to make up for the losses.",
-  "why": "A market can change direction during the day. When big groups like banks fall together, they can pull the whole market down, even if other companies are doing well.",
-  "source": "AP",
-  "url": "http://www.reflector.com/news/national/wall-street-wobbles-as-bank-stocks-fall-and-tech-stocks-swing/article_720dbf4f-0d69-5475-9ba2-85c1fdbd09e9.html"
+  "title": "NVIDIA falls to its lowest price in a year",
+  "summary": "NVIDIA shares fell about 3% on Monday. Reports linked the drop to worries that the company could face fines over rules about selling advanced AI chips to other countries. The stock closed at $123.62, almost exactly at its lowest price of the past 52 weeks.",
+  "why": "Governments limit where some powerful chips can be sold. If a company breaks those rules, it can pay fines or lose customers, and investors often sell first and ask questions later.",
+  "source": "Investing.com",
+  "url": "https://investing.com/news/stock-market-news/asia-stocks-fall-as-chipmakers-slide-ai-concerns-outweigh-oracle-beat-5086163"
  },
  {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
+  "tickers": [
+   "META"
+  ],
+  "effect": "bad",
+  "title": "Meta drops 4% after a weekend app outage",
+  "summary": "Meta's stock fell about 4% on Monday, closing near $659. Its apps had problems over the weekend, and the stock had climbed a lot the week before, so some investors took profits. No one has proven which reason mattered most.",
+  "why": "When an app goes down, people cannot use it and advertisers cannot reach them. A short outage usually does not change a company's long term value, but it can scare investors for a day.",
+  "source": "The Rio Times",
+  "url": "https://www.riotimesonline.com/meta-shares-fall-after-weekend-app-outage/"
+ },
+ {
+  "date": "2026-12-15",
   "tickers": [
    "ALL"
   ],
   "effect": "watch",
-  "title": "A busy week of reports on prices and shopping",
-  "summary": "The government will share the producer price index on Tuesday, which tracks what businesses pay for goods and services. On Wednesday comes retail sales, which shows how much people spent in stores and online in November. Both come right after the Federal Reserve raised interest rates.",
-  "why": "These reports help the Fed decide whether to raise rates again. If prices are still rising fast, people may expect more rate increases, which can be hard on stocks.",
-  "source": "Unusual Whales",
-  "url": "https://unusualwhales.com/news/week-ahead-november-ppi-retail-sales-fed-hike-odds-oracle-micron-2026-12-13"
- },
- {
-  "date": "2026-11-19",
-  "tickers": [
-   "NVDA",
-   "AMD",
-   "TSM"
-  ],
-  "effect": "watch",
-  "title": "Micron reports results on Thursday",
-  "summary": "Micron, which makes memory chips used in AI computers, will share its quarterly results on Thursday, December 17. It will hold a call with investors that afternoon. Memory is one of the key parts inside AI servers.",
-  "why": "Micron's sales show how much AI equipment companies are really buying. Strong or weak numbers can move other chip companies on our list.",
-  "source": "Micron Technology",
-  "url": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026"
+  "title": "Wholesale price report comes out this morning",
+  "summary": "The government releases its producer price index (PPI) for November at 8:30 a.m. New York time. It measures what businesses get paid for their goods and services. A report on store sales (retail sales) follows on Wednesday.",
+  "why": "Wholesale prices often show up later in the prices we pay at stores. If they rise fast, the Federal Reserve may keep raising interest rates, which can weigh on stocks.",
+  "source": "U.S. Bureau of Labor Statistics",
+  "url": "https://www.bls.gov/ppi/"
  }
 ]
