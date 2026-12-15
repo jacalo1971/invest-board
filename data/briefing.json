@@ -1,32 +1,32 @@
 [
  {
   "kind": "takeaway",
-  "title": "What to watch at the open",
-  "text": "Tuesday starts after a weak Monday. The S&P 500 fund (SPY) closed at $697.43, down 1.1%, and the Nasdaq 100 fund (QQQ) closed at $631.80, down 1.4%. Overnight, stocks in Japan and Taiwan fell too. At 8:30 a.m. New York time, the government shares its wholesale price report (PPI), which shows if prices are still rising fast. Also watch how chip stocks open, because NVIDIA closed right at its lowest price of the past year."
+  "title": "How the day closed",
+  "text": "Tuesday was another down day. The S&P 500 fund (SPY) closed at $688.69, down 1.3%, and the Nasdaq 100 fund (QQQ) closed at $626.53, down 0.8%. On the Nasdaq, 8 of 11 sectors fell; only real estate, utilities and industrials rose. The morning price report was mixed: wholesale prices dipped overall, but prices without food and energy rose faster than expected. That keeps worries alive that interest rates will stay high for longer."
  },
  {
   "kind": "alert",
-  "title": "NVIDIA sits at its 52 week low",
-  "text": "NVIDIA fell 3.1% on Monday to $123.62. Its lowest price of the past year is $123.54, so it is only 8 cents above that floor. It is about 49% below its high of $243.37. Reports tied the drop to worries about possible fines over chip export rules. Its risk score stays High at 6.9 out of 10."
+  "title": "NVIDIA closes at a new yearly low",
+  "text": "NVIDIA fell 3.6% to $119.13, which is now its lowest price of the past 52 weeks. It is about 51% below its high of $243.37. Reports said the company paused some chip shipments to China, on top of last week's worry about possible export fines. Analysts' average target is still about $246, but targets are guesses, not promises. Its risk score went up a little, to 7.0 (High)."
  },
  {
   "kind": "alert",
-  "title": "Meta drops 4% in one day",
-  "text": "Meta fell 4% to $659.14, the biggest drop on our list. Its apps had an outage over the weekend, and some investors also sold after a strong week. Even after the fall, Meta is in the middle of its 52 week range (about 54% of the way from low to high). Its risk score is Medium at 4.3."
+  "title": "Lockheed Martin drops 3.6%",
+  "text": "Lockheed Martin fell 3.6% to $588.32, its biggest drop on our list today. On Monday night there was a report that Saudi Arabia agreed to buy F-35 jets, but neither side has confirmed it. Even after the drop, Lockheed is about halfway up its 52 week range and its risk score is Low at 2.8, because the stock usually moves less than the market."
  },
  {
   "kind": "alert",
-  "title": "Alphabet is close to its yearly low",
-  "text": "Alphabet (Google) closed at $266.59, just 1.7% above its 52 week low of $262.07. Its P/E ratio is about 13.7, which is low for a big tech company. A low price can be a chance, or a sign that investors see a problem. Today's lesson explains how to tell the difference."
+  "title": "Alphabet sits right on its yearly low",
+  "text": "Alphabet (Google) closed at $262.57, only 50 cents above its 52 week low of $262.07. Its P/E ratio is about 13.5, which is low for a big tech company. Yesterday we learned about value traps. This is a good stock to watch and ask: is it cheap for a good reason, or is it a bargain?"
  },
  {
   "kind": "lesson",
-  "title": "Lesson 94: What is a value trap?",
-  "text": "A value trap is a stock that looks cheap but keeps getting cheaper. Imagine a toy on sale for half price. It looks like a deal, but maybe it is on sale because it breaks easily. Stocks can work the same way. A low P/E ratio or a price near the 52 week low can mean a bargain, or it can mean the business is in trouble. To tell the difference, check if sales and profits are still growing and if the company has a plan for its problems. Cheap is a starting question, not an answer."
+  "title": "Lesson 95: Why is a reported deal different from a confirmed one?",
+  "text": "News often says a deal was \"reported\". That means a reporter heard about it from people who know, but the companies have not said it out loud yet. A confirmed deal is one the company announces itself, often in a press release or a filing with the government. Reported deals can change, get smaller, or never happen. That is why a stock can fall even after good sounding news, like Lockheed today. A smart habit: when you read big news, check who is saying it. If it is the company itself, it is stronger proof."
  },
  {
   "kind": "coverage",
   "title": "About this data",
-  "text": "Prices are Monday's closing prices from Financial Modeling Prep (FMP). Analyst targets and ratios cover NVIDIA, TSMC, AMD, Alphabet, Amazon, Microsoft, Meta, Lockheed Martin and GE Aerospace; the other names show only price data. The 10 year Treasury yield comes from Alpha Vantage, with November as the latest month (4.97%). Risk scores and scenarios are simple math, not predictions. This is for learning, not financial advice."
+  "text": "Prices are Tuesday's closing prices from Financial Modeling Prep (FMP). Analyst targets and ratios cover NVIDIA, TSMC, AMD, Alphabet, Amazon, Microsoft, Meta, Lockheed Martin and GE Aerospace; the other names show only price data. P/E ratios were updated with today's prices. The 10 year Treasury yield comes from Alpha Vantage (monthly average, latest is November at 4.97%). News comes from web searches; some news sites could not be opened directly today, so we only used facts that several sources agreed on. This is for learning, not advice to buy or sell."
  }
 ]
