@@ -3667,5 +3667,44 @@
   "why": "Support contracts bring steady money over many years. Steady money can help a company pay dividends and plan ahead.",
   "source": "The Motley Fool",
   "url": "https://www.fool.com/investing/2026/12/11/lockheed-martin-wins-new-4-billion-f-35-contract-modification/"
+ },
+ {
+  "date": "2026-12-16",
+  "tickers": [
+   "ALL",
+   "TSM"
+  ],
+  "effect": "watch",
+  "title": "Asian markets mixed as tech losses weigh on Wall Street",
+  "summary": "Stock markets in Asia moved in different directions on Wednesday after big US tech stocks fell further on Tuesday. On Tuesday the S&P 500 lost 1.3%, its second drop in a row, while the Nasdaq composite slipped 0.9%. US stock futures were a little lower early Wednesday, and Taiwan's market rose about 1.5%.",
+  "why": "Futures and overseas markets give an early hint about how US stocks may open. Taiwan's market matters for TSMC, which is based there. A hint is not a guarantee, and the mood can change once trading starts.",
+  "source": "AP",
+  "url": "https://www.houstonchronicle.com/news/world/article/asian-stocks-are-mixed-after-losses-in-major-22583447.php"
+ },
+ {
+  "date": "2026-12-11",
+  "tickers": [
+   "LLY"
+  ],
+  "effect": "good",
+  "title": "Lilly's weight-loss pill is now approved for type 2 diabetes",
+  "summary": "The US Food and Drug Administration (FDA) approved Eli Lilly's once-a-day pill Foundayo to help adults with type 2 diabetes control their blood sugar. The pill was already approved in April for weight management. Lilly says the decision was based on five studies with more than 6,000 adults.",
+  "why": "A new approval lets a company sell a drug to more patients, which can mean more sales over time. It is one reason Lilly is near the top of its 52 week range, at about 80%. Investors will watch how fast doctors start using it.",
+  "source": "Eli Lilly",
+  "url": "https://investor.lilly.com/node/55426"
+ },
+ {
+  "date": "2026-12-04",
+  "tickers": [
+   "NVDA",
+   "AMD",
+   "TSM"
+  ],
+  "effect": "watch",
+  "title": "Memory chip maker Micron reports results on Thursday",
+  "summary": "Micron plans to share its quarterly results on Thursday, December 17, after the market closes. Micron makes memory chips that sit inside AI servers next to chips from NVIDIA and AMD. Investors will focus on its profit margins and its forecast for next quarter.",
+  "why": "Micron is not on our list, but it is a bellwether for chips, so its report can move NVIDIA, AMD and TSMC the next day. See today's lesson to learn what a bellwether is.",
+  "source": "The Motley Fool",
+  "url": "https://fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch"
  }
 ]

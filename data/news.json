@@ -1,50 +1,41 @@
 [
  {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "tickers": [
-   "ALL"
+   "ALL",
+   "TSM"
   ],
   "effect": "watch",
-  "title": "Wholesale prices dip, but the core keeps rising",
-  "summary": "The government's November producer price report showed wholesale prices slipping 0.1% overall, mostly because gasoline got cheaper. But prices without food and energy climbed 0.4%, a bit more than experts expected.",
-  "why": "Wholesale prices are what businesses pay. If those keep rising, stores may raise prices later. That can make the Federal Reserve wait longer before cutting interest rates, which is usually tough on stocks.",
-  "source": "CNBC",
-  "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
- },
- {
-  "date": "2026-12-15",
-  "tickers": [
-   "NVDA"
-  ],
-  "effect": "bad",
-  "title": "NVIDIA hits a new low after China shipment pause report",
-  "summary": "NVIDIA shares fell to a fresh 52 week low on Tuesday. Reports said the company told some Chinese customers it is pausing shipments of several AI chips. This comes after the company warned last week that it could face fines over export rules.",
-  "why": "China is a big market for chips. When a company can sell less there, investors expect less money coming in, and the price can drop.",
-  "source": "JKN (citing Reuters)",
-  "url": "https://news.jkn.co.kr/editions/english/post/1168589"
- },
- {
-  "date": "2026-12-15",
-  "tickers": [
-   "LMT"
-  ],
-  "effect": "watch",
-  "title": "Report says Saudi Arabia signed for F-35 jets",
-  "summary": "A report said Saudi Arabia signed papers to buy up to 48 F-35 fighter jets in a deal worth about $24 billion. Lockheed Martin and Saudi Arabia had not confirmed it. Lockheed's stock still fell about 3.6% on Tuesday.",
-  "why": "A big order would bring Lockheed years of work. But until a deal is confirmed, it is only a report, so investors may wait for proof.",
-  "source": "24/7 Wall St.",
-  "url": "https://247wallst.com/investing/2026/12/15/lockheed-martin-stock-a-24-billion-saudi-f-35-deal-could-be-coming/"
+  "title": "Asian markets mixed as tech losses weigh on Wall Street",
+  "summary": "Stock markets in Asia moved in different directions on Wednesday after big US tech stocks fell further on Tuesday. On Tuesday the S&P 500 lost 1.3%, its second drop in a row, while the Nasdaq composite slipped 0.9%. US stock futures were a little lower early Wednesday, and Taiwan's market rose about 1.5%.",
+  "why": "Futures and overseas markets give an early hint about how US stocks may open. Taiwan's market matters for TSMC, which is based there. A hint is not a guarantee, and the mood can change once trading starts.",
+  "source": "AP",
+  "url": "https://www.houstonchronicle.com/news/world/article/asian-stocks-are-mixed-after-losses-in-major-22583447.php"
  },
  {
   "date": "2026-12-11",
   "tickers": [
-   "LMT"
+   "LLY"
   ],
   "effect": "good",
-  "title": "Lockheed gets a bigger F-35 support contract",
-  "summary": "The Pentagon added about $3.9 billion to a Lockheed contract to keep F-35 jets flying and repaired. The stock barely moved, because this kind of work was already expected.",
-  "why": "Support contracts bring steady money over many years. Steady money can help a company pay dividends and plan ahead.",
+  "title": "Lilly's weight-loss pill is now approved for type 2 diabetes",
+  "summary": "The US Food and Drug Administration (FDA) approved Eli Lilly's once-a-day pill Foundayo to help adults with type 2 diabetes control their blood sugar. The pill was already approved in April for weight management. Lilly says the decision was based on five studies with more than 6,000 adults.",
+  "why": "A new approval lets a company sell a drug to more patients, which can mean more sales over time. It is one reason Lilly is near the top of its 52 week range, at about 80%. Investors will watch how fast doctors start using it.",
+  "source": "Eli Lilly",
+  "url": "https://investor.lilly.com/node/55426"
+ },
+ {
+  "date": "2026-12-04",
+  "tickers": [
+   "NVDA",
+   "AMD",
+   "TSM"
+  ],
+  "effect": "watch",
+  "title": "Memory chip maker Micron reports results on Thursday",
+  "summary": "Micron plans to share its quarterly results on Thursday, December 17, after the market closes. Micron makes memory chips that sit inside AI servers next to chips from NVIDIA and AMD. Investors will focus on its profit margins and its forecast for next quarter.",
+  "why": "Micron is not on our list, but it is a bellwether for chips, so its report can move NVIDIA, AMD and TSMC the next day. See today's lesson to learn what a bellwether is.",
   "source": "The Motley Fool",
-  "url": "https://www.fool.com/investing/2026/12/11/lockheed-martin-wins-new-4-billion-f-35-contract-modification/"
+  "url": "https://fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch"
  }
 ]
