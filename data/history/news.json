@@ -3749,5 +3749,60 @@
   "why": "Memory chips are used in AI data centers next to the chips from NVIDIA and AMD. If Micron says demand is strong, investors may feel better about the whole AI chip group; if it sounds worried, the group could fall.",
   "source": "S&P Global Market Intelligence",
   "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/micron-a-look-at-memory-ahead-of-q1-2027-earning"
+ },
+ {
+  "date": "2026-12-17",
+  "tickers": [
+   "NVDA",
+   "AMD",
+   "TSM",
+   "AVGO",
+   "VRT"
+  ],
+  "effect": "watch",
+  "title": "Micron reports its results after today's close",
+  "summary": "Micron, one of the biggest memory chip makers, shares its quarterly results after the market closes on Thursday. Analysts expect about $38 in earnings per share on roughly $62 billion in sales. The stock rose in early trading ahead of the report.",
+  "why": "Memory chips are a key part of AI computers. If Micron says demand is still strong, investors may feel better about other AI chip companies too. If it disappoints, chip stocks could fall together.",
+  "source": "TipRanks",
+  "url": "https://www.tipranks.com/news/stock-market-today-dec-17-tech-stocks-lead-rebound-as-investors-await-micron-earnings"
+ },
+ {
+  "date": "2026-12-17",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "watch",
+  "title": "Futures point higher as the chip rally continues",
+  "summary": "Before the open on Thursday, futures for the S&P 500 and the Nasdaq 100 were higher, with chip stocks leading again. This followed a strong Wednesday after several days of selling tied to worries about spending on AI.",
+  "why": "Futures are bets on where the market will open. They give a hint about the morning mood, but prices can change a lot once regular trading starts at 9:30 am.",
+  "source": "Reuters via Investing.com",
+  "url": "https://www.investing.com/news/economy-news/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited-5092050"
+ },
+ {
+  "date": "2026-12-16",
+  "tickers": [
+   "NVDA",
+   "AMD",
+   "TSM",
+   "AVGO"
+  ],
+  "effect": "good",
+  "title": "Apple and Micron sign a big memory chip deal",
+  "summary": "Apple and Micron announced a deal worth about $8.5 billion for memory chips made at Micron's factory in Virginia. The chips will be used in Apple's own phone modems, with production starting in 2028. Micron also plans to spend more than $1 billion to grow that factory.",
+  "why": "Big, long-term orders show that companies expect to need lots of chips for years. That helped lift the whole chip group on Wednesday, including names on our list.",
+  "source": "Apple Newsroom",
+  "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+ },
+ {
+  "date": "2026-12-16",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "good",
+  "title": "Chip stocks lead a strong rebound, but the market is still in a correction",
+  "summary": "The S&P 500 rose about 1.2% on Wednesday as chip makers jumped. AMD gained about 9% and a major index of chip stocks rose about 6%. Even after the bounce, reports said the S&P 500 was still more than 10% below its October record.",
+  "why": "A drop of 10% or more from a recent high is called a correction. One strong day helps, but the market still has ground to make up, and many stocks are still near their lows.",
+  "source": "Archyde",
+  "url": "https://www.archyde.com/wall-street-rebounds-on-tech-surge-nasdaq-jumps-1-48-as-sp-500-sits-10-8-below-record/"
  }
 ]

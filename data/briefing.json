@@ -1,32 +1,32 @@
 [
  {
   "kind": "takeaway",
-  "title": "How the day closed",
-  "text": "Wednesday broke a two day losing streak. The S&P 500 fund (SPY) closed at $696.02, up 1.1%, and the Nasdaq 100 fund (QQQ) closed at $638.84, up 2.0%. Chip companies led the way. The AI chip suppliers on our list rose about 5.7% on average, while the AI giants rose about 1%. Space, defense and health stocks went the other way. Tomorrow after the close, the memory chip maker Micron shares its results, which could move the whole chip group."
+  "title": "What to watch at the open",
+  "text": "Stock futures were pointing higher early Thursday, led by Nasdaq futures, so chip stocks may try to build on Wednesday's bounce. The big event comes after the close: Micron, a large memory chip maker, reports its quarterly results. Wall Street expects huge numbers, so even good results may not be enough to lift the stock. Whatever Micron says about demand for memory could move the AI chip suppliers on our list, like NVIDIA, AMD and TSMC. A strong start in the morning does not promise a strong close, so watch how prices hold during the day."
  },
  {
   "kind": "alert",
-  "title": "AMD leads a big chip bounce",
-  "text": "AMD jumped 9.3% to $454.45. Vertiv, which makes power and cooling gear for data centers, rose 7.7%, and TSMC rose 4.9%. This came after many days of heavy selling. One strong day is a nice sign, but it does not prove the drop is over. AMD is still about 31% below its high of the past year, and its risk score stays High at 7.8."
+  "title": "Micron reports after the bell today",
+  "text": "Micron is not on our list, but it is a key supplier to the AI world. Analysts expect earnings of about $38 per share on about $62 billion in sales for the quarter. Its stock has fallen after each of its last four reports, even when results were good. If Micron sounds confident, chip stocks like AMD (risk score 7.8) and NVIDIA (7.0) could react. If it disappoints, the recent bounce could fade fast."
  },
  {
   "kind": "alert",
-  "title": "NVIDIA bounces off its yearly low",
-  "text": "NVIDIA rose 3.4% to $123.28. Its lowest price of the past 52 weeks is now $118.25, so it bounced only about 4% above that floor. It is still about 49% below its high of $243.37. Analysts' average target is about $246, but their guesses run from $78 to $465, which shows how unsure people are. Its risk score stays High at 7.0."
+  "title": "Chips bounced, but are still far from their highs",
+  "text": "Wednesday's rally was strong. AMD rose 9.3%, Vertiv rose 7.7% and TSMC rose 5.0%. Still, Vertiv is about 52% below its high of the past year, and NVIDIA is about 49% below its high and only 4% above its yearly low. One good day can feel exciting, but it takes many days of steady gains to repair a big drop."
  },
  {
   "kind": "alert",
-  "title": "Space and defense stocks lag",
-  "text": "Rocket Lab fell 5.7% to $53.79. It is about 64% below its high and has the highest risk score on our list at 9.8. GE Aerospace fell 2.8% and Lockheed Martin fell 1.7%. Industrial companies were the weakest sector on the Nasdaq today, down about 1.2% on average. On a day when money rushes into one group, other groups often get sold to pay for it."
+  "title": "Space and defense lagged the rally",
+  "text": "While chips jumped, Rocket Lab fell 5.7%, GE Aerospace fell 2.7% and Lockheed Martin fell 1.7%. Industrial companies were the weakest sector on the Nasdaq, down about 1.2% on average. When investors rush into one group, they often sell another to pay for it. Rocket Lab still has the highest risk score on our list at 9.8."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 97: What is a support level?",
-  "text": "A support level is a price where a stock stopped falling in the past because buyers showed up. Think of it like a floor. NVIDIA's lowest price this year is about $118, and today it bounced a few dollars above that. Traders watch floors like this. If the price holds, some people see it as a sign that buyers still care. If the price falls clearly below it, people say the floor broke, and that can bring more selling. Remember, support is only a pattern from the past. It is not a promise about the future."
+  "title": "Lesson 98: What is a long-term supply deal?",
+  "text": "A long-term supply deal is a promise between two companies. One agrees to buy, and the other agrees to make, a product for many years. On Wednesday, Apple and Micron announced a deal worth about $8.5 billion for memory chips made in Virginia, starting in 2028. Deals like this help a company plan, because it knows some sales are already lined up. Investors like that kind of certainty. But the money arrives slowly over years, not all at once, so it does not change next quarter's results."
  },
  {
   "kind": "coverage",
   "title": "What this covers",
-  "text": "Prices, daily moves, beta and the 52 week range come from Financial Modeling Prep for all 17 names on our list, as of Wednesday's close. Analyst targets are only available for 9 of them (NVIDIA, TSMC, AMD, Alphabet, Amazon, Microsoft, Meta, Lockheed Martin and GE Aerospace). P/E numbers use each company's latest reported yearly profit with today's price. The 10 year Treasury yield comes from Alpha Vantage. News was found with web search; we only use numbers we could check against our own price data. This is information for learning, not advice to buy or sell."
+  "text": "Prices, daily moves, beta and the 52 week range come from Financial Modeling Prep for all 17 names on our list, as of Wednesday's close. Analyst targets are only available for 9 of them (NVIDIA, TSMC, AMD, Alphabet, Amazon, Microsoft, Meta, Lockheed Martin and GE Aerospace). P/E and debt numbers use each company's last reported figures. The 10 year Treasury yield is a monthly average from Alpha Vantage. News comes from public reports, and futures can change a lot before the 9:30 am open. This is for learning, not advice to buy or sell anything."
  }
 ]
