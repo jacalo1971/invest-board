@@ -2,6 +2,18 @@
  {
   "date": "2026-12-17",
   "tickers": [
+   "ALL"
+  ],
+  "effect": "good",
+  "title": "AI stocks lead one of the best days of the year",
+  "summary": "US stocks rose sharply on Thursday, with chip and AI companies in front. NVIDIA was the single biggest force lifting the S&P 500. The rally followed weeks of selling driven by fears that high interest rates and tougher rules could slow AI spending. Strong reports from other tech companies, such as Oracle, also helped.",
+  "why": "When many investors change their mood at the same time, prices can move a lot in one day. Today's jump shows how fast feelings about AI can swing, in both directions.",
+  "source": "Associated Press (via Anchorage Daily News)",
+  "url": "https://www.adn.com/business-economy/2026/12/17/sp-500-rallies-2-as-nvidia-and-other-ai-stocks-lead-wall-street-higher-again/"
+ },
+ {
+  "date": "2026-12-17",
+  "tickers": [
    "NVDA",
    "AMD",
    "TSM",
@@ -9,49 +21,23 @@
    "VRT"
   ],
   "effect": "watch",
-  "title": "Micron reports its results after today's close",
-  "summary": "Micron, one of the biggest memory chip makers, shares its quarterly results after the market closes on Thursday. Analysts expect about $38 in earnings per share on roughly $62 billion in sales. The stock rose in early trading ahead of the report.",
-  "why": "Memory chips are a key part of AI computers. If Micron says demand is still strong, investors may feel better about other AI chip companies too. If it disappoints, chip stocks could fall together.",
-  "source": "TipRanks",
-  "url": "https://www.tipranks.com/news/stock-market-today-dec-17-tech-stocks-lead-rebound-as-investors-await-micron-earnings"
+  "title": "Micron releases its quarterly results after the close",
+  "summary": "Micron, one of the biggest makers of memory chips used in AI computers, published its results after the market closed on Thursday. The company described them as record results. Investors will react on Friday morning.",
+  "why": "Micron sells to the same AI data centers that buy chips from NVIDIA and AMD. Its results and its outlook give clues about whether AI spending is still growing.",
+  "source": "Micron Technology (via GlobeNewswire)",
+  "url": "https://www.globenewswire.com/news-release/2026/12/17/3424043/14450/en/micron-technology-inc-reports-record-results-for-the-first-quarter-of-fiscal-2027.html"
  },
  {
-  "date": "2026-12-17",
-  "tickers": [
-   "ALL"
-  ],
-  "effect": "watch",
-  "title": "Futures point higher as the chip rally continues",
-  "summary": "Before the open on Thursday, futures for the S&P 500 and the Nasdaq 100 were higher, with chip stocks leading again. This followed a strong Wednesday after several days of selling tied to worries about spending on AI.",
-  "why": "Futures are bets on where the market will open. They give a hint about the morning mood, but prices can change a lot once regular trading starts at 9:30 am.",
-  "source": "Reuters via Investing.com",
-  "url": "https://www.investing.com/news/economy-news/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited-5092050"
- },
- {
-  "date": "2026-12-16",
+  "date": "2026-12-15",
   "tickers": [
    "NVDA",
-   "AMD",
-   "TSM",
-   "AVGO"
+   "AMD"
   ],
-  "effect": "good",
-  "title": "Apple and Micron sign a big memory chip deal",
-  "summary": "Apple and Micron announced a deal worth about $8.5 billion for memory chips made at Micron's factory in Virginia. The chips will be used in Apple's own phone modems, with production starting in 2028. Micron also plans to spend more than $1 billion to grow that factory.",
-  "why": "Big, long-term orders show that companies expect to need lots of chips for years. That helped lift the whole chip group on Wednesday, including names on our list.",
-  "source": "Apple Newsroom",
-  "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
- },
- {
-  "date": "2026-12-16",
-  "tickers": [
-   "ALL"
-  ],
-  "effect": "good",
-  "title": "Chip stocks lead a strong rebound, but the market is still in a correction",
-  "summary": "The S&P 500 rose about 1.2% on Wednesday as chip makers jumped. AMD gained about 9% and a major index of chip stocks rose about 6%. Even after the bounce, reports said the S&P 500 was still more than 10% below its October record.",
-  "why": "A drop of 10% or more from a recent high is called a correction. One strong day helps, but the market still has ground to make up, and many stocks are still near their lows.",
-  "source": "Archyde",
-  "url": "https://www.archyde.com/wall-street-rebounds-on-tech-surge-nasdaq-jumps-1-48-as-sp-500-sits-10-8-below-record/"
+  "effect": "watch",
+  "title": "Senators question the Commerce chief on chip sales to China",
+  "summary": "Lawmakers from both parties have been pressing Commerce Secretary Howard Lutnick about how advanced chips reached China despite US limits. He was set to answer questions at a Senate hearing on Thursday. He has defended his record and blamed the previous government.",
+  "why": "The Commerce Department decides which chips US companies can sell abroad. Stricter rules could limit sales for chip makers like NVIDIA and AMD, so investors watch these hearings closely.",
+  "source": "Associated Press (via Honolulu Star-Advertiser)",
+  "url": "https://www.staradvertiser.com/2026/12/15/breaking-news/lutnick-blames-biden-as-senators-scrutinize-his-china-chip-record/"
  }
 ]

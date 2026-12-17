@@ -1,32 +1,32 @@
 [
  {
   "kind": "takeaway",
-  "title": "What to watch at the open",
-  "text": "Stock futures were pointing higher early Thursday, led by Nasdaq futures, so chip stocks may try to build on Wednesday's bounce. The big event comes after the close: Micron, a large memory chip maker, reports its quarterly results. Wall Street expects huge numbers, so even good results may not be enough to lift the stock. Whatever Micron says about demand for memory could move the AI chip suppliers on our list, like NVIDIA, AMD and TSMC. A strong start in the morning does not promise a strong close, so watch how prices hold during the day."
+  "title": "How the day closed",
+  "text": "Thursday was one of the strongest days of the year. The S&P 500 fund (SPY) rose 3.3% and the Nasdaq 100 fund (QQQ) rose 4.5%. Chip stocks led the way: NVIDIA jumped 11.8% and AMD 11.6%. Reports said investors came back to AI stocks after weeks of worry about high interest rates and new rules. Micron, a big memory chip maker, released its results after the close, so Friday morning will show if the rally can last."
  },
  {
   "kind": "alert",
-  "title": "Micron reports after the bell today",
-  "text": "Micron is not on our list, but it is a key supplier to the AI world. Analysts expect earnings of about $38 per share on about $62 billion in sales for the quarter. Its stock has fallen after each of its last four reports, even when results were good. If Micron sounds confident, chip stocks like AMD (risk score 7.8) and NVIDIA (7.0) could react. If it disappoints, the recent bounce could fade fast."
+  "title": "Big jump, but NVIDIA is still far from its high",
+  "text": "NVIDIA closed near $137.77. That is still about 43% below its high of the past year, and only 16% of the way up from its yearly low to its high. A single great day does not erase a long slide. It is normal for prices to swing back down after a jump this big, so a calm, long view helps."
  },
  {
   "kind": "alert",
-  "title": "Chips bounced, but are still far from their highs",
-  "text": "Wednesday's rally was strong. AMD rose 9.3%, Vertiv rose 7.7% and TSMC rose 5.0%. Still, Vertiv is about 52% below its high of the past year, and NVIDIA is about 49% below its high and only 4% above its yearly low. One good day can feel exciting, but it takes many days of steady gains to repair a big drop."
+  "title": "Chip makers beat the AI giants today",
+  "text": "The companies that make AI parts rose more than the big companies that use them. NVIDIA, AMD, Broadcom (up 7.9%) and TSMC (up 7.1%) all beat Alphabet (5.2%), Microsoft (4.0%), Meta (3.8%) and Amazon (3.7%). Chip makers have a higher beta, which means they move more than the market in both directions. That helps on days like today and hurts on bad days."
  },
  {
   "kind": "alert",
-  "title": "Space and defense lagged the rally",
-  "text": "While chips jumped, Rocket Lab fell 5.7%, GE Aerospace fell 2.7% and Lockheed Martin fell 1.7%. Industrial companies were the weakest sector on the Nasdaq, down about 1.2% on average. When investors rush into one group, they often sell another to pay for it. Rocket Lab still has the highest risk score on our list at 9.8."
+  "title": "Health care and defense sat out the rally",
+  "text": "Eli Lilly slipped 0.4%, Lockheed Martin rose only 0.8% and Intuitive Surgical rose 0.7%. Health care was the weakest sector on the Nasdaq, up only about 0.4% on average. These steadier stocks usually move less on wild days, both up and down. That is exactly why some investors keep a few of them."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 98: What is a long-term supply deal?",
-  "text": "A long-term supply deal is a promise between two companies. One agrees to buy, and the other agrees to make, a product for many years. On Wednesday, Apple and Micron announced a deal worth about $8.5 billion for memory chips made in Virginia, starting in 2028. Deals like this help a company plan, because it knows some sales are already lined up. Investors like that kind of certainty. But the money arrives slowly over years, not all at once, so it does not change next quarter's results."
+  "title": "Lesson 99: What is a risk-on day?",
+  "text": "On a risk-on day, investors feel brave. They buy stocks that can grow fast but also swing a lot, like chip makers and space companies. On a risk-off day, they get nervous and move to steadier things, like health care stocks, dividend funds or bonds. Today was a clear risk-on day: NVIDIA and AMD rose more than 11%, while Eli Lilly barely moved. Mood can flip quickly, so a good plan is to own a mix that you can live with on both kinds of days."
  },
  {
   "kind": "coverage",
   "title": "What this covers",
-  "text": "Prices, daily moves, beta and the 52 week range come from Financial Modeling Prep for all 17 names on our list, as of Wednesday's close. Analyst targets are only available for 9 of them (NVIDIA, TSMC, AMD, Alphabet, Amazon, Microsoft, Meta, Lockheed Martin and GE Aerospace). P/E and debt numbers use each company's last reported figures. The 10 year Treasury yield is a monthly average from Alpha Vantage. News comes from public reports, and futures can change a lot before the 9:30 am open. This is for learning, not advice to buy or sell anything."
+  "text": "Prices, daily moves, beta and the 52 week range come from Financial Modeling Prep for all 17 names on our list, as of Thursday's close. Analyst targets are only available for 9 of them (NVIDIA, TSMC, AMD, Alphabet, Amazon, Microsoft, Meta, Lockheed Martin and GE Aerospace). P/E and debt numbers use the last 12 months of results. The 10 year Treasury yield is a monthly average from Alpha Vantage, through November. News comes from public reports, and we only use numbers we could check. This is for learning only. It is not advice to buy or sell anything."
  }
 ]

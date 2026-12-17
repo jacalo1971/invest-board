@@ -3804,5 +3804,46 @@
   "why": "A drop of 10% or more from a recent high is called a correction. One strong day helps, but the market still has ground to make up, and many stocks are still near their lows.",
   "source": "Archyde",
   "url": "https://www.archyde.com/wall-street-rebounds-on-tech-surge-nasdaq-jumps-1-48-as-sp-500-sits-10-8-below-record/"
+ },
+ {
+  "date": "2026-12-17",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "good",
+  "title": "AI stocks lead one of the best days of the year",
+  "summary": "US stocks rose sharply on Thursday, with chip and AI companies in front. NVIDIA was the single biggest force lifting the S&P 500. The rally followed weeks of selling driven by fears that high interest rates and tougher rules could slow AI spending. Strong reports from other tech companies, such as Oracle, also helped.",
+  "why": "When many investors change their mood at the same time, prices can move a lot in one day. Today's jump shows how fast feelings about AI can swing, in both directions.",
+  "source": "Associated Press (via Anchorage Daily News)",
+  "url": "https://www.adn.com/business-economy/2026/12/17/sp-500-rallies-2-as-nvidia-and-other-ai-stocks-lead-wall-street-higher-again/"
+ },
+ {
+  "date": "2026-12-17",
+  "tickers": [
+   "NVDA",
+   "AMD",
+   "TSM",
+   "AVGO",
+   "VRT"
+  ],
+  "effect": "watch",
+  "title": "Micron releases its quarterly results after the close",
+  "summary": "Micron, one of the biggest makers of memory chips used in AI computers, published its results after the market closed on Thursday. The company described them as record results. Investors will react on Friday morning.",
+  "why": "Micron sells to the same AI data centers that buy chips from NVIDIA and AMD. Its results and its outlook give clues about whether AI spending is still growing.",
+  "source": "Micron Technology (via GlobeNewswire)",
+  "url": "https://www.globenewswire.com/news-release/2026/12/17/3424043/14450/en/micron-technology-inc-reports-record-results-for-the-first-quarter-of-fiscal-2027.html"
+ },
+ {
+  "date": "2026-12-15",
+  "tickers": [
+   "NVDA",
+   "AMD"
+  ],
+  "effect": "watch",
+  "title": "Senators question the Commerce chief on chip sales to China",
+  "summary": "Lawmakers from both parties have been pressing Commerce Secretary Howard Lutnick about how advanced chips reached China despite US limits. He was set to answer questions at a Senate hearing on Thursday. He has defended his record and blamed the previous government.",
+  "why": "The Commerce Department decides which chips US companies can sell abroad. Stricter rules could limit sales for chip makers like NVIDIA and AMD, so investors watch these hearings closely.",
+  "source": "Associated Press (via Honolulu Star-Advertiser)",
+  "url": "https://www.staradvertiser.com/2026/12/15/breaking-news/lutnick-blames-biden-as-senators-scrutinize-his-china-chip-record/"
  }
 ]
