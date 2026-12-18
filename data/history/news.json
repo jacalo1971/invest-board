@@ -3884,5 +3884,29 @@
   "why": "Money moves around the world looking for the best interest. Higher rates in Japan can pull some money away from U.S. stocks and bonds, which can push U.S. bond yields up and make fast growing stocks swing more.",
   "source": "AP",
   "url": "https://www.wsls.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/"
+ },
+ {
+  "date": "2026-12-18",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "good",
+  "title": "Stocks rise for a third straight day",
+  "summary": "Wall Street climbed again on Friday, its third gain in a row. The AP reported that many companies keep reporting bigger profits than analysts expected, which gave investors confidence. Darden Restaurants, which owns Olive Garden, was one of the winners after its sales came in a little above forecasts.",
+  "why": "Stock prices follow profits over time. When lots of companies earn more than expected, investors are willing to pay more for their shares, and the whole market can rise.",
+  "source": "AP (via The Washington Times)",
+  "url": "https://www.washingtontimes.com/news/2026/dec/18/us-stocks-rally-third-straight-day-companies-keep-reporting-fatter/"
+ },
+ {
+  "date": "2026-12-18",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "watch",
+  "title": "A big contract expiration Friday",
+  "summary": "December 18 was the last quarterly triple witching day of 2026, when many options and futures contracts expire on the same day. Some changes to big stock indexes also take effect before the market opens on Monday, December 21.",
+  "why": "On these days big traders reshuffle their bets, so trading gets heavy and prices can swing for reasons unrelated to the companies themselves. It is a good reason not to overreact to one day.",
+  "source": "IfYouSpent",
+  "url": "https://news.ifyouspent.com/en/news/quad-witching-december-2026-explained"
  }
 ]

@@ -1,32 +1,37 @@
 [
  {
   "kind": "takeaway",
-  "title": "What to watch at the open",
-  "text": "After Thursday's huge rally, stock futures were a little lower early Friday. Futures are bets on where the market will open. The main reason: Micron, a big maker of memory chips for AI, reported record sales but its stock slipped after hours. Watch whether NVIDIA and AMD give back part of Thursday's jump of almost 12% each. Japan's central bank also raised its interest rate, so keep an eye on bond yields too."
+  "title": "How the week ended",
+  "text": "Stocks rose for a third day in a row on Friday. The S&P 500 fund (SPY) closed up 1.5% at $727.33, and the Nasdaq 100 fund (QQQ) rose 1.6%. The AP said a big reason is that many companies keep earning more than experts predicted. On the Nasdaq, shopping and travel companies (up 2.5%) and tech (up 2.2%) led, while health care was the only group that slipped. Friday was also a busy expiration day for options and futures, so some moves may be noisy. The market is closed for the weekend; next week has fewer trading days because of the holidays."
  },
  {
   "kind": "alert",
-  "title": "Micron: great report, cooler reaction",
-  "text": "Micron said sales reached about $63.6 billion last quarter, a record, and it expects about $68 billion next quarter. Still, its stock fell after hours. Investors worried about higher factory costs, and many good things were already expected. Micron is not on our list, but it sells memory to the same AI data centers that buy from NVIDIA, AMD and TSMC, so its news often moves them too."
+  "title": "Microsoft led the AI giants",
+  "text": "Microsoft rose 3.0% to $452.15, the best day among our four AI giants. Amazon gained 1.9%, Meta 1.2% and Alphabet 0.9%. Microsoft is still about 19% below its 52 week high, so this was a step up, not a full comeback."
  },
  {
   "kind": "alert",
-  "title": "NVIDIA jumped, but is still far below its high",
-  "text": "NVIDIA closed Thursday at $137.77 after rising 11.8%. Even so, it is about 43% below its 52 week high and only about 16% of the way up from its yearly low. One strong day does not undo a long slide, and big jumps are often followed by some giving back."
+  "title": "NVIDIA kept climbing, TSMC took a breather",
+  "text": "NVIDIA added 2.5% to close at $141.22, after its 11.8% jump on Thursday. It is still about 42% below its 52 week high. TSMC, the company that actually builds many of these chips, dipped 0.4%. Stocks in the same industry do not always move together."
  },
  {
   "kind": "alert",
-  "title": "Steady names stayed calm",
-  "text": "Eli Lilly (down 0.5%), Lockheed Martin (up 0.8%) and Intuitive Surgical (up 0.7%) barely moved on Thursday, while chip stocks soared. Health care was the weakest sector on the Nasdaq. Calm stocks miss some of the fun on big up days, but they also tend to fall less on bad days."
+  "title": "Rocket Lab jumped 5.6%",
+  "text": "Rocket Lab was our biggest gainer, closing at $59.93. But it is still about 60% below its 52 week high, and it has the highest risk score on our list (9.8 out of 10). A risky stock can rise a lot in a day and fall a lot in a day. Big daily moves are normal for it."
+ },
+ {
+  "kind": "alert",
+  "title": "Eli Lilly slipped as health care lagged",
+  "text": "Eli Lilly fell 0.7% to $1,315.88, one of only two names on our list that went down (TSMC was the other). Health care was the only Nasdaq sector in the red, down about 0.1%. Calm, steady stocks often trail on days when the whole market is excited."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 100: What is a cyclical industry?",
-  "text": "A cyclical industry has good years and bad years that come in waves, a bit like the seasons. Memory chips are a classic example. When demand is hot, prices and profits shoot up, so companies build more factories. Later, too much supply can push prices down, and profits shrink. That is why investors sometimes sell a memory chip stock even after a record quarter: they are asking how long the good season can last. Steadier businesses, like medicine makers, usually swing less."
+  "title": "Lesson 101: What is triple witching?",
+  "text": "Some investors buy contracts instead of stocks. An option is a contract that gives you the right to buy or sell a stock at a set price before a certain date. A future is a promise to buy or sell something later at a price you agree on today. Four times a year, on a Friday, many of these contracts end on the same day. People call it triple witching because three kinds of contracts expire together. Friday, December 18 was one of those days. Lots of big traders close or roll over their bets, so trading gets heavy and prices can jump around for reasons that have nothing to do with how a company is doing. The lesson: do not read too much into one day's move on a witching Friday. Look at the longer trend."
  },
  {
   "kind": "coverage",
   "title": "What this covers",
-  "text": "Prices, daily moves, beta and the 52 week range come from Financial Modeling Prep for all 17 names on our list, as of Thursday's close. Analyst targets are only available for 9 of them (NVIDIA, TSMC, AMD, Alphabet, Amazon, Microsoft, Meta, Lockheed Martin and GE Aerospace). P/E and debt numbers come from the last update and change slowly. The 10 year Treasury yield is a monthly average from Alpha Vantage, through November. News comes from AP and financial news sites. Nothing here is advice to buy or sell."
+  "text": "Prices, daily moves, beta and the 52 week range come from Financial Modeling Prep for all 17 names on our list, as of Friday's close. Analyst targets are only available for 9 of them (NVIDIA, TSMC, AMD, Alphabet, Amazon, Microsoft, Meta, Lockheed Martin and GE Aerospace). P/E and debt numbers come from the same source for those 9. Sector moves are averages for Nasdaq listed companies. The 10 year Treasury yield is a monthly average from Alpha Vantage, through November. News comes from web searches; a few news sites could not be opened directly tonight, so we only used facts that matched more than one place or our price data. Risk scores and scenarios are math, not predictions. None of this is financial advice."
  }
 ]
