@@ -2,42 +2,40 @@
  {
   "date": "2026-12-17",
   "tickers": [
-   "ALL"
-  ],
-  "effect": "good",
-  "title": "AI stocks lead one of the best days of the year",
-  "summary": "US stocks rose sharply on Thursday, with chip and AI companies in front. NVIDIA was the single biggest force lifting the S&P 500. The rally followed weeks of selling driven by fears that high interest rates and tougher rules could slow AI spending. Strong reports from other tech companies, such as Oracle, also helped.",
-  "why": "When many investors change their mood at the same time, prices can move a lot in one day. Today's jump shows how fast feelings about AI can swing, in both directions.",
-  "source": "Associated Press (via Anchorage Daily News)",
-  "url": "https://www.adn.com/business-economy/2026/12/17/sp-500-rallies-2-as-nvidia-and-other-ai-stocks-lead-wall-street-higher-again/"
- },
- {
-  "date": "2026-12-17",
-  "tickers": [
    "NVDA",
    "AMD",
    "TSM",
-   "AVGO",
-   "VRT"
+   "AVGO"
   ],
   "effect": "watch",
-  "title": "Micron releases its quarterly results after the close",
-  "summary": "Micron, one of the biggest makers of memory chips used in AI computers, published its results after the market closed on Thursday. The company described them as record results. Investors will react on Friday morning.",
-  "why": "Micron sells to the same AI data centers that buy chips from NVIDIA and AMD. Its results and its outlook give clues about whether AI spending is still growing.",
-  "source": "Micron Technology (via GlobeNewswire)",
-  "url": "https://www.globenewswire.com/news-release/2026/12/17/3424043/14450/en/micron-technology-inc-reports-record-results-for-the-first-quarter-of-fiscal-2027.html"
+  "title": "Micron posts record sales, but its stock slips",
+  "summary": "Memory chip maker Micron said quarterly sales reached about $63.6 billion, a record, and forecast about $68 billion for the next quarter. Its shares still fell in after hours trading. Reports pointed to rising factory costs and very high expectations going into the report.",
+  "why": "Micron sells memory to the same AI data centers that buy chips from NVIDIA, AMD, TSMC and Broadcom. When a big AI supplier's stock drops, other chip stocks often move the same way for a while, even if the business news is good.",
+  "source": "Investing.com",
+  "url": "https://www.investing.com/news/stock-market-news/micron-shares-slip-5-despite-record-quarter-strong-outlook-5093542"
  },
  {
-  "date": "2026-12-15",
+  "date": "2026-12-18",
   "tickers": [
-   "NVDA",
-   "AMD"
+   "ALL"
   ],
   "effect": "watch",
-  "title": "Senators question the Commerce chief on chip sales to China",
-  "summary": "Lawmakers from both parties have been pressing Commerce Secretary Howard Lutnick about how advanced chips reached China despite US limits. He was set to answer questions at a Senate hearing on Thursday. He has defended his record and blamed the previous government.",
-  "why": "The Commerce Department decides which chips US companies can sell abroad. Stricter rules could limit sales for chip makers like NVIDIA and AMD, so investors watch these hearings closely.",
-  "source": "Associated Press (via Honolulu Star-Advertiser)",
-  "url": "https://www.staradvertiser.com/2026/12/15/breaking-news/lutnick-blames-biden-as-senators-scrutinize-his-china-chip-record/"
+  "title": "Futures dip after Wall Street's big AI rally",
+  "summary": "The S&P 500 jumped 3.2% on Thursday, its second best day of the year, and the Nasdaq rose 4.1%, led by AI stocks like NVIDIA. Early Friday, U.S. stock futures slipped a little. Most stock markets in Asia rose.",
+  "why": "After a very big up day, it is common for the market to pause or give some of it back. A small dip after a huge jump is normal and does not mean the trend has changed.",
+  "source": "AP",
+  "url": "https://www.wsls.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/"
+ },
+ {
+  "date": "2026-12-18",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "watch",
+  "title": "Japan's central bank raises interest rates again",
+  "summary": "The Bank of Japan raised its main interest rate to 1.5%. It was the bank's third rate increase this year. Japan had kept rates near zero for many years before starting to raise them.",
+  "why": "Money moves around the world looking for the best interest. Higher rates in Japan can pull some money away from U.S. stocks and bonds, which can push U.S. bond yields up and make fast growing stocks swing more.",
+  "source": "AP",
+  "url": "https://www.wsls.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/"
  }
 ]

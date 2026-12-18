@@ -1,32 +1,32 @@
 [
  {
   "kind": "takeaway",
-  "title": "How the day closed",
-  "text": "Thursday was one of the strongest days of the year. The S&P 500 fund (SPY) rose 3.3% and the Nasdaq 100 fund (QQQ) rose 4.5%. Chip stocks led the way: NVIDIA jumped 11.8% and AMD 11.6%. Reports said investors came back to AI stocks after weeks of worry about high interest rates and new rules. Micron, a big memory chip maker, released its results after the close, so Friday morning will show if the rally can last."
+  "title": "What to watch at the open",
+  "text": "After Thursday's huge rally, stock futures were a little lower early Friday. Futures are bets on where the market will open. The main reason: Micron, a big maker of memory chips for AI, reported record sales but its stock slipped after hours. Watch whether NVIDIA and AMD give back part of Thursday's jump of almost 12% each. Japan's central bank also raised its interest rate, so keep an eye on bond yields too."
  },
  {
   "kind": "alert",
-  "title": "Big jump, but NVIDIA is still far from its high",
-  "text": "NVIDIA closed near $137.77. That is still about 43% below its high of the past year, and only 16% of the way up from its yearly low to its high. A single great day does not erase a long slide. It is normal for prices to swing back down after a jump this big, so a calm, long view helps."
+  "title": "Micron: great report, cooler reaction",
+  "text": "Micron said sales reached about $63.6 billion last quarter, a record, and it expects about $68 billion next quarter. Still, its stock fell after hours. Investors worried about higher factory costs, and many good things were already expected. Micron is not on our list, but it sells memory to the same AI data centers that buy from NVIDIA, AMD and TSMC, so its news often moves them too."
  },
  {
   "kind": "alert",
-  "title": "Chip makers beat the AI giants today",
-  "text": "The companies that make AI parts rose more than the big companies that use them. NVIDIA, AMD, Broadcom (up 7.9%) and TSMC (up 7.1%) all beat Alphabet (5.2%), Microsoft (4.0%), Meta (3.8%) and Amazon (3.7%). Chip makers have a higher beta, which means they move more than the market in both directions. That helps on days like today and hurts on bad days."
+  "title": "NVIDIA jumped, but is still far below its high",
+  "text": "NVIDIA closed Thursday at $137.77 after rising 11.8%. Even so, it is about 43% below its 52 week high and only about 16% of the way up from its yearly low. One strong day does not undo a long slide, and big jumps are often followed by some giving back."
  },
  {
   "kind": "alert",
-  "title": "Health care and defense sat out the rally",
-  "text": "Eli Lilly slipped 0.4%, Lockheed Martin rose only 0.8% and Intuitive Surgical rose 0.7%. Health care was the weakest sector on the Nasdaq, up only about 0.4% on average. These steadier stocks usually move less on wild days, both up and down. That is exactly why some investors keep a few of them."
+  "title": "Steady names stayed calm",
+  "text": "Eli Lilly (down 0.5%), Lockheed Martin (up 0.8%) and Intuitive Surgical (up 0.7%) barely moved on Thursday, while chip stocks soared. Health care was the weakest sector on the Nasdaq. Calm stocks miss some of the fun on big up days, but they also tend to fall less on bad days."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 99: What is a risk-on day?",
-  "text": "On a risk-on day, investors feel brave. They buy stocks that can grow fast but also swing a lot, like chip makers and space companies. On a risk-off day, they get nervous and move to steadier things, like health care stocks, dividend funds or bonds. Today was a clear risk-on day: NVIDIA and AMD rose more than 11%, while Eli Lilly barely moved. Mood can flip quickly, so a good plan is to own a mix that you can live with on both kinds of days."
+  "title": "Lesson 100: What is a cyclical industry?",
+  "text": "A cyclical industry has good years and bad years that come in waves, a bit like the seasons. Memory chips are a classic example. When demand is hot, prices and profits shoot up, so companies build more factories. Later, too much supply can push prices down, and profits shrink. That is why investors sometimes sell a memory chip stock even after a record quarter: they are asking how long the good season can last. Steadier businesses, like medicine makers, usually swing less."
  },
  {
   "kind": "coverage",
   "title": "What this covers",
-  "text": "Prices, daily moves, beta and the 52 week range come from Financial Modeling Prep for all 17 names on our list, as of Thursday's close. Analyst targets are only available for 9 of them (NVIDIA, TSMC, AMD, Alphabet, Amazon, Microsoft, Meta, Lockheed Martin and GE Aerospace). P/E and debt numbers use the last 12 months of results. The 10 year Treasury yield is a monthly average from Alpha Vantage, through November. News comes from public reports, and we only use numbers we could check. This is for learning only. It is not advice to buy or sell anything."
+  "text": "Prices, daily moves, beta and the 52 week range come from Financial Modeling Prep for all 17 names on our list, as of Thursday's close. Analyst targets are only available for 9 of them (NVIDIA, TSMC, AMD, Alphabet, Amazon, Microsoft, Meta, Lockheed Martin and GE Aerospace). P/E and debt numbers come from the last update and change slowly. The 10 year Treasury yield is a monthly average from Alpha Vantage, through November. News comes from AP and financial news sites. Nothing here is advice to buy or sell."
  }
 ]
