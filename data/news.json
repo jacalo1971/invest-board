@@ -2,19 +2,29 @@
  {
   "date": "2026-12-21",
   "tickers": [
-   "ALL",
-   "NVDA",
-   "AMD"
+   "ALL"
   ],
   "effect": "good",
-  "title": "Futures point higher as the holiday week starts",
-  "summary": "Before Monday's open, futures for the big U.S. stock indexes were up about half a percent. Chip makers and the largest tech companies led the early gains, with NVIDIA among the strongest. It follows a strong Friday, when all three major indexes rose more than 1%.",
-  "why": "Futures trade before the market opens, so they give a hint of how the day might start. They are only a hint: prices can change direction once regular trading begins.",
-  "source": "Reuters (via U.S. News)",
-  "url": "https://money.usnews.com/investing/news/articles/2026-12-21/wall-st-futures-edge-up-as-chips-megacaps-fuel-year-end-rally-hopes"
+  "title": "Stocks rise for a fourth day in a row",
+  "summary": "U.S. stocks gained again on Monday, giving the S&P 500 its longest winning streak since October. Companies tied to artificial intelligence helped lead the way. The index has now recovered a good part of its recent drop, but it is still below its record high.",
+  "why": "A winning streak shows investors feel more confident. It does not tell you what comes next, which is why long-term investors look at years, not days.",
+  "source": "Associated Press (via KSTP)",
+  "url": "https://kstp.com/kstp-news/business-news/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/"
  },
  {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
+  "tickers": [
+   "GOOGL"
+  ],
+  "effect": "good",
+  "title": "Alphabet climbs as Google's cheaper AI model gets good reviews",
+  "summary": "Google recently released Gemini Helium, an AI model made for coding and other high-volume work. Early reviews praised it for doing strong work at a lower cost than some rivals. Alphabet, Google's parent company, was one of Monday's stronger big tech stocks.",
+  "why": "Businesses that use AI a lot care about the bill. If Google can offer good results for less money, it may win more customers. The risk is that lower prices can also mean less profit on each sale.",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-jumps-google-gemini-helium-143154785.html"
+ },
+ {
+  "date": "2026-12-21",
   "tickers": [
    "NVDA",
    "AMD",
@@ -22,11 +32,11 @@
    "AVGO"
   ],
   "effect": "watch",
-  "title": "Senate passes AI chip export rules; House votes next",
-  "summary": "The Senate approved a package of rules on Sunday that would tighten how advanced AI chips can be sold to China and other countries the U.S. is worried about. One part would require a license for those sales and give Congress notice before a license is approved. The House planned to vote on Monday, and the final text had not been published yet.",
-  "why": "Export rules can limit who a chip company is allowed to sell to. Fewer possible customers can mean less future sales, so investors watch these votes closely, even before the exact details are known.",
-  "source": "Political.org",
-  "url": "https://political.org/2026/12/20/senate-unanimously-passes-chip-export-control-package-amid-nvidia-scandal-sending-it-to-the-house/"
+  "title": "Chip tool makers slide before a House vote on China rules",
+  "summary": "Companies that make the machines used to build chips, such as Lam Research and ASML, fell on Monday. The House was getting ready to vote on a Senate-approved package that would tighten sales of chip technology to China. We had not found a confirmed result of the vote when this was written.",
+  "why": "China buys a lot of chip equipment and would like to buy more advanced chips. New limits could mean fewer sales for some companies, and stocks often move before a rule is final.",
+  "source": "Investing.com",
+  "url": "https://za.investing.com/news/stock-market-news/chipequipment-stocks-slide-as-house-readies-vote-on-senates-china-chip-bill-4639051"
  },
  {
   "date": "2026-12-21",
@@ -34,11 +44,11 @@
    "QQQ"
   ],
   "effect": "watch",
-  "title": "Five new companies join the Nasdaq 100",
-  "summary": "The Nasdaq 100 index updated its member list once a year, and the change takes effect today. Anthropic, General Motors, Hilton, Kimberly Clark and Medline were added. CoreWeave, Alnylam, DexCom, Microchip and Old Dominion Freight Line were removed.",
-  "why": "QQQ is a fund that copies the Nasdaq 100. When the list changes, the fund has to buy the new companies and sell the old ones, so what you own inside QQQ changes a little too.",
-  "source": "Nasdaq",
-  "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12"
+  "title": "Anthropic falls on its first day in the Nasdaq 100",
+  "summary": "The AI company Anthropic joined the Nasdaq 100 index on Monday, and its stock dropped more than 6% during the day. The fall came after a strong run of several days. General Motors, which also joined the index, was up in early trading.",
+  "why": "QQQ copies the Nasdaq 100, so it now owns a piece of these companies. Joining a famous index does not mean a stock will go up. Often the buying happens before the official date.",
+  "source": "Associated Press (via The Korea Times)",
+  "url": "https://www.koreatimes.co.kr/world/20261222/us-stocks-tick-higher-as-wall-street-heads-for-a-4th-straight-gain"
  },
  {
   "date": "2026-12-20",

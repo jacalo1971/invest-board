@@ -1,37 +1,37 @@
 [
  {
   "kind": "takeaway",
-  "title": "What to watch at Monday's open",
-  "text": "A short holiday week starts today. Before the open, stock futures (bets on where prices will start) were up about half a percent, led by chip makers and big tech. That builds on Friday, when the S&P 500 fund (SPY) closed up 1.5% at $727.39. Today also has a vote in Congress on rules for selling AI chips to China, so chip stocks could swing more than usual. A rising start is not a promise for the whole day."
+  "title": "A fourth day up in a row",
+  "text": "Stocks rose again on Monday. The S&P 500 fund (SPY) closed up 0.6% at $731.53, and the Nasdaq 100 fund (QQQ) added 0.2%. The AP called it the longest winning streak since October. The big AI companies did most of the work: Alphabet rose 2.7% and Amazon rose 2.0%. Not everything went up, though. On the Nasdaq, industrial companies fell 1.2% on average, while utilities (power and water companies) rose 1.1%."
  },
  {
   "kind": "alert",
-  "title": "NVIDIA rises early as Congress votes on chip rules",
-  "text": "Reports had NVIDIA up about 3% before the open, after closing Friday at $141.22. The Senate passed a package of chip export rules on Sunday, and the House planned to vote on it today. Export rules decide who a company is allowed to sell to. NVIDIA is still about 42% below its 52 week high and has a high risk score (6.8 out of 10), so big moves in both directions are normal for it."
+  "title": "Alphabet jumps on a cheaper AI model",
+  "text": "Alphabet closed up 2.7% at $290.16. Investors liked early reviews of Gemini Helium, a new Google AI model built to do coding work at a lower cost. Even after today, the stock is about 29% below its 52 week high, so one good day does not erase a rough stretch."
  },
  {
   "kind": "alert",
-  "title": "The big inflation report comes Wednesday",
-  "text": "On Wednesday, December 23, the government releases the PCE report, the inflation measure the Federal Reserve (the Fed) watches most, plus a final update on economic growth (GDP). If prices are rising faster than expected, the Fed may keep interest rates high, and that often weighs on stocks. The 10 year Treasury yield averaged 4.97% in November, still high compared with a year ago."
+  "title": "NVIDIA gave back its early jump",
+  "text": "NVIDIA was up about 3% before the open, but it finished up only 0.2% at $141.47. AMD fell 1.5%. The House planned to vote today on tighter rules for selling AI chips to China. When we wrote this, we had not found a confirmed result. The outcome could move chip stocks on Tuesday."
  },
  {
   "kind": "alert",
-  "title": "Short week, thin trading",
-  "text": "Markets close early at 1 p.m. Eastern on Thursday, December 24, and are closed Friday for Christmas. Many traders are on vacation, so fewer shares change hands. When trading is thin, one big order or one surprise headline can move prices more than usual."
+  "title": "Interest rates are near 5% before a big report",
+  "text": "Reports today put the 10 year Treasury yield, which is the interest the U.S. government pays to borrow for 10 years, right around 5%. On Wednesday, December 23, we get the PCE report, the inflation measure the Federal Reserve watches most. High rates can hold stock prices back, because safe bonds start to look more attractive."
  },
  {
   "kind": "alert",
-  "title": "QQQ gets five new members today",
-  "text": "The Nasdaq 100 index, which the QQQ fund copies, changes its list starting today. Anthropic, General Motors, Hilton, Kimberly Clark and Medline join, and five companies, including CoreWeave, leave. Funds like QQQ must buy the new names and sell the old ones, which can cause some extra trading around the open."
+  "title": "A short holiday week",
+  "text": "Markets close early, at 1 p.m. Eastern, on Thursday, December 24, and stay closed on Friday for Christmas. With fewer people trading, prices can jump more than usual on small news."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 102: What is GDP?",
-  "text": "GDP stands for gross domestic product. It is the total value of everything a country makes and sells in a period, like cars, haircuts, apps and groceries. When GDP grows, companies are usually selling more, which can help profits and stock prices. When GDP shrinks for a while, that is often called a recession. GDP is usually shown as a yearly rate: growth of 4% means the economy would be about 4% bigger after a year at that pace. Investors watch it to judge whether the economy is speeding up or slowing down."
+  "title": "Lesson 103: What is a price war?",
+  "text": "A price war happens when companies keep cutting prices to win customers from each other. Imagine two lemonade stands on one street: one drops its price, so the other drops it too. Customers love it, but each stand earns less per cup. Something similar is happening in AI, where companies are racing to offer models that cost less to use. A price war can help a company that has low costs and can sell a lot more. It can hurt a company that needs high prices to make a profit. When you hear about price cuts, ask two questions: will they sell enough extra to make up for it, and who can afford to keep going the longest?"
  },
  {
   "kind": "coverage",
   "title": "Where today's numbers come from",
-  "text": "Prices, 52 week ranges, beta, analyst targets and company ratios come from FMP and match Friday's close, since the market has not opened yet. Analyst targets are missing for Broadcom, Vertiv, Rocket Lab, Eli Lilly and Intuitive Surgical because our free data plan does not include them. The 10 year Treasury yield comes from Alpha Vantage. News comes from web searches; several news sites could not be opened directly today, so we only used facts that matched across more than one report. This is for learning, not financial advice."
+  "text": "Prices, 52 week ranges, beta, analyst targets and company ratios come from FMP, pulled a few minutes after Monday's close. Analyst targets are missing for Broadcom, Vertiv, Rocket Lab, Eli Lilly and Intuitive Surgical because our free data plan does not include them. The Treasury yield chart comes from Alpha Vantage and shows monthly averages through November. News comes from web search summaries, because we could not open the news sites directly today. This is for learning, not financial advice."
  }
 ]

@@ -3961,5 +3961,56 @@
   "why": "The Federal Reserve uses PCE to judge inflation. Hotter inflation can mean higher interest rates for longer, which tends to hold stock prices back. With fewer traders around during the holidays, a surprise can move prices more than normal.",
   "source": "CNBC",
   "url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html"
+ },
+ {
+  "date": "2026-12-21",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "good",
+  "title": "Stocks rise for a fourth day in a row",
+  "summary": "U.S. stocks gained again on Monday, giving the S&P 500 its longest winning streak since October. Companies tied to artificial intelligence helped lead the way. The index has now recovered a good part of its recent drop, but it is still below its record high.",
+  "why": "A winning streak shows investors feel more confident. It does not tell you what comes next, which is why long-term investors look at years, not days.",
+  "source": "Associated Press (via KSTP)",
+  "url": "https://kstp.com/kstp-news/business-news/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/"
+ },
+ {
+  "date": "2026-12-21",
+  "tickers": [
+   "GOOGL"
+  ],
+  "effect": "good",
+  "title": "Alphabet climbs as Google's cheaper AI model gets good reviews",
+  "summary": "Google recently released Gemini Helium, an AI model made for coding and other high-volume work. Early reviews praised it for doing strong work at a lower cost than some rivals. Alphabet, Google's parent company, was one of Monday's stronger big tech stocks.",
+  "why": "Businesses that use AI a lot care about the bill. If Google can offer good results for less money, it may win more customers. The risk is that lower prices can also mean less profit on each sale.",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-jumps-google-gemini-helium-143154785.html"
+ },
+ {
+  "date": "2026-12-21",
+  "tickers": [
+   "NVDA",
+   "AMD",
+   "TSM",
+   "AVGO"
+  ],
+  "effect": "watch",
+  "title": "Chip tool makers slide before a House vote on China rules",
+  "summary": "Companies that make the machines used to build chips, such as Lam Research and ASML, fell on Monday. The House was getting ready to vote on a Senate-approved package that would tighten sales of chip technology to China. We had not found a confirmed result of the vote when this was written.",
+  "why": "China buys a lot of chip equipment and would like to buy more advanced chips. New limits could mean fewer sales for some companies, and stocks often move before a rule is final.",
+  "source": "Investing.com",
+  "url": "https://za.investing.com/news/stock-market-news/chipequipment-stocks-slide-as-house-readies-vote-on-senates-china-chip-bill-4639051"
+ },
+ {
+  "date": "2026-12-21",
+  "tickers": [
+   "QQQ"
+  ],
+  "effect": "watch",
+  "title": "Anthropic falls on its first day in the Nasdaq 100",
+  "summary": "The AI company Anthropic joined the Nasdaq 100 index on Monday, and its stock dropped more than 6% during the day. The fall came after a strong run of several days. General Motors, which also joined the index, was up in early trading.",
+  "why": "QQQ copies the Nasdaq 100, so it now owns a piece of these companies. Joining a famous index does not mean a stock will go up. Often the buying happens before the official date.",
+  "source": "Associated Press (via The Korea Times)",
+  "url": "https://www.koreatimes.co.kr/world/20261222/us-stocks-tick-higher-as-wall-street-heads-for-a-4th-straight-gain"
  }
 ]
