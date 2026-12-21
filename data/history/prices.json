@@ -5000,7 +5000,7 @@
  {
   "date": "2026-12-18",
   "symbol": "SPY",
-  "price": 727.33,
+  "price": 727.39,
   "risk_score": 2.3
  },
  {
@@ -5030,14 +5030,14 @@
  {
   "date": "2026-12-18",
   "symbol": "TSM",
-  "price": 355.49,
+  "price": 355.06,
   "risk_score": 4.9
  },
  {
   "date": "2026-12-18",
   "symbol": "VRT",
-  "price": 191.84,
-  "risk_score": 8.1
+  "price": 191.81,
+  "risk_score": 8.0
  },
  {
   "date": "2026-12-18",
@@ -5078,13 +5078,13 @@
  {
   "date": "2026-12-18",
   "symbol": "LMT",
-  "price": 601.41,
-  "risk_score": 2.8
+  "price": 601.16,
+  "risk_score": 2.7
  },
  {
   "date": "2026-12-18",
   "symbol": "GE",
-  "price": 339.46,
+  "price": 339.44,
   "risk_score": 4.8
  },
  {

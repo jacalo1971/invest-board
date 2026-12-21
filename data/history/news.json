@@ -3908,5 +3908,58 @@
   "why": "On these days big traders reshuffle their bets, so trading gets heavy and prices can swing for reasons unrelated to the companies themselves. It is a good reason not to overreact to one day.",
   "source": "IfYouSpent",
   "url": "https://news.ifyouspent.com/en/news/quad-witching-december-2026-explained"
+ },
+ {
+  "date": "2026-12-21",
+  "tickers": [
+   "ALL",
+   "NVDA",
+   "AMD"
+  ],
+  "effect": "good",
+  "title": "Futures point higher as the holiday week starts",
+  "summary": "Before Monday's open, futures for the big U.S. stock indexes were up about half a percent. Chip makers and the largest tech companies led the early gains, with NVIDIA among the strongest. It follows a strong Friday, when all three major indexes rose more than 1%.",
+  "why": "Futures trade before the market opens, so they give a hint of how the day might start. They are only a hint: prices can change direction once regular trading begins.",
+  "source": "Reuters (via U.S. News)",
+  "url": "https://money.usnews.com/investing/news/articles/2026-12-21/wall-st-futures-edge-up-as-chips-megacaps-fuel-year-end-rally-hopes"
+ },
+ {
+  "date": "2026-12-20",
+  "tickers": [
+   "NVDA",
+   "AMD",
+   "TSM",
+   "AVGO"
+  ],
+  "effect": "watch",
+  "title": "Senate passes AI chip export rules; House votes next",
+  "summary": "The Senate approved a package of rules on Sunday that would tighten how advanced AI chips can be sold to China and other countries the U.S. is worried about. One part would require a license for those sales and give Congress notice before a license is approved. The House planned to vote on Monday, and the final text had not been published yet.",
+  "why": "Export rules can limit who a chip company is allowed to sell to. Fewer possible customers can mean less future sales, so investors watch these votes closely, even before the exact details are known.",
+  "source": "Political.org",
+  "url": "https://political.org/2026/12/20/senate-unanimously-passes-chip-export-control-package-amid-nvidia-scandal-sending-it-to-the-house/"
+ },
+ {
+  "date": "2026-12-21",
+  "tickers": [
+   "QQQ"
+  ],
+  "effect": "watch",
+  "title": "Five new companies join the Nasdaq 100",
+  "summary": "The Nasdaq 100 index updated its member list once a year, and the change takes effect today. Anthropic, General Motors, Hilton, Kimberly Clark and Medline were added. CoreWeave, Alnylam, DexCom, Microchip and Old Dominion Freight Line were removed.",
+  "why": "QQQ is a fund that copies the Nasdaq 100. When the list changes, the fund has to buy the new companies and sell the old ones, so what you own inside QQQ changes a little too.",
+  "source": "Nasdaq",
+  "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12"
+ },
+ {
+  "date": "2026-12-20",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "watch",
+  "title": "Inflation and growth reports arrive Wednesday",
+  "summary": "This short week's biggest event is Wednesday, December 23, when the PCE inflation report and a final update on third quarter economic growth (GDP) both come out before the open. Markets close early on Thursday and are closed on Friday for Christmas.",
+  "why": "The Federal Reserve uses PCE to judge inflation. Hotter inflation can mean higher interest rates for longer, which tends to hold stock prices back. With fewer traders around during the holidays, a surprise can move prices more than normal.",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html"
  }
 ]

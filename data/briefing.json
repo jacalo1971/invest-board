@@ -1,37 +1,37 @@
 [
  {
   "kind": "takeaway",
-  "title": "How the week ended",
-  "text": "Stocks rose for a third day in a row on Friday. The S&P 500 fund (SPY) closed up 1.5% at $727.33, and the Nasdaq 100 fund (QQQ) rose 1.6%. The AP said a big reason is that many companies keep earning more than experts predicted. On the Nasdaq, shopping and travel companies (up 2.5%) and tech (up 2.2%) led, while health care was the only group that slipped. Friday was also a busy expiration day for options and futures, so some moves may be noisy. The market is closed for the weekend; next week has fewer trading days because of the holidays."
+  "title": "What to watch at Monday's open",
+  "text": "A short holiday week starts today. Before the open, stock futures (bets on where prices will start) were up about half a percent, led by chip makers and big tech. That builds on Friday, when the S&P 500 fund (SPY) closed up 1.5% at $727.39. Today also has a vote in Congress on rules for selling AI chips to China, so chip stocks could swing more than usual. A rising start is not a promise for the whole day."
  },
  {
   "kind": "alert",
-  "title": "Microsoft led the AI giants",
-  "text": "Microsoft rose 3.0% to $452.15, the best day among our four AI giants. Amazon gained 1.9%, Meta 1.2% and Alphabet 0.9%. Microsoft is still about 19% below its 52 week high, so this was a step up, not a full comeback."
+  "title": "NVIDIA rises early as Congress votes on chip rules",
+  "text": "Reports had NVIDIA up about 3% before the open, after closing Friday at $141.22. The Senate passed a package of chip export rules on Sunday, and the House planned to vote on it today. Export rules decide who a company is allowed to sell to. NVIDIA is still about 42% below its 52 week high and has a high risk score (6.8 out of 10), so big moves in both directions are normal for it."
  },
  {
   "kind": "alert",
-  "title": "NVIDIA kept climbing, TSMC took a breather",
-  "text": "NVIDIA added 2.5% to close at $141.22, after its 11.8% jump on Thursday. It is still about 42% below its 52 week high. TSMC, the company that actually builds many of these chips, dipped 0.4%. Stocks in the same industry do not always move together."
+  "title": "The big inflation report comes Wednesday",
+  "text": "On Wednesday, December 23, the government releases the PCE report, the inflation measure the Federal Reserve (the Fed) watches most, plus a final update on economic growth (GDP). If prices are rising faster than expected, the Fed may keep interest rates high, and that often weighs on stocks. The 10 year Treasury yield averaged 4.97% in November, still high compared with a year ago."
  },
  {
   "kind": "alert",
-  "title": "Rocket Lab jumped 5.6%",
-  "text": "Rocket Lab was our biggest gainer, closing at $59.93. But it is still about 60% below its 52 week high, and it has the highest risk score on our list (9.8 out of 10). A risky stock can rise a lot in a day and fall a lot in a day. Big daily moves are normal for it."
+  "title": "Short week, thin trading",
+  "text": "Markets close early at 1 p.m. Eastern on Thursday, December 24, and are closed Friday for Christmas. Many traders are on vacation, so fewer shares change hands. When trading is thin, one big order or one surprise headline can move prices more than usual."
  },
  {
   "kind": "alert",
-  "title": "Eli Lilly slipped as health care lagged",
-  "text": "Eli Lilly fell 0.7% to $1,315.88, one of only two names on our list that went down (TSMC was the other). Health care was the only Nasdaq sector in the red, down about 0.1%. Calm, steady stocks often trail on days when the whole market is excited."
+  "title": "QQQ gets five new members today",
+  "text": "The Nasdaq 100 index, which the QQQ fund copies, changes its list starting today. Anthropic, General Motors, Hilton, Kimberly Clark and Medline join, and five companies, including CoreWeave, leave. Funds like QQQ must buy the new names and sell the old ones, which can cause some extra trading around the open."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 101: What is triple witching?",
-  "text": "Some investors buy contracts instead of stocks. An option is a contract that gives you the right to buy or sell a stock at a set price before a certain date. A future is a promise to buy or sell something later at a price you agree on today. Four times a year, on a Friday, many of these contracts end on the same day. People call it triple witching because three kinds of contracts expire together. Friday, December 18 was one of those days. Lots of big traders close or roll over their bets, so trading gets heavy and prices can jump around for reasons that have nothing to do with how a company is doing. The lesson: do not read too much into one day's move on a witching Friday. Look at the longer trend."
+  "title": "Lesson 102: What is GDP?",
+  "text": "GDP stands for gross domestic product. It is the total value of everything a country makes and sells in a period, like cars, haircuts, apps and groceries. When GDP grows, companies are usually selling more, which can help profits and stock prices. When GDP shrinks for a while, that is often called a recession. GDP is usually shown as a yearly rate: growth of 4% means the economy would be about 4% bigger after a year at that pace. Investors watch it to judge whether the economy is speeding up or slowing down."
  },
  {
   "kind": "coverage",
-  "title": "What this covers",
-  "text": "Prices, daily moves, beta and the 52 week range come from Financial Modeling Prep for all 17 names on our list, as of Friday's close. Analyst targets are only available for 9 of them (NVIDIA, TSMC, AMD, Alphabet, Amazon, Microsoft, Meta, Lockheed Martin and GE Aerospace). P/E and debt numbers come from the same source for those 9. Sector moves are averages for Nasdaq listed companies. The 10 year Treasury yield is a monthly average from Alpha Vantage, through November. News comes from web searches; a few news sites could not be opened directly tonight, so we only used facts that matched more than one place or our price data. Risk scores and scenarios are math, not predictions. None of this is financial advice."
+  "title": "Where today's numbers come from",
+  "text": "Prices, 52 week ranges, beta, analyst targets and company ratios come from FMP and match Friday's close, since the market has not opened yet. Analyst targets are missing for Broadcom, Vertiv, Rocket Lab, Eli Lilly and Intuitive Surgical because our free data plan does not include them. The 10 year Treasury yield comes from Alpha Vantage. News comes from web searches; several news sites could not be opened directly today, so we only used facts that matched across more than one report. This is for learning, not financial advice."
  }
 ]

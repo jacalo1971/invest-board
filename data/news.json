@@ -1,30 +1,20 @@
 [
  {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "tickers": [
-   "ALL"
+   "ALL",
+   "NVDA",
+   "AMD"
   ],
   "effect": "good",
-  "title": "Stocks rise for a third straight day",
-  "summary": "Wall Street climbed again on Friday, its third gain in a row. The AP reported that many companies keep reporting bigger profits than analysts expected, which gave investors confidence. Darden Restaurants, which owns Olive Garden, was one of the winners after its sales came in a little above forecasts.",
-  "why": "Stock prices follow profits over time. When lots of companies earn more than expected, investors are willing to pay more for their shares, and the whole market can rise.",
-  "source": "AP (via The Washington Times)",
-  "url": "https://www.washingtontimes.com/news/2026/dec/18/us-stocks-rally-third-straight-day-companies-keep-reporting-fatter/"
+  "title": "Futures point higher as the holiday week starts",
+  "summary": "Before Monday's open, futures for the big U.S. stock indexes were up about half a percent. Chip makers and the largest tech companies led the early gains, with NVIDIA among the strongest. It follows a strong Friday, when all three major indexes rose more than 1%.",
+  "why": "Futures trade before the market opens, so they give a hint of how the day might start. They are only a hint: prices can change direction once regular trading begins.",
+  "source": "Reuters (via U.S. News)",
+  "url": "https://money.usnews.com/investing/news/articles/2026-12-21/wall-st-futures-edge-up-as-chips-megacaps-fuel-year-end-rally-hopes"
  },
  {
-  "date": "2026-12-18",
-  "tickers": [
-   "ALL"
-  ],
-  "effect": "watch",
-  "title": "A big contract expiration Friday",
-  "summary": "December 18 was the last quarterly triple witching day of 2026, when many options and futures contracts expire on the same day. Some changes to big stock indexes also take effect before the market opens on Monday, December 21.",
-  "why": "On these days big traders reshuffle their bets, so trading gets heavy and prices can swing for reasons unrelated to the companies themselves. It is a good reason not to overreact to one day.",
-  "source": "IfYouSpent",
-  "url": "https://news.ifyouspent.com/en/news/quad-witching-december-2026-explained"
- },
- {
-  "date": "2026-12-17",
+  "date": "2026-12-20",
   "tickers": [
    "NVDA",
    "AMD",
@@ -32,34 +22,34 @@
    "AVGO"
   ],
   "effect": "watch",
-  "title": "Micron posts record sales, but its stock slips",
-  "summary": "Memory chip maker Micron said quarterly sales reached about $63.6 billion, a record, and forecast about $68 billion for the next quarter. Its shares still fell in after hours trading. Reports pointed to rising factory costs and very high expectations going into the report.",
-  "why": "Micron sells memory to the same AI data centers that buy chips from NVIDIA, AMD, TSMC and Broadcom. When a big AI supplier's stock drops, other chip stocks often move the same way for a while, even if the business news is good.",
-  "source": "Investing.com",
-  "url": "https://www.investing.com/news/stock-market-news/micron-shares-slip-5-despite-record-quarter-strong-outlook-5093542"
+  "title": "Senate passes AI chip export rules; House votes next",
+  "summary": "The Senate approved a package of rules on Sunday that would tighten how advanced AI chips can be sold to China and other countries the U.S. is worried about. One part would require a license for those sales and give Congress notice before a license is approved. The House planned to vote on Monday, and the final text had not been published yet.",
+  "why": "Export rules can limit who a chip company is allowed to sell to. Fewer possible customers can mean less future sales, so investors watch these votes closely, even before the exact details are known.",
+  "source": "Political.org",
+  "url": "https://political.org/2026/12/20/senate-unanimously-passes-chip-export-control-package-amid-nvidia-scandal-sending-it-to-the-house/"
  },
  {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
+  "tickers": [
+   "QQQ"
+  ],
+  "effect": "watch",
+  "title": "Five new companies join the Nasdaq 100",
+  "summary": "The Nasdaq 100 index updated its member list once a year, and the change takes effect today. Anthropic, General Motors, Hilton, Kimberly Clark and Medline were added. CoreWeave, Alnylam, DexCom, Microchip and Old Dominion Freight Line were removed.",
+  "why": "QQQ is a fund that copies the Nasdaq 100. When the list changes, the fund has to buy the new companies and sell the old ones, so what you own inside QQQ changes a little too.",
+  "source": "Nasdaq",
+  "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12"
+ },
+ {
+  "date": "2026-12-20",
   "tickers": [
    "ALL"
   ],
   "effect": "watch",
-  "title": "Futures dip after Wall Street's big AI rally",
-  "summary": "The S&P 500 jumped 3.2% on Thursday, its second best day of the year, and the Nasdaq rose 4.1%, led by AI stocks like NVIDIA. Early Friday, U.S. stock futures slipped a little. Most stock markets in Asia rose.",
-  "why": "After a very big up day, it is common for the market to pause or give some of it back. A small dip after a huge jump is normal and does not mean the trend has changed.",
-  "source": "AP",
-  "url": "https://www.wsls.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/"
- },
- {
-  "date": "2026-12-18",
-  "tickers": [
-   "ALL"
-  ],
-  "effect": "watch",
-  "title": "Japan's central bank raises interest rates again",
-  "summary": "The Bank of Japan raised its main interest rate to 1.5%. It was the bank's third rate increase this year. Japan had kept rates near zero for many years before starting to raise them.",
-  "why": "Money moves around the world looking for the best interest. Higher rates in Japan can pull some money away from U.S. stocks and bonds, which can push U.S. bond yields up and make fast growing stocks swing more.",
-  "source": "AP",
-  "url": "https://www.wsls.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/"
+  "title": "Inflation and growth reports arrive Wednesday",
+  "summary": "This short week's biggest event is Wednesday, December 23, when the PCE inflation report and a final update on third quarter economic growth (GDP) both come out before the open. Markets close early on Thursday and are closed on Friday for Christmas.",
+  "why": "The Federal Reserve uses PCE to judge inflation. Hotter inflation can mean higher interest rates for longer, which tends to hold stock prices back. With fewer traders around during the holidays, a surprise can move prices more than normal.",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html"
  }
 ]
