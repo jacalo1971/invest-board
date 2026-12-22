@@ -1,32 +1,32 @@
 [
  {
   "kind": "takeaway",
-  "title": "What to watch at Tuesday's open",
-  "text": "Stocks have gone up four days in a row, but chip stocks may break the mood today. Early this morning, futures (bets on where prices will start) for the Nasdaq 100 were down about 1%, while futures for the Dow were close to flat or slightly up. The S&P 500 fund (SPY) closed Monday up 0.6% at $731.48. Watch whether the drop stays inside chip companies or spreads to the rest of the market. Early moves can change a lot before the 9:30 a.m. Eastern open."
+  "title": "Chip stocks ended the winning streak",
+  "text": "The S&P 500 fund (SPY) fell about 0.4% to $728.67 on Tuesday, after four days of gains. The bigger story was the split inside the market. Chip and AI equipment companies fell hard, while Meta rose 1.3% and Amazon rose 1.2%. That is why QQQ, a fund with a lot of technology, dropped 1.3%, while SCHD, a fund of dividend paying companies, rose about 0.5%. Same day, very different results, depending on what you own."
  },
  {
   "kind": "alert",
-  "title": "Chip stocks drop before the open",
-  "text": "Reports had NVIDIA down about 4% to 5% early this morning, after closing Monday at $141.44. AMD was also down about 5%. On Monday, the House passed a package of rules that would limit sales of advanced AI chips to China. NVIDIA was already about 42% below its 52 week high, and both stocks have high risk scores, so big moves are normal for them."
+  "title": "AI suppliers had a rough day",
+  "text": "Vertiv fell 6.9%, AMD 5.8%, NVIDIA 4.6%, TSMC 3.0% and Broadcom 2.7%. Congress has sent the president a bill that tightens the rules on selling advanced chips to China. We did not find a report that it has been signed, so more news could move these stocks again. NVIDIA is now about 45% below its 52 week high."
  },
  {
   "kind": "alert",
-  "title": "The chip bill now goes to the president",
-  "text": "The Senate and the House have both approved the chip export rules, so the next step is the president's decision. We did not find a report that the bill has been signed. China has said it will respond. Until this is settled, news from Washington or Beijing could move NVIDIA, AMD, Broadcom and TSMC."
+  "title": "Rocket Lab drops about 8%",
+  "text": "Rocket Lab closed at $56.24, one day after good news about a completed launch. News reports pointed to weakness across space and technology stocks, not to one clear cause. It has the highest risk score on our list (9.8 out of 10), and its price is about 63% below its 52 week high."
  },
  {
   "kind": "alert",
-  "title": "Consumer confidence today, inflation tomorrow",
-  "text": "A report on how shoppers feel about the economy is due today. On Wednesday we get PCE, the inflation measure the Federal Reserve (the U.S. central bank) watches most. The 10 year Treasury yield, the interest the government pays to borrow for 10 years, is right around 5%. Traders see a better than 80% chance of another interest rate increase in January, so a surprise in these reports could matter."
+  "title": "Inflation report due Wednesday, then a short week",
+  "text": "PCE, the inflation measure the Federal Reserve (the U.S. central bank) watches most, is due Wednesday. A high number could make another interest rate increase seem more likely. U.S. markets also close early on Thursday, December 24, and stay closed on Friday for Christmas. When fewer people are trading, prices can jump more easily."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 104: What is consumer confidence?",
-  "text": "Consumer confidence is a score that shows how people feel about their jobs, their money and the economy. A research group called the Conference Board surveys households every month and turns the answers into one number. Why care about feelings? When people feel safe, they are more likely to buy a car, take a trip or eat out, and that spending becomes sales for companies. When they feel worried, they often save more and spend less. But be careful: people sometimes say they feel gloomy and keep shopping anyway. That is why investors compare what people say with what they really spend."
+  "title": "Lesson 105: What is a sympathy move?",
+  "text": "A sympathy move is when a stock goes up or down because of news about a different company or group. Imagine one restaurant on a street gets a bad review, and people start avoiding the whole street. Today gave us an example. The new rules are about chips, but Vertiv, which makes power and cooling equipment for data centers, fell even more than NVIDIA. Investors tend to group AI companies together, so they often sell them together. Sometimes that makes sense, because the companies share customers. Sometimes the crowd goes too far. A good question to ask is: does this news really change this company's business, or is it just standing nearby?"
  },
  {
   "kind": "coverage",
   "title": "Where today's numbers come from",
-  "text": "Prices, 52 week ranges, beta, analyst targets and company ratios come from FMP and show Monday's close, since the market has not opened yet. Analyst targets are missing for Broadcom, Vertiv, Rocket Lab, Eli Lilly and Intuitive Surgical because our free data plan does not include them. The Treasury yield chart comes from Alpha Vantage and shows monthly averages through November. News comes from web search summaries, because we could not open the news sites directly today. Early morning prices are approximate. This is for learning, not financial advice."
+  "text": "Prices, 52 week ranges, beta, analyst targets and company ratios come from FMP, collected shortly after Tuesday's close, so small final adjustments are possible. Analyst targets are missing for Broadcom, Vertiv, Rocket Lab, Eli Lilly and Intuitive Surgical because our free data plan does not include them. The Treasury yield chart comes from Alpha Vantage and shows monthly averages through November. News comes from web search summaries, because we could not open the news sites directly today. This is for learning, not financial advice."
  }
 ]
