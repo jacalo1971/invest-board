@@ -4012,5 +4012,58 @@
   "why": "QQQ copies the Nasdaq 100, so it now owns a piece of these companies. Joining a famous index does not mean a stock will go up. Often the buying happens before the official date.",
   "source": "Associated Press (via The Korea Times)",
   "url": "https://www.koreatimes.co.kr/world/20261222/us-stocks-tick-higher-as-wall-street-heads-for-a-4th-straight-gain"
+ },
+ {
+  "date": "2026-12-21",
+  "tickers": [
+   "NVDA",
+   "AMD",
+   "AVGO",
+   "TSM"
+  ],
+  "effect": "watch",
+  "title": "House passes AI chip export rules without a single no vote",
+  "summary": "The House approved a package on Monday that would tighten control over sales of powerful AI chips and some chip-making tools to China. The Senate had already passed it, so it now goes to the president. We did not find a report that it has been signed.",
+  "why": "Export rules decide which customers a company can sell to. If a big market gets harder to reach, future sales could be smaller. Until the details are final, investors are left guessing, and guessing often makes prices jump around.",
+  "source": "ABC News",
+  "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+ },
+ {
+  "date": "2026-12-22",
+  "tickers": [
+   "NVDA",
+   "AMD",
+   "QQQ"
+  ],
+  "effect": "bad",
+  "title": "Chip stocks slide before Tuesday's open",
+  "summary": "NVIDIA and AMD were both trading lower early Tuesday, with reports showing drops of roughly 4% to 5%. Futures for the Nasdaq 100 also fell, while Dow futures held up better. The drop follows four days of gains for the wider market.",
+  "why": "Chip companies are a big part of the Nasdaq 100, so when they fall, funds like QQQ feel it. A fund that also owns banks, stores and health companies can have a smoother ride.",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
+ },
+ {
+  "date": "2026-12-22",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "watch",
+  "title": "Traders expect another interest rate increase in January",
+  "summary": "Market prices suggest most traders think the Federal Reserve will raise its interest rate by a quarter of a percentage point in January. Two reports could change that view this week: consumer confidence on Tuesday and PCE inflation on Wednesday.",
+  "why": "Higher rates make loans cost more for families and companies. They also make safe bonds pay more, so some investors feel less need to take risks with stocks.",
+  "source": "FXStreet",
+  "url": "https://www.fxstreet.com/news/dow-jones-futures-advance-despite-ai-valuation-fears-fed-rate-hike-bets-202612220853"
+ },
+ {
+  "date": "2026-12-21",
+  "tickers": [
+   "RKLB"
+  ],
+  "effect": "good",
+  "title": "Rocket Lab flies first mission of its biggest launch contract",
+  "summary": "Rocket Lab completed the first launch under a $266 million deal with the U.S. Space Force that covers several missions. The company calls it its largest launch contract so far. The stock closed up about 2% on Monday.",
+  "why": "Winning a contract is a promise of work. Completing missions is how a company earns trust and gets paid. Rocket Lab is still one of the riskiest stocks on our list, with a price about 60% below its 52 week high.",
+  "source": "Benzinga",
+  "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64330351/rocket-lab-executes-first-mission-under-its-largest-launch-contract-ever"
  }
 ]

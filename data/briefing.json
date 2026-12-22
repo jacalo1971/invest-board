@@ -1,37 +1,32 @@
 [
  {
   "kind": "takeaway",
-  "title": "A fourth day up in a row",
-  "text": "Stocks rose again on Monday. The S&P 500 fund (SPY) closed up 0.6% at $731.53, and the Nasdaq 100 fund (QQQ) added 0.2%. The AP called it the longest winning streak since October. The big AI companies did most of the work: Alphabet rose 2.7% and Amazon rose 2.0%. Not everything went up, though. On the Nasdaq, industrial companies fell 1.2% on average, while utilities (power and water companies) rose 1.1%."
+  "title": "What to watch at Tuesday's open",
+  "text": "Stocks have gone up four days in a row, but chip stocks may break the mood today. Early this morning, futures (bets on where prices will start) for the Nasdaq 100 were down about 1%, while futures for the Dow were close to flat or slightly up. The S&P 500 fund (SPY) closed Monday up 0.6% at $731.48. Watch whether the drop stays inside chip companies or spreads to the rest of the market. Early moves can change a lot before the 9:30 a.m. Eastern open."
  },
  {
   "kind": "alert",
-  "title": "Alphabet jumps on a cheaper AI model",
-  "text": "Alphabet closed up 2.7% at $290.16. Investors liked early reviews of Gemini Helium, a new Google AI model built to do coding work at a lower cost. Even after today, the stock is about 29% below its 52 week high, so one good day does not erase a rough stretch."
+  "title": "Chip stocks drop before the open",
+  "text": "Reports had NVIDIA down about 4% to 5% early this morning, after closing Monday at $141.44. AMD was also down about 5%. On Monday, the House passed a package of rules that would limit sales of advanced AI chips to China. NVIDIA was already about 42% below its 52 week high, and both stocks have high risk scores, so big moves are normal for them."
  },
  {
   "kind": "alert",
-  "title": "NVIDIA gave back its early jump",
-  "text": "NVIDIA was up about 3% before the open, but it finished up only 0.2% at $141.47. AMD fell 1.5%. The House planned to vote today on tighter rules for selling AI chips to China. When we wrote this, we had not found a confirmed result. The outcome could move chip stocks on Tuesday."
+  "title": "The chip bill now goes to the president",
+  "text": "The Senate and the House have both approved the chip export rules, so the next step is the president's decision. We did not find a report that the bill has been signed. China has said it will respond. Until this is settled, news from Washington or Beijing could move NVIDIA, AMD, Broadcom and TSMC."
  },
  {
   "kind": "alert",
-  "title": "Interest rates are near 5% before a big report",
-  "text": "Reports today put the 10 year Treasury yield, which is the interest the U.S. government pays to borrow for 10 years, right around 5%. On Wednesday, December 23, we get the PCE report, the inflation measure the Federal Reserve watches most. High rates can hold stock prices back, because safe bonds start to look more attractive."
- },
- {
-  "kind": "alert",
-  "title": "A short holiday week",
-  "text": "Markets close early, at 1 p.m. Eastern, on Thursday, December 24, and stay closed on Friday for Christmas. With fewer people trading, prices can jump more than usual on small news."
+  "title": "Consumer confidence today, inflation tomorrow",
+  "text": "A report on how shoppers feel about the economy is due today. On Wednesday we get PCE, the inflation measure the Federal Reserve (the U.S. central bank) watches most. The 10 year Treasury yield, the interest the government pays to borrow for 10 years, is right around 5%. Traders see a better than 80% chance of another interest rate increase in January, so a surprise in these reports could matter."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 103: What is a price war?",
-  "text": "A price war happens when companies keep cutting prices to win customers from each other. Imagine two lemonade stands on one street: one drops its price, so the other drops it too. Customers love it, but each stand earns less per cup. Something similar is happening in AI, where companies are racing to offer models that cost less to use. A price war can help a company that has low costs and can sell a lot more. It can hurt a company that needs high prices to make a profit. When you hear about price cuts, ask two questions: will they sell enough extra to make up for it, and who can afford to keep going the longest?"
+  "title": "Lesson 104: What is consumer confidence?",
+  "text": "Consumer confidence is a score that shows how people feel about their jobs, their money and the economy. A research group called the Conference Board surveys households every month and turns the answers into one number. Why care about feelings? When people feel safe, they are more likely to buy a car, take a trip or eat out, and that spending becomes sales for companies. When they feel worried, they often save more and spend less. But be careful: people sometimes say they feel gloomy and keep shopping anyway. That is why investors compare what people say with what they really spend."
  },
  {
   "kind": "coverage",
   "title": "Where today's numbers come from",
-  "text": "Prices, 52 week ranges, beta, analyst targets and company ratios come from FMP, pulled a few minutes after Monday's close. Analyst targets are missing for Broadcom, Vertiv, Rocket Lab, Eli Lilly and Intuitive Surgical because our free data plan does not include them. The Treasury yield chart comes from Alpha Vantage and shows monthly averages through November. News comes from web search summaries, because we could not open the news sites directly today. This is for learning, not financial advice."
+  "text": "Prices, 52 week ranges, beta, analyst targets and company ratios come from FMP and show Monday's close, since the market has not opened yet. Analyst targets are missing for Broadcom, Vertiv, Rocket Lab, Eli Lilly and Intuitive Surgical because our free data plan does not include them. The Treasury yield chart comes from Alpha Vantage and shows monthly averages through November. News comes from web search summaries, because we could not open the news sites directly today. Early morning prices are approximate. This is for learning, not financial advice."
  }
 ]
