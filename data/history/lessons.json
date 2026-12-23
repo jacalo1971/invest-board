@@ -528,5 +528,10 @@
   "date": "2026-12-23",
   "title": "Lesson 106: What is a credit rating?",
   "text": "A credit rating is like a school grade for how likely a company is to pay back money it borrows. Agencies such as S&P study the company and give it letters. AAA is the best, then AA, A and BBB, and the grades keep going down from there. A plus or minus shows small steps in between. A better grade usually means a company can borrow at a lower interest rate, just as a friend who always pays you back is easier to lend to. On Tuesday, NVIDIA went from AA to AA-, which is like going from one very good grade to a slightly lower one. Remember what a rating does not tell you: it is about paying back debt, not about whether the stock price will go up or down."
+ },
+ {
+  "date": "2026-12-23",
+  "title": "Lesson 107: What is real vs nominal growth?",
+  "text": "Imagine your lemonade stand sold $100 last year and $106 this year. Did you grow 6%? Maybe not. If you simply raised prices, you may have sold about the same number of cups. The $106 is nominal growth, which counts price increases. Real growth takes the price increases out, so it shows how much more you truly sold. Today's report on the U.S. economy showed both: nominal growth ran at a 6.3% yearly pace in the third quarter, but real growth was 4.3%. Most of the gap is rising prices. The same idea works for your savings. If your money grows 5% in a year and prices rise 4%, you can really buy only about 1% more."
  }
 ]

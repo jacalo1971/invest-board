@@ -1,37 +1,37 @@
 [
  {
   "kind": "takeaway",
-  "title": "What to watch at Wednesday's open",
-  "text": "The big event today is an inflation report called PCE, due at 8:30 a.m. Eastern, one hour before the market opens. It is the measure the Federal Reserve (the U.S. central bank) watches most. Early this morning, futures (bets on where prices will start) were close to flat, with the Dow a little higher. The S&P 500 fund (SPY) closed Tuesday down about 0.4% at $728.70. Watch two things: how prices react to the inflation number, and whether chip stocks steady themselves after Tuesday's big drop."
+  "title": "Chips bounced back and the market closed higher",
+  "text": "Stocks rose on Wednesday, their last full trading day this week. The S&P 500 fund (SPY) gained about 0.8% to $734.46, and the Nasdaq 100 fund (QQQ) rose about 1.2%. The companies that supply AI, like chip makers, did the heavy lifting: the five on our list rose 2.6% on average, after falling 4.6% on Tuesday. The four AI giants barely moved as a group. This happened even though a new report showed inflation is still stubborn."
  },
  {
   "kind": "alert",
-  "title": "Inflation number at 8:30 a.m.",
-  "text": "Economists expect prices to be up about 3.7% from a year ago, a little lower than October's 3.8%. The Fed wants inflation near 2%, and it raised interest rates again on December 9. A higher number than expected could make another increase seem more likely, which often hurts stocks. A lower number could bring some relief. An updated report on U.S. economic growth is scheduled for the same time."
+  "title": "Inflation came in a little hot",
+  "text": "The PCE report showed prices up 3.8% from a year ago, a bit more than the 3.7% economists expected. Core PCE, which leaves out food and energy, rose 3.4%, the highest in three years. The good part: prices rose only 0.1% from October to November. The Federal Reserve wants inflation near 2%, so some investors now see a better chance of another interest rate increase in January."
  },
  {
   "kind": "alert",
-  "title": "NVIDIA's credit rating was cut",
-  "text": "S&P Global Ratings lowered NVIDIA's credit grade one step on Tuesday, from AA to AA-. That is still a very strong grade. Reports say the reason was not weak sales. It was concern about how the company is managed and about investigations into whether export rules were followed. No violation has been established. NVIDIA closed down 4.6% at $134.93, about 45% below its 52 week high."
+  "title": "NVIDIA won back most of its loss",
+  "text": "NVIDIA rose 4.3% to $140.72 after dropping 4.6% on Tuesday. It is still about 42% below its 52 week high. Investigations into export rules are still open, and Tuesday's credit rating cut still stands. One good day does not erase those questions."
  },
  {
   "kind": "alert",
-  "title": "The chip bill is still waiting for a decision",
-  "text": "The president said on Tuesday that he is still looking at the bill that would limit sales of advanced AI chips to China, and did not promise to sign it. We found no report of a signature as of early this morning. Until there is an answer, NVIDIA, AMD, Broadcom and TSMC could move quickly on any headline."
+  "title": "A date to know: January 1",
+  "text": "Congress sent the president a bill that would limit sales of advanced AI chips to China. Reuters reports that he has until January 1 to sign it or veto it (say no). If he does nothing by then, it would become law without his signature. We found no report of a decision as of this evening. Chip stocks could move fast on any news."
  },
  {
   "kind": "alert",
-  "title": "Short week, thinner trading",
-  "text": "U.S. markets close early on Thursday, December 24, and stay closed on Friday for Christmas. With fewer people buying and selling, prices can jump more than usual, even on small news."
+  "title": "Early close Thursday, no trading Friday",
+  "text": "U.S. markets close early on Thursday, December 24, and stay shut on Friday for Christmas. Fewer people trade around holidays, so prices can jump more than usual on small news."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 106: What is a credit rating?",
-  "text": "A credit rating is like a school grade for how likely a company is to pay back money it borrows. Agencies such as S&P study the company and give it letters. AAA is the best, then AA, A and BBB, and the grades keep going down from there. A plus or minus shows small steps in between. A better grade usually means a company can borrow at a lower interest rate, just as a friend who always pays you back is easier to lend to. On Tuesday, NVIDIA went from AA to AA-, which is like going from one very good grade to a slightly lower one. Remember what a rating does not tell you: it is about paying back debt, not about whether the stock price will go up or down."
+  "title": "Lesson 107: What is real vs nominal growth?",
+  "text": "Imagine your lemonade stand sold $100 last year and $106 this year. Did you grow 6%? Maybe not. If you simply raised prices, you may have sold about the same number of cups. The $106 is nominal growth, which counts price increases. Real growth takes the price increases out, so it shows how much more you truly sold. Today's report on the U.S. economy showed both: nominal growth ran at a 6.3% yearly pace in the third quarter, but real growth was 4.3%. Most of the gap is rising prices. The same idea works for your savings. If your money grows 5% in a year and prices rise 4%, you can really buy only about 1% more."
  },
  {
   "kind": "coverage",
   "title": "Where today's numbers come from",
-  "text": "Prices, 52 week ranges, beta, analyst targets and company ratios come from FMP and show Tuesday's close, since the market has not opened yet. Analyst targets are missing for Broadcom, Vertiv, Rocket Lab, Eli Lilly and Intuitive Surgical because our free data plan does not include them. The Treasury yield chart comes from Alpha Vantage and shows monthly averages through November. News comes from web search summaries, because we could not open the news sites directly today. This was written before the inflation report came out. This is for learning, not financial advice."
+  "text": "Prices, 52 week ranges, beta, analyst targets and company ratios come from FMP and were collected shortly after Wednesday's close, so small final adjustments are possible. Analyst targets are missing for Broadcom, Vertiv, Rocket Lab, Eli Lilly and Intuitive Surgical because our free data plan does not include them. The Treasury yield chart comes from Alpha Vantage and shows monthly averages through November. News comes from web search summaries, because we could not open the news sites directly today. This is for learning, not financial advice."
  }
 ]

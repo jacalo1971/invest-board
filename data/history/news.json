@@ -4179,5 +4179,69 @@
   "why": "AI data centers need huge amounts of electricity. A long contract helps Amazon plan ahead, but it is also a promise to keep paying for many years, so it only works well if demand for AI stays strong.",
   "source": "Vistra SEC filing via StockTitan",
   "url": "https://www.stocktitan.net/sec-filings/VST/8-k-vistra-corp-reports-material-event-56c94e48d8e1.html"
+ },
+ {
+  "date": "2026-12-23",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "bad",
+  "title": "Core inflation reaches a three year high",
+  "summary": "The November PCE report showed prices up 3.8% over the past year, slightly above the 3.7% forecast. Core PCE, which skips food and energy, was up 3.4%. On a monthly basis things looked calmer, with prices up only 0.1%.",
+  "why": "The Federal Reserve uses this report to help set interest rates. If inflation stays high, it may raise rates again, which makes loans cost more and can weigh on stock prices.",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+ },
+ {
+  "date": "2026-12-23",
+  "tickers": [
+   "ALL",
+   "NVDA"
+  ],
+  "effect": "good",
+  "title": "Wall Street ends higher as NVIDIA rebounds",
+  "summary": "Early closing figures showed the S&P 500 up about 0.8%, the Nasdaq up about 1.2% and the Dow up about 0.6%. NVIDIA was a big reason, winning back most of Tuesday's drop. Trading was bumpy because of the inflation report.",
+  "why": "NVIDIA is so large that its moves can push the whole index up or down. That is worth knowing if you own an index fund, because you own a piece of NVIDIA too.",
+  "source": "Reuters via Devdiscourse",
+  "url": "https://www.devdiscourse.com/article/international/4025355-us-stocks-wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution"
+ },
+ {
+  "date": "2026-12-23",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "good",
+  "title": "U.S. economy grew at a 4.3% pace",
+  "summary": "The government's third look at July through September kept growth at a 4.3% yearly rate, the fastest since 2023. Businesses invested more than first thought. Shoppers spent a little less than first thought.",
+  "why": "A growing economy usually helps companies sell more. But strong growth can also keep inflation high, so the Federal Reserve may feel less need to lower interest rates.",
+  "source": "Fox Business",
+  "url": "https://www.foxbusiness.com/economy/us-economy-q3-2026-final"
+ },
+ {
+  "date": "2026-12-21",
+  "tickers": [
+   "NVDA",
+   "AMD",
+   "AVGO",
+   "TSM"
+  ],
+  "effect": "watch",
+  "title": "Chip export bill has a January 1 deadline",
+  "summary": "The bill limiting advanced AI chip sales to China reached the president on December 21. Reuters reports he has until January 1 to sign or veto it. If he does neither by then, it would become law anyway.",
+  "why": "Now investors know roughly when an answer should come. Until then, chip stocks may react strongly to every comment about the bill.",
+  "source": "Reuters via Investing.com",
+  "url": "https://investing.com/news/stock-market-news/explainerafter-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-5102711"
+ },
+ {
+  "date": "2026-12-23",
+  "tickers": [
+   "GE"
+  ],
+  "effect": "good",
+  "title": "GE Aerospace climbs on an airline engine plan",
+  "summary": "GE Aerospace shares rose about 2.3% on Wednesday. Benzinga linked the move to EVA Air, a Taiwanese airline, sharing plans to buy spare jet engines along with an order for Boeing planes.",
+  "why": "Jet engines need service for many years after they are sold. New engine orders can bring in money now and repair work later.",
+  "source": "Benzinga",
+  "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64418602/ge-aerospace-stock-climbs-whats-going-on"
  }
 ]
