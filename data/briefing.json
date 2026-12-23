@@ -1,32 +1,37 @@
 [
  {
   "kind": "takeaway",
-  "title": "Chip stocks ended the winning streak",
-  "text": "The S&P 500 fund (SPY) fell about 0.4% to $728.67 on Tuesday, after four days of gains. The bigger story was the split inside the market. Chip and AI equipment companies fell hard, while Meta rose 1.3% and Amazon rose 1.2%. That is why QQQ, a fund with a lot of technology, dropped 1.3%, while SCHD, a fund of dividend paying companies, rose about 0.5%. Same day, very different results, depending on what you own."
+  "title": "What to watch at Wednesday's open",
+  "text": "The big event today is an inflation report called PCE, due at 8:30 a.m. Eastern, one hour before the market opens. It is the measure the Federal Reserve (the U.S. central bank) watches most. Early this morning, futures (bets on where prices will start) were close to flat, with the Dow a little higher. The S&P 500 fund (SPY) closed Tuesday down about 0.4% at $728.70. Watch two things: how prices react to the inflation number, and whether chip stocks steady themselves after Tuesday's big drop."
  },
  {
   "kind": "alert",
-  "title": "AI suppliers had a rough day",
-  "text": "Vertiv fell 6.9%, AMD 5.8%, NVIDIA 4.6%, TSMC 3.0% and Broadcom 2.7%. Congress has sent the president a bill that tightens the rules on selling advanced chips to China. We did not find a report that it has been signed, so more news could move these stocks again. NVIDIA is now about 45% below its 52 week high."
+  "title": "Inflation number at 8:30 a.m.",
+  "text": "Economists expect prices to be up about 3.7% from a year ago, a little lower than October's 3.8%. The Fed wants inflation near 2%, and it raised interest rates again on December 9. A higher number than expected could make another increase seem more likely, which often hurts stocks. A lower number could bring some relief. An updated report on U.S. economic growth is scheduled for the same time."
  },
  {
   "kind": "alert",
-  "title": "Rocket Lab drops about 8%",
-  "text": "Rocket Lab closed at $56.24, one day after good news about a completed launch. News reports pointed to weakness across space and technology stocks, not to one clear cause. It has the highest risk score on our list (9.8 out of 10), and its price is about 63% below its 52 week high."
+  "title": "NVIDIA's credit rating was cut",
+  "text": "S&P Global Ratings lowered NVIDIA's credit grade one step on Tuesday, from AA to AA-. That is still a very strong grade. Reports say the reason was not weak sales. It was concern about how the company is managed and about investigations into whether export rules were followed. No violation has been established. NVIDIA closed down 4.6% at $134.93, about 45% below its 52 week high."
  },
  {
   "kind": "alert",
-  "title": "Inflation report due Wednesday, then a short week",
-  "text": "PCE, the inflation measure the Federal Reserve (the U.S. central bank) watches most, is due Wednesday. A high number could make another interest rate increase seem more likely. U.S. markets also close early on Thursday, December 24, and stay closed on Friday for Christmas. When fewer people are trading, prices can jump more easily."
+  "title": "The chip bill is still waiting for a decision",
+  "text": "The president said on Tuesday that he is still looking at the bill that would limit sales of advanced AI chips to China, and did not promise to sign it. We found no report of a signature as of early this morning. Until there is an answer, NVIDIA, AMD, Broadcom and TSMC could move quickly on any headline."
+ },
+ {
+  "kind": "alert",
+  "title": "Short week, thinner trading",
+  "text": "U.S. markets close early on Thursday, December 24, and stay closed on Friday for Christmas. With fewer people buying and selling, prices can jump more than usual, even on small news."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 105: What is a sympathy move?",
-  "text": "A sympathy move is when a stock goes up or down because of news about a different company or group. Imagine one restaurant on a street gets a bad review, and people start avoiding the whole street. Today gave us an example. The new rules are about chips, but Vertiv, which makes power and cooling equipment for data centers, fell even more than NVIDIA. Investors tend to group AI companies together, so they often sell them together. Sometimes that makes sense, because the companies share customers. Sometimes the crowd goes too far. A good question to ask is: does this news really change this company's business, or is it just standing nearby?"
+  "title": "Lesson 106: What is a credit rating?",
+  "text": "A credit rating is like a school grade for how likely a company is to pay back money it borrows. Agencies such as S&P study the company and give it letters. AAA is the best, then AA, A and BBB, and the grades keep going down from there. A plus or minus shows small steps in between. A better grade usually means a company can borrow at a lower interest rate, just as a friend who always pays you back is easier to lend to. On Tuesday, NVIDIA went from AA to AA-, which is like going from one very good grade to a slightly lower one. Remember what a rating does not tell you: it is about paying back debt, not about whether the stock price will go up or down."
  },
  {
   "kind": "coverage",
   "title": "Where today's numbers come from",
-  "text": "Prices, 52 week ranges, beta, analyst targets and company ratios come from FMP, collected shortly after Tuesday's close, so small final adjustments are possible. Analyst targets are missing for Broadcom, Vertiv, Rocket Lab, Eli Lilly and Intuitive Surgical because our free data plan does not include them. The Treasury yield chart comes from Alpha Vantage and shows monthly averages through November. News comes from web search summaries, because we could not open the news sites directly today. This is for learning, not financial advice."
+  "text": "Prices, 52 week ranges, beta, analyst targets and company ratios come from FMP and show Tuesday's close, since the market has not opened yet. Analyst targets are missing for Broadcom, Vertiv, Rocket Lab, Eli Lilly and Intuitive Surgical because our free data plan does not include them. The Treasury yield chart comes from Alpha Vantage and shows monthly averages through November. News comes from web search summaries, because we could not open the news sites directly today. This was written before the inflation report came out. This is for learning, not financial advice."
  }
 ]

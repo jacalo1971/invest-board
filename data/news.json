@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-12-23",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "watch",
+  "title": "Markets wait for a key inflation report",
+  "summary": "The November PCE inflation report is due at 8:30 a.m. Eastern today. Forecasts point to prices rising about 3.7% over the past year, compared with 3.8% in October. Stock futures were close to flat early this morning while traders waited.",
+  "why": "PCE helps the Federal Reserve decide what to do with interest rates. Higher rates make borrowing cost more for families and companies, and that can slow the economy and push stock prices down.",
+  "source": "TipRanks",
+  "url": "https://www.tipranks.com/news/stock-market-today-dec-23-markets-brace-for-novembers-pce-inflation-report"
+ },
+ {
+  "date": "2026-12-22",
+  "tickers": [
+   "NVDA"
+  ],
+  "effect": "bad",
+  "title": "S&P lowers NVIDIA's credit rating one step",
+  "summary": "The ratings agency S&P moved NVIDIA's long-term credit grade from AA to AA- and warned that it could go lower. Its worry is about company management and investigations into export rules, not about weak business. No export violation has been established.",
+  "why": "A credit rating is a grade for how safely a company can pay back its debts. NVIDIA's grade is still very high, but a cut tells investors that an outside expert sees more risk than before.",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/p-cuts-nvidia-credit-rating-174553261.html"
+ },
+ {
   "date": "2026-12-22",
   "tickers": [
    "NVDA",
@@ -7,59 +31,23 @@
    "AVGO",
    "TSM"
   ],
-  "effect": "bad",
-  "title": "Chip stocks fall as export bill heads to the president",
-  "summary": "Chip companies sold off on Tuesday, a day after the House voted 331 to 0 for tougher export rules. The package includes checks on where advanced data center chips end up, and a push for tighter limits on chip-making tools. We found no report that the president has signed it.",
-  "why": "If a company can sell to fewer customers, its future sales may be smaller. Investors do not wait for that to happen. They change what they will pay for the stock as soon as the risk looks bigger.",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/news/chip-export-package-clears-congress-151800058.html"
- },
- {
-  "date": "2026-12-22",
-  "tickers": [
-   "ALL"
-  ],
-  "effect": "bad",
-  "title": "Shoppers feel much less confident in December",
-  "summary": "The Conference Board's consumer confidence score fell to 92.2 in December from 102.4 in November. Economists had expected a number close to 102. The group's economist pointed to stock market losses, inflation and the chance of more interest rate increases.",
-  "why": "Shoppers drive a large part of the U.S. economy. If worried families spend less, companies can sell less. But feelings and spending do not always match, so one report is a clue, not proof.",
-  "source": "The Conference Board via PR Newswire",
-  "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
- },
- {
-  "date": "2026-12-22",
-  "tickers": [
-   "VRT"
-  ],
-  "effect": "bad",
-  "title": "Vertiv slides along with other AI stocks",
-  "summary": "Vertiv, which makes power and cooling equipment for data centers, ended Tuesday down 6.9%. A report linked the drop to the wider selling of AI companies after Congress passed the chip export bill. Vertiv does not make the chips that the bill is about.",
-  "why": "Stocks in the same theme often move together, even when the news is about only some of them. Owning several AI companies may give you less variety than it seems.",
-  "source": "Kalkine",
-  "url": "https://kalkine.com/news/industrials/vertiv-nysevrt-stock-falls-6-today-as-ai-names-slide-on-chip-export-bill"
- },
- {
-  "date": "2026-12-22",
-  "tickers": [
-   "RKLB"
-  ],
-  "effect": "bad",
-  "title": "Rocket Lab falls about 8% as space stocks weaken",
-  "summary": "Rocket Lab gave back its recent gain and more on Tuesday. Reports described selling across space and technology stocks. Some also mentioned the wait for its larger Neutron rocket, but they did not agree on one cause.",
-  "why": "Good news one day does not protect a stock the next day. Companies whose big plans are still years away can swing a lot, because their value depends on guesses about the future.",
-  "source": "24/7 Wall St.",
-  "url": "https://247wallst.com/investing/2026/12/22/rocket-lab-is-down-8-today-and-19-this-year-as-space-stocks-slide-what-will-it-take-to-get-rklb-stock-back-to-70/"
+  "effect": "watch",
+  "title": "President has not decided on the chip export bill",
+  "summary": "Asked on Tuesday about the bill that tightens the rules for selling advanced AI chips to China, the president said he was still looking at it. Both the House and the Senate passed it without any no votes. It needs his decision next.",
+  "why": "Investors dislike not knowing the rules. Until the decision is clear, it is hard to guess how many chips these companies can sell, so their stocks may swing on every new headline.",
+  "source": "ABC News",
+  "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
  },
  {
   "date": "2026-12-21",
   "tickers": [
-   "LLY"
+   "AMZN"
   ],
-  "effect": "watch",
-  "title": "Eli Lilly faces a cheaper rival for its weight loss drug",
-  "summary": "Novo Nordisk won U.S. approval for an obesity medicine called Glemway, according to a Monday report. Its list price is much lower than the price of Lilly's Zepbound. Lilly's stock still rose about 0.6% on Tuesday.",
-  "why": "When a rival offers a lower price, a company may have to cut its own prices or work harder to keep customers. Watching sales over the next few quarters tells you more than one day of trading.",
-  "source": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/healthcare/articles/eli-lilly-lly-under-fresh-171100343.html"
+  "effect": "good",
+  "title": "Amazon signs a 20 year nuclear power deal",
+  "summary": "Amazon agreed to buy 1,872 megawatts of electricity from the Beaver Valley nuclear plant in Pennsylvania, owned by Vistra. Deliveries start in January 2027 and reach the full amount by January 2029. The price was not made public.",
+  "why": "AI data centers need huge amounts of electricity. A long contract helps Amazon plan ahead, but it is also a promise to keep paying for many years, so it only works well if demand for AI stays strong.",
+  "source": "Vistra SEC filing via StockTitan",
+  "url": "https://www.stocktitan.net/sec-filings/VST/8-k-vistra-corp-reports-material-event-56c94e48d8e1.html"
  }
 ]

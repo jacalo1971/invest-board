@@ -4128,5 +4128,56 @@
   "why": "When a rival offers a lower price, a company may have to cut its own prices or work harder to keep customers. Watching sales over the next few quarters tells you more than one day of trading.",
   "source": "Yahoo Finance",
   "url": "https://finance.yahoo.com/healthcare/articles/eli-lilly-lly-under-fresh-171100343.html"
+ },
+ {
+  "date": "2026-12-23",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "watch",
+  "title": "Markets wait for a key inflation report",
+  "summary": "The November PCE inflation report is due at 8:30 a.m. Eastern today. Forecasts point to prices rising about 3.7% over the past year, compared with 3.8% in October. Stock futures were close to flat early this morning while traders waited.",
+  "why": "PCE helps the Federal Reserve decide what to do with interest rates. Higher rates make borrowing cost more for families and companies, and that can slow the economy and push stock prices down.",
+  "source": "TipRanks",
+  "url": "https://www.tipranks.com/news/stock-market-today-dec-23-markets-brace-for-novembers-pce-inflation-report"
+ },
+ {
+  "date": "2026-12-22",
+  "tickers": [
+   "NVDA"
+  ],
+  "effect": "bad",
+  "title": "S&P lowers NVIDIA's credit rating one step",
+  "summary": "The ratings agency S&P moved NVIDIA's long-term credit grade from AA to AA- and warned that it could go lower. Its worry is about company management and investigations into export rules, not about weak business. No export violation has been established.",
+  "why": "A credit rating is a grade for how safely a company can pay back its debts. NVIDIA's grade is still very high, but a cut tells investors that an outside expert sees more risk than before.",
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/p-cuts-nvidia-credit-rating-174553261.html"
+ },
+ {
+  "date": "2026-12-22",
+  "tickers": [
+   "NVDA",
+   "AMD",
+   "AVGO",
+   "TSM"
+  ],
+  "effect": "watch",
+  "title": "President has not decided on the chip export bill",
+  "summary": "Asked on Tuesday about the bill that tightens the rules for selling advanced AI chips to China, the president said he was still looking at it. Both the House and the Senate passed it without any no votes. It needs his decision next.",
+  "why": "Investors dislike not knowing the rules. Until the decision is clear, it is hard to guess how many chips these companies can sell, so their stocks may swing on every new headline.",
+  "source": "ABC News",
+  "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+ },
+ {
+  "date": "2026-12-21",
+  "tickers": [
+   "AMZN"
+  ],
+  "effect": "good",
+  "title": "Amazon signs a 20 year nuclear power deal",
+  "summary": "Amazon agreed to buy 1,872 megawatts of electricity from the Beaver Valley nuclear plant in Pennsylvania, owned by Vistra. Deliveries start in January 2027 and reach the full amount by January 2029. The price was not made public.",
+  "why": "AI data centers need huge amounts of electricity. A long contract helps Amazon plan ahead, but it is also a promise to keep paying for many years, so it only works well if demand for AI stays strong.",
+  "source": "Vistra SEC filing via StockTitan",
+  "url": "https://www.stocktitan.net/sec-filings/VST/8-k-vistra-corp-reports-material-event-56c94e48d8e1.html"
  }
 ]

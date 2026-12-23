@@ -1,7 +1,7 @@
 [
  {
   "sector": "Consumer Cyclical",
-  "change_pct": 0.89
+  "change_pct": 0.87
  },
  {
   "sector": "Communication Services",
@@ -41,6 +41,6 @@
  },
  {
   "sector": "Healthcare",
-  "change_pct": -0.71
+  "change_pct": -0.7
  }
 ]
