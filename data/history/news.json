@@ -4296,5 +4296,58 @@
   "why": "A successful launch helps a young company earn trust and win customers. One launch does not remove the risk, though. Rocket Lab still has the highest risk score on our list.",
   "source": "Rocket Lab press release",
   "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft"
+ },
+ {
+  "date": "2026-12-24",
+  "tickers": [
+   "NVDA",
+   "AMD",
+   "AVGO",
+   "TSM"
+  ],
+  "effect": "watch",
+  "title": "President says he will sign the chip export bill",
+  "summary": "President Trump told NBC News on Thursday that he plans to sign the bill, even though he thinks it could cause problems. It would limit sales of advanced chips and chip making machines to China. We found no report of a signing yet.",
+  "why": "If the bill becomes law, chip makers could lose some customers in China. Knowing what comes next can also help companies plan, so investors may react in different ways.",
+  "source": "CBS News",
+  "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
+ },
+ {
+  "date": "2026-12-24",
+  "tickers": [
+   "ALL",
+   "NVDA",
+   "TSM"
+  ],
+  "effect": "watch",
+  "title": "China confirms the truce and warns about the chip bill",
+  "summary": "China's Commerce Ministry confirmed on Thursday that the trade truce with the U.S. will run until July 10, 2027. China also warned that it would take countermeasures over the chip bill.",
+  "why": "The truce is calming news, but the warning is not. If the two biggest economies in the world start a new trade fight, many companies could face higher costs or lose sales.",
+  "source": "Storm Media",
+  "url": "https://world.storm.mg/articles/1194349"
+ },
+ {
+  "date": "2026-12-24",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "good",
+  "title": "Wall Street ends higher on Christmas Eve",
+  "summary": "The S&P 500 index rose about 0.7% to 7,430.92 in a session that ended at 1:00 p.m. Eastern. It gained about 1.8% for the week. Only about 10.4 billion shares changed hands, compared with a recent average of 18.6 billion.",
+  "why": "A good week is nice to see, but few people were trading. When trading is light, a price move tells us less about what most investors think.",
+  "source": "N Global News",
+  "url": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24"
+ },
+ {
+  "date": "2026-12-23",
+  "tickers": [
+   "NVDA"
+  ],
+  "effect": "watch",
+  "title": "SpaceX may buy $250 billion of NVIDIA chips, report says",
+  "summary": "The New York Times reported that SpaceX is on track to buy about $250 billion of NVIDIA AI chips in 2027. The report used unnamed sources, and it is not an order the companies have announced. NVIDIA stock rose 4.4% on Wednesday.",
+  "why": "A giant customer can help a company grow. But depending a lot on one buyer is also a risk, and a report is not the same as a signed deal.",
+  "source": "Proactive Investors",
+  "url": "https://www.proactiveinvestors.com/companies/news/1104041/spacex-reportedly-plans-250-billion-nvidia-chip-purchase-in-2027-1104041.html"
  }
 ]
