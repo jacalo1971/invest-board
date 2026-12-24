@@ -4243,5 +4243,58 @@
   "why": "Jet engines need service for many years after they are sold. New engine orders can bring in money now and repair work later.",
   "source": "Benzinga",
   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64418602/ge-aerospace-stock-climbs-whats-going-on"
+ },
+ {
+  "date": "2026-12-23",
+  "tickers": [
+   "ALL",
+   "NVDA",
+   "TSM"
+  ],
+  "effect": "good",
+  "title": "U.S. says China trade truce will last six more months",
+  "summary": "U.S. officials announced on Wednesday that the trade truce with China will run until July 10, 2027. It had been set to expire on January 10. Al Jazeera reported that China had not yet confirmed the extension.",
+  "why": "Many companies buy from or sell to China. When the rules stay the same for longer, it is easier for them to plan, and investors have one less thing to worry about for now.",
+  "source": "CNBC",
+  "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+ },
+ {
+  "date": "2026-12-23",
+  "tickers": [
+   "NVDA",
+   "AMD",
+   "AVGO",
+   "TSM"
+  ],
+  "effect": "watch",
+  "title": "Chip bill had no votes against it in the House",
+  "summary": "The House approved the bill limiting AI chip sales to China by 331 to 0, and the Senate also passed it unanimously. The president has until January 1 to act. If he vetoed it, Congress would need two thirds of the votes in both chambers to pass it anyway.",
+  "why": "With so much support, the bill has a real chance of becoming law. That could mean fewer sales in China for chip makers, so investors are watching closely.",
+  "source": "Reuters via U.S. News",
+  "url": "https://www.usnews.com/news/politics/articles/2026-12-23/explainer-after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions"
+ },
+ {
+  "date": "2026-12-23",
+  "tickers": [
+   "ALL"
+  ],
+  "effect": "watch",
+  "title": "New claims for unemployment aid stay very low",
+  "summary": "About 181,000 people applied for unemployment aid for the first time last week, the same as the week before. Economists expected about 190,000. Reuters noted that cyberattacks have affected the systems of at least 17 states, so the count may rise later.",
+  "why": "Few layoffs are good news for families and for stores. But a strong job market can also keep prices rising, which may push the Federal Reserve to raise interest rates.",
+  "source": "Advisor Perspectives",
+  "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/23/initial-jobless-claims-unchanged-from-last-week-lower-than-expected"
+ },
+ {
+  "date": "2026-12-23",
+  "tickers": [
+   "RKLB"
+  ],
+  "effect": "good",
+  "title": "Rocket Lab launches a space fuel test for NASA",
+  "summary": "Rocket Lab sent up a mission called LOXSAT on its Electron rocket. The company also built the spacecraft. It carries an Eta Space experiment, planned to last nine months, that will test how to handle very cold liquid oxygen in space.",
+  "why": "A successful launch helps a young company earn trust and win customers. One launch does not remove the risk, though. Rocket Lab still has the highest risk score on our list.",
+  "source": "Rocket Lab press release",
+  "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft"
  }
 ]

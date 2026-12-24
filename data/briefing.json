@@ -1,37 +1,37 @@
 [
  {
   "kind": "takeaway",
-  "title": "Chips bounced back and the market closed higher",
-  "text": "Stocks rose on Wednesday, their last full trading day this week. The S&P 500 fund (SPY) gained about 0.8% to $734.46, and the Nasdaq 100 fund (QQQ) rose about 1.2%. The companies that supply AI, like chip makers, did the heavy lifting: the five on our list rose 2.6% on average, after falling 4.6% on Tuesday. The four AI giants barely moved as a group. This happened even though a new report showed inflation is still stubborn."
+  "title": "What to watch at Thursday's open",
+  "text": "Today is a short trading day. The market opens at 9:30 a.m. Eastern and closes early, at 1:00 p.m. Early this morning, futures (bets on where prices will start) pointed a little higher, with the S&P 500 up about 0.2%. One reason is news from Wednesday evening that the U.S. says its trade truce with China will last six more months. The S&P 500 fund (SPY) closed Wednesday up about 0.8% at $734.44. Watch whether chip stocks can hold on to Wednesday's gains."
  },
  {
   "kind": "alert",
-  "title": "Inflation came in a little hot",
-  "text": "The PCE report showed prices up 3.8% from a year ago, a bit more than the 3.7% economists expected. Core PCE, which leaves out food and energy, rose 3.4%, the highest in three years. The good part: prices rose only 0.1% from October to November. The Federal Reserve wants inflation near 2%, so some investors now see a better chance of another interest rate increase in January."
+  "title": "The trade truce gets six more months",
+  "text": "U.S. officials said on Wednesday that the truce with China will now run until July 10, 2027. It was going to end on January 10. A truce means both sides agree not to add new trade penalties for a while. Al Jazeera reported that China had not yet confirmed the news. A pause can calm investors, but it is not a final deal."
  },
  {
   "kind": "alert",
-  "title": "NVIDIA won back most of its loss",
-  "text": "NVIDIA rose 4.3% to $140.72 after dropping 4.6% on Tuesday. It is still about 42% below its 52 week high. Investigations into export rules are still open, and Tuesday's credit rating cut still stands. One good day does not erase those questions."
+  "title": "The chip bill clock is ticking",
+  "text": "The president has until January 1 to sign or veto (say no to) a bill that would limit sales of advanced AI chips to China. If he does nothing, it becomes law. We found no report of a decision as of early this morning. NVIDIA, AMD, Broadcom and TSMC could move quickly on any headline."
  },
  {
   "kind": "alert",
-  "title": "A date to know: January 1",
-  "text": "Congress sent the president a bill that would limit sales of advanced AI chips to China. Reuters reports that he has until January 1 to sign it or veto it (say no). If he does nothing by then, it would become law without his signature. We found no report of a decision as of this evening. Chip stocks could move fast on any news."
+  "title": "Another interest rate increase is possible",
+  "text": "Inflation is still high. The November PCE report showed prices up 3.8% from a year ago, and few people are losing their jobs. Both can give the Federal Reserve (the U.S. central bank) a reason to raise rates again when it meets on January 26 and 27. Higher rates make loans cost more and often weigh on stocks."
  },
  {
   "kind": "alert",
-  "title": "Early close Thursday, no trading Friday",
-  "text": "U.S. markets close early on Thursday, December 24, and stay shut on Friday for Christmas. Fewer people trade around holidays, so prices can jump more than usual on small news."
+  "title": "Short day today, closed on Friday",
+  "text": "U.S. markets are closed on Friday for Christmas and open again on Monday, December 28. Fewer people trade around holidays, so prices can jump more than usual on small news. A big move today may not mean much."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 107: What is real vs nominal growth?",
-  "text": "Imagine your lemonade stand sold $100 last year and $106 this year. Did you grow 6%? Maybe not. If you simply raised prices, you may have sold about the same number of cups. The $106 is nominal growth, which counts price increases. Real growth takes the price increases out, so it shows how much more you truly sold. Today's report on the U.S. economy showed both: nominal growth ran at a 6.3% yearly pace in the third quarter, but real growth was 4.3%. Most of the gap is rising prices. The same idea works for your savings. If your money grows 5% in a year and prices rise 4%, you can really buy only about 1% more."
+  "title": "Lesson 108: What is an emergency fund?",
+  "text": "An emergency fund is money you keep in a safe place, like a savings account, for surprises. Think of a broken phone, a car repair or a lost job. Many money teachers suggest that adults save enough to cover three to six months of basic costs. Why does this matter for investing? Imagine you put all your money in stocks, prices fall 20%, and then your bike breaks. You would have to sell at a bad time just to pay for the repair. With an emergency fund, you can leave your investments alone and give them time to recover. It will not grow very fast, and that is okay. Its job is to be there when you need it. If you get gift money this week, you could talk with your family about how much to save, spend and invest."
  },
  {
   "kind": "coverage",
   "title": "Where today's numbers come from",
-  "text": "Prices, 52 week ranges, beta, analyst targets and company ratios come from FMP and were collected shortly after Wednesday's close, so small final adjustments are possible. Analyst targets are missing for Broadcom, Vertiv, Rocket Lab, Eli Lilly and Intuitive Surgical because our free data plan does not include them. The Treasury yield chart comes from Alpha Vantage and shows monthly averages through November. News comes from web search summaries, because we could not open the news sites directly today. This is for learning, not financial advice."
+  "text": "Prices, 52 week ranges, beta, analyst targets and company ratios come from FMP and show Wednesday's close, since the market has not opened yet. Analyst targets are missing for Broadcom, Vertiv, Rocket Lab, Eli Lilly and Intuitive Surgical because our free data plan does not include them. The Treasury yield chart comes from Alpha Vantage and shows monthly averages through November. News comes from web search summaries, because we could not open the news sites directly today. This is for learning, not financial advice."
  }
 ]
