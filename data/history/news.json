@@ -4406,5 +4406,60 @@
   "why": "Shoppers drive a big part of the U.S. economy, and strong online shopping can help companies like Amazon. But some of the growth comes from higher prices, not from people buying more things.",
   "source": "Mastercard",
   "url": "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html"
+ },
+ {
+  "date": "2026-12-25",
+  "tickers": [
+   "ALL",
+   "NVDA",
+   "AMD",
+   "AVGO",
+   "TSM"
+  ],
+  "effect": "watch",
+  "title": "China says the U.S. is using trade as a weapon",
+  "summary": "China criticized the U.S. as the president prepares to sign a bill that limits China's access to advanced AI chips. China says it will respond with countermeasures, which are actions to push back. It has not said what they would be.",
+  "why": "Chip companies sell all over the world. When two big countries argue about what can be sold, it is harder for investors to guess future sales, and prices can jump around.",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+ },
+ {
+  "date": "2026-12-25",
+  "tickers": [
+   "RKLB"
+  ],
+  "effect": "bad",
+  "title": "Rocket Lab ends the short week lower",
+  "summary": "Rocket Lab slipped about 1.7% to $56.44 in Thursday's short session. A 24/7 Wall St. article says the stock is down about 19% for the year. It is an opinion piece by a writer who likes the stock.",
+  "why": "When you read an opinion, ask if the writer owns the stock or wants it to go up. The facts can still be useful, but the point of view may lean one way.",
+  "source": "24/7 Wall St.",
+  "url": "https://247wallst.com/investing/2026/12/25/rocket-lab-closed-early-and-still-bleeds-why-i-cant-stop-buying-a-spacex-rival-at-fire-sale-prices/"
+ },
+ {
+  "date": "2026-12-23",
+  "tickers": [
+   "NVDA",
+   "AMD",
+   "AVGO",
+   "TSM"
+  ],
+  "effect": "watch",
+  "title": "China's chip industry group asks for a strong response",
+  "summary": "A group that represents Chinese chip companies asked its government to answer the U.S. chip bill if it seriously hurts them. Its ideas include reviewing the tariffs, or import taxes, on American chips. This is a request from an industry group, not a government decision.",
+  "why": "If China added new taxes on American chips, they would cost more there and could sell less. For now it is only an idea, so it is something to watch.",
+  "source": "ANI News",
+  "url": "https://www.aninews.in/news/business/china-semiconductor-body-urges-retaliatory-measures-against-us-chip-curbs-warns-of-supply-chain-shock20261223103408/"
+ },
+ {
+  "date": "2026-12-17",
+  "tickers": [
+   "RKLB"
+  ],
+  "effect": "watch",
+  "title": "Rocket Lab finishes buying satellite company Iridium",
+  "summary": "Rocket Lab said on December 17 that it completed its purchase of Iridium, which offers voice and data service by satellite. Part of the cash came from selling new Rocket Lab shares earlier in the year. The company now builds satellites, launches them and runs its own network.",
+  "why": "Buying a company can bring new customers and steady sales. It can also be hard to combine two businesses, and new shares make each owner's part a little smaller. Today's lesson explains that idea.",
+  "source": "Rocket Lab",
+  "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-completes-iridium-acquisition-creating-end-end-space"
  }
 ]

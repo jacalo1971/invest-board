@@ -1,37 +1,32 @@
 [
  {
   "kind": "takeaway",
-  "title": "Markets are closed today for Christmas",
-  "text": "There is no opening bell today. U.S. stock markets are closed for Christmas and open again on Monday, December 28, at 9:30 a.m. Eastern. The prices on this page are from Thursday, when the S&P 500 fund (SPY) rose about 0.8% to $740.23 and the Nasdaq 100 fund (QQQ) rose about 0.5%. The main thing to watch on Monday is chip stocks. The president says he will sign a bill that limits sales of advanced chips to China, and investors will have had a long weekend to think about it."
+  "title": "No closing bell today: markets rested for Christmas",
+  "text": "U.S. stock markets were closed all day, so nothing on our list changed price. The numbers on this page are still from Thursday's short day, when the S&P 500 fund (SPY) rose about 0.8% to $740.23 and the Nasdaq 100 fund (QQQ) rose about 0.5%. Trading starts again on Monday, December 28, at 9:30 a.m. Eastern. A quiet day is a good time to read and ask questions instead of checking prices."
  },
  {
   "kind": "alert",
-  "title": "The chip bill is still waiting for a signature",
-  "text": "As of early this morning, we found no report that the president has signed the bill. He said on Thursday that he will. The deadline is January 1. News could come while U.S. markets are closed, so NVIDIA, AMD, Broadcom and TSMC could start Monday at prices quite different from Thursday's."
+  "title": "Still no report that the chip bill was signed",
+  "text": "The president says he will sign a bill that limits sales of advanced AI chips to China. As of this afternoon, we found no report that he has done it. His deadline is January 1. China says it will push back if the bill becomes law, but it has not said how. News could arrive over the weekend, before NVIDIA, AMD, Broadcom and TSMC can trade again."
  },
  {
   "kind": "alert",
-  "title": "Stocks slipped in Japan and China",
-  "text": "Some markets were open today. Japan's main index, the Nikkei 225, fell about 0.6%, and stocks in Shanghai fell too. News reports pointed to worries about the chip bill. Many other markets were closed, so trading was thin (few people buying and selling). That makes the moves a weaker clue about Monday."
+  "title": "Notes from the Fed are expected Wednesday",
+  "text": "The Federal Reserve, the U.S. central bank, is expected to publish the notes from its December 8 and 9 meeting on Wednesday, December 30, at 2 p.m. Eastern. At that meeting it raised its main interest rate to a range of 4.00% to 4.25%. Investors will look for clues about another increase in January. Higher rates make borrowing cost more, for families and for companies."
  },
  {
   "kind": "alert",
-  "title": "Safe bonds are paying about 5%",
-  "text": "The 10 year Treasury yield, which is what the U.S. government pays to borrow for 10 years, was 5.04% on Thursday. It was 4.98% a week ago. When a safe choice pays more, stocks have to work harder to look attractive. Today's lesson explains this idea."
- },
- {
-  "kind": "alert",
-  "title": "Another short week is coming",
-  "text": "Next week has only four trading days, because markets are also closed on Friday, January 1. Many investors are on vacation, so small news can cause bigger price jumps than usual."
+  "title": "AI suppliers are much further below their highs",
+  "text": "The five AI suppliers on our list (NVIDIA, Broadcom, TSMC, Vertiv and AMD) are about 34% below their highest price of the past year, on average. The four AI giants (Alphabet, Amazon, Microsoft and Meta) are about 14% below. A big drop does not make a stock a bargain, and a small drop does not make it safe. It only tells you how far the price has moved."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 110: What is opportunity cost?",
-  "text": "Opportunity cost is what you give up when you choose one thing over another. Say you get $50 as a gift. You could buy a game, save the money or invest it. If you buy the game, the cost is not only $50. It is also whatever that $50 could have done for you somewhere else. Investors think about this all the time. Right now, a 10 year government bond pays about 5% a year. So before buying a stock, an investor may ask: do I expect this to do better than 5%, and is the extra risk worth it? Cash has an opportunity cost too, because prices rise over time and the same money buys less. This does not mean spending is wrong. A game you play with friends all year may be a great choice. The skill is to notice what you are giving up before you decide."
+  "title": "Lesson 111: What is dilution?",
+  "text": "Think of a company as a pizza cut into 100 slices, called shares. If you own 10 slices, you own 10% of the pizza. Now the company sells 10 new slices to raise money. There are 110 slices, and you still have 10. You now own about 9% instead of 10%. That is dilution: your part of the company gets smaller even though you sold nothing. Is it always bad? No. If the company uses the new money well, the whole pizza can grow, and a smaller part of a bigger pizza can be worth more. If the money is wasted, owners just end up with less. Here is a real example. In 2026, Rocket Lab sold about 29 million new shares and used the cash to help buy Iridium, a satellite company. When you study a company, check if its number of shares keeps going up, and ask what it is doing with the money."
  },
  {
   "kind": "coverage",
   "title": "Where today's numbers come from",
-  "text": "Prices, 52 week ranges, beta, analyst targets and company ratios come from FMP and show Thursday's early close, because there is no trading today. Analyst targets are missing for Broadcom, Vertiv, Rocket Lab, Eli Lilly and Intuitive Surgical because our free data plan does not include them. The Treasury chart comes from Alpha Vantage and shows monthly averages through November, while the 5.04% daily number comes from FMP. News comes from web search summaries, because we could not open the news sites directly today. This is for learning, not financial advice."
+  "text": "Prices, 52 week ranges, beta, analyst targets and company ratios come from FMP and show Thursday's early close, because there was no trading today. Group averages are simple averages that we calculated. Analyst targets are missing for Broadcom, Vertiv, Rocket Lab, Eli Lilly and Intuitive Surgical because our free data plan does not include them. The Treasury chart comes from Alpha Vantage and shows monthly averages through November. News comes from web search summaries, because we could not open the news sites directly today. This is for learning, not financial advice."
  }
 ]

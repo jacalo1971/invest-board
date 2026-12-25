@@ -4,17 +4,31 @@
   "tickers": [
    "ALL",
    "NVDA",
+   "AMD",
+   "AVGO",
    "TSM"
   ],
-  "effect": "bad",
-  "title": "Stocks slip in Japan and China on Christmas Day",
-  "summary": "Japan's Nikkei 225 index fell about 0.6% on Friday, and stocks in Shanghai also ended lower. Good news about the longer trade truce was mixed with worry about the U.S. chip bill. Trading was light because many markets were closed.",
-  "why": "Markets in other countries can give an early hint about the mood of investors. On a holiday, though, the hint is weak because so few people are trading.",
-  "source": "Associated Press via U.S. News",
-  "url": "https://www.usnews.com/news/business/articles/2026-12-24/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week"
+  "effect": "watch",
+  "title": "China says the U.S. is using trade as a weapon",
+  "summary": "China criticized the U.S. as the president prepares to sign a bill that limits China's access to advanced AI chips. China says it will respond with countermeasures, which are actions to push back. It has not said what they would be.",
+  "why": "Chip companies sell all over the world. When two big countries argue about what can be sold, it is harder for investors to guess future sales, and prices can jump around.",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
  },
  {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
+  "tickers": [
+   "RKLB"
+  ],
+  "effect": "bad",
+  "title": "Rocket Lab ends the short week lower",
+  "summary": "Rocket Lab slipped about 1.7% to $56.44 in Thursday's short session. A 24/7 Wall St. article says the stock is down about 19% for the year. It is an opinion piece by a writer who likes the stock.",
+  "why": "When you read an opinion, ask if the writer owns the stock or wants it to go up. The facts can still be useful, but the point of view may lean one way.",
+  "source": "24/7 Wall St.",
+  "url": "https://247wallst.com/investing/2026/12/25/rocket-lab-closed-early-and-still-bleeds-why-i-cant-stop-buying-a-spacex-rival-at-fire-sale-prices/"
+ },
+ {
+  "date": "2026-12-23",
   "tickers": [
    "NVDA",
    "AMD",
@@ -22,38 +36,22 @@
    "TSM"
   ],
   "effect": "watch",
-  "title": "Trade truce does not cover chip rules, official says",
-  "summary": "A senior U.S. official said the longer truce with China does not include export controls, which are rules about what companies may sell to other countries. The president said he will read the chip bill and then sign it.",
-  "why": "This means two things can happen at once: a calmer trade relationship in general, and tighter rules for chips. Chip companies could still lose sales even while the truce holds.",
-  "source": "Reuters via Yahoo News",
-  "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"
+  "title": "China's chip industry group asks for a strong response",
+  "summary": "A group that represents Chinese chip companies asked its government to answer the U.S. chip bill if it seriously hurts them. Its ideas include reviewing the tariffs, or import taxes, on American chips. This is a request from an industry group, not a government decision.",
+  "why": "If China added new taxes on American chips, they would cost more there and could sell less. For now it is only an idea, so it is something to watch.",
+  "source": "ANI News",
+  "url": "https://www.aninews.in/news/business/china-semiconductor-body-urges-retaliatory-measures-against-us-chip-curbs-warns-of-supply-chain-shock20261223103408/"
  },
  {
-  "date": "2026-12-24",
+  "date": "2026-12-17",
   "tickers": [
-   "ALL",
-   "NVDA",
-   "LMT",
-   "GE"
+   "RKLB"
   ],
   "effect": "watch",
-  "title": "China could answer with limits on rare earths, report says",
-  "summary": "Fox Business says Beijing has considered limiting exports of rare earths if the chip bill becomes law. Rare earths are metals used in many high tech products. China has not announced a decision.",
-  "why": "Companies that build chips, jets and engines need special materials. If a key material gets harder to buy, costs can rise. For now this is only a possibility.",
-  "source": "Fox Business",
-  "url": "https://www.foxbusiness.com/politics/trump-ai-chip-export-bill-china-retaliation"
- },
- {
-  "date": "2026-12-22",
-  "tickers": [
-   "AMZN",
-   "ALL"
-  ],
-  "effect": "good",
-  "title": "Holiday shopping grew 5.7%, Mastercard says",
-  "summary": "Early Mastercard data shows U.S. store and online sales, without cars and gas, rose 5.7% from November 1 to December 20 compared with last year. Online sales grew 13.7%, much faster than sales in stores. The numbers are not adjusted for inflation.",
-  "why": "Shoppers drive a big part of the U.S. economy, and strong online shopping can help companies like Amazon. But some of the growth comes from higher prices, not from people buying more things.",
-  "source": "Mastercard",
-  "url": "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html"
+  "title": "Rocket Lab finishes buying satellite company Iridium",
+  "summary": "Rocket Lab said on December 17 that it completed its purchase of Iridium, which offers voice and data service by satellite. Part of the cash came from selling new Rocket Lab shares earlier in the year. The company now builds satellites, launches them and runs its own network.",
+  "why": "Buying a company can bring new customers and steady sales. It can also be hard to combine two businesses, and new shares make each owner's part a little smaller. Today's lesson explains that idea.",
+  "source": "Rocket Lab",
+  "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-completes-iridium-acquisition-creating-end-end-space"
  }
 ]
