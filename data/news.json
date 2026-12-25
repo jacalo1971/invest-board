@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-25",
+  "tickers": [
+   "ALL",
+   "NVDA",
+   "TSM"
+  ],
+  "effect": "bad",
+  "title": "Stocks slip in Japan and China on Christmas Day",
+  "summary": "Japan's Nikkei 225 index fell about 0.6% on Friday, and stocks in Shanghai also ended lower. Good news about the longer trade truce was mixed with worry about the U.S. chip bill. Trading was light because many markets were closed.",
+  "why": "Markets in other countries can give an early hint about the mood of investors. On a holiday, though, the hint is weak because so few people are trading.",
+  "source": "Associated Press via U.S. News",
+  "url": "https://www.usnews.com/news/business/articles/2026-12-24/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week"
+ },
+ {
   "date": "2026-12-24",
   "tickers": [
    "NVDA",
@@ -8,48 +22,38 @@
    "TSM"
   ],
   "effect": "watch",
-  "title": "President says he will sign the chip export bill",
-  "summary": "President Trump told NBC News on Thursday that he plans to sign the bill, even though he thinks it could cause problems. It would limit sales of advanced chips and chip making machines to China. We found no report of a signing yet.",
-  "why": "If the bill becomes law, chip makers could lose some customers in China. Knowing what comes next can also help companies plan, so investors may react in different ways.",
-  "source": "CBS News",
-  "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
+  "title": "Trade truce does not cover chip rules, official says",
+  "summary": "A senior U.S. official said the longer truce with China does not include export controls, which are rules about what companies may sell to other countries. The president said he will read the chip bill and then sign it.",
+  "why": "This means two things can happen at once: a calmer trade relationship in general, and tighter rules for chips. Chip companies could still lose sales even while the truce holds.",
+  "source": "Reuters via Yahoo News",
+  "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"
  },
  {
   "date": "2026-12-24",
   "tickers": [
    "ALL",
    "NVDA",
-   "TSM"
+   "LMT",
+   "GE"
   ],
   "effect": "watch",
-  "title": "China confirms the truce and warns about the chip bill",
-  "summary": "China's Commerce Ministry confirmed on Thursday that the trade truce with the U.S. will run until July 10, 2027. China also warned that it would take countermeasures over the chip bill.",
-  "why": "The truce is calming news, but the warning is not. If the two biggest economies in the world start a new trade fight, many companies could face higher costs or lose sales.",
-  "source": "Storm Media",
-  "url": "https://world.storm.mg/articles/1194349"
+  "title": "China could answer with limits on rare earths, report says",
+  "summary": "Fox Business says Beijing has considered limiting exports of rare earths if the chip bill becomes law. Rare earths are metals used in many high tech products. China has not announced a decision.",
+  "why": "Companies that build chips, jets and engines need special materials. If a key material gets harder to buy, costs can rise. For now this is only a possibility.",
+  "source": "Fox Business",
+  "url": "https://www.foxbusiness.com/politics/trump-ai-chip-export-bill-china-retaliation"
  },
  {
-  "date": "2026-12-24",
+  "date": "2026-12-22",
   "tickers": [
+   "AMZN",
    "ALL"
   ],
   "effect": "good",
-  "title": "Wall Street ends higher on Christmas Eve",
-  "summary": "The S&P 500 index rose about 0.7% to 7,430.92 in a session that ended at 1:00 p.m. Eastern. It gained about 1.8% for the week. Only about 10.4 billion shares changed hands, compared with a recent average of 18.6 billion.",
-  "why": "A good week is nice to see, but few people were trading. When trading is light, a price move tells us less about what most investors think.",
-  "source": "N Global News",
-  "url": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24"
- },
- {
-  "date": "2026-12-23",
-  "tickers": [
-   "NVDA"
-  ],
-  "effect": "watch",
-  "title": "SpaceX may buy $250 billion of NVIDIA chips, report says",
-  "summary": "The New York Times reported that SpaceX is on track to buy about $250 billion of NVIDIA AI chips in 2027. The report used unnamed sources, and it is not an order the companies have announced. NVIDIA stock rose 4.4% on Wednesday.",
-  "why": "A giant customer can help a company grow. But depending a lot on one buyer is also a risk, and a report is not the same as a signed deal.",
-  "source": "Proactive Investors",
-  "url": "https://www.proactiveinvestors.com/companies/news/1104041/spacex-reportedly-plans-250-billion-nvidia-chip-purchase-in-2027-1104041.html"
+  "title": "Holiday shopping grew 5.7%, Mastercard says",
+  "summary": "Early Mastercard data shows U.S. store and online sales, without cars and gas, rose 5.7% from November 1 to December 20 compared with last year. Online sales grew 13.7%, much faster than sales in stores. The numbers are not adjusted for inflation.",
+  "why": "Shoppers drive a big part of the U.S. economy, and strong online shopping can help companies like Amazon. But some of the growth comes from higher prices, not from people buying more things.",
+  "source": "Mastercard",
+  "url": "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html"
  }
 ]

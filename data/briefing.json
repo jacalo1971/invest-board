@@ -1,37 +1,37 @@
 [
  {
   "kind": "takeaway",
-  "title": "Stocks rise on a short Christmas Eve",
-  "text": "The market closed early on Thursday, and it closed higher. The S&P 500 fund (SPY) rose about 0.8% to $740.23, and the Nasdaq 100 fund (QQQ) rose about 0.5%. The four AI giants on our list (Alphabet, Amazon, Microsoft and Meta) gained about 1% on average. The five companies that supply AI, like chip makers, slipped about 0.4% on average, even though NVIDIA rose 0.7%. For the whole week, the giants gained about 3.5% on average while the suppliers lost about 1.8%. Companies in the same big story can move in very different directions."
+  "title": "Markets are closed today for Christmas",
+  "text": "There is no opening bell today. U.S. stock markets are closed for Christmas and open again on Monday, December 28, at 9:30 a.m. Eastern. The prices on this page are from Thursday, when the S&P 500 fund (SPY) rose about 0.8% to $740.23 and the Nasdaq 100 fund (QQQ) rose about 0.5%. The main thing to watch on Monday is chip stocks. The president says he will sign a bill that limits sales of advanced chips to China, and investors will have had a long weekend to think about it."
  },
  {
   "kind": "alert",
-  "title": "The president says he will sign the chip bill",
-  "text": "President Trump told NBC News on Thursday that he will sign the bill that limits sales of advanced AI chips to China. We found no report that he has signed it yet. His deadline is January 1. This could mean fewer sales in China for chip makers. AMD fell 1.3% on Thursday, and TSMC fell 0.5%."
+  "title": "The chip bill is still waiting for a signature",
+  "text": "As of early this morning, we found no report that the president has signed the bill. He said on Thursday that he will. The deadline is January 1. News could come while U.S. markets are closed, so NVIDIA, AMD, Broadcom and TSMC could start Monday at prices quite different from Thursday's."
  },
  {
   "kind": "alert",
-  "title": "China confirms the truce but gives a warning",
-  "text": "China confirmed that its trade truce with the U.S. will last until July 10, 2027. A truce means both sides agree not to add new trade penalties for a while. But China also said it will respond with countermeasures (actions to push back) if the chip bill becomes law. We do not know yet what those actions would be."
+  "title": "Stocks slipped in Japan and China",
+  "text": "Some markets were open today. Japan's main index, the Nikkei 225, fell about 0.6%, and stocks in Shanghai fell too. News reports pointed to worries about the chip bill. Many other markets were closed, so trading was thin (few people buying and selling). That makes the moves a weaker clue about Monday."
  },
  {
   "kind": "alert",
-  "title": "A key interest rate is above 5%",
-  "text": "The 10 year Treasury yield is what the U.S. government pays to borrow money for 10 years. It was 5.04% on Thursday, up from 4.98% last Friday. When safe bonds pay more, some investors feel less need to take risks with stocks. Higher yields can also make home loans cost more."
+  "title": "Safe bonds are paying about 5%",
+  "text": "The 10 year Treasury yield, which is what the U.S. government pays to borrow for 10 years, was 5.04% on Thursday. It was 4.98% a week ago. When a safe choice pays more, stocks have to work harder to look attractive. Today's lesson explains this idea."
  },
  {
   "kind": "alert",
-  "title": "Closed on Friday, back on Monday",
-  "text": "U.S. markets are closed on Friday for Christmas and open again on Monday, December 28. Thursday was very quiet, with far fewer shares traded than on a normal day. On quiet days, prices can move for small reasons, so it is wise not to read too much into one short session."
+  "title": "Another short week is coming",
+  "text": "Next week has only four trading days, because markets are also closed on Friday, January 1. Many investors are on vacation, so small news can cause bigger price jumps than usual."
  },
  {
   "kind": "lesson",
-  "title": "Lesson 109: What is the Santa Claus rally?",
-  "text": "The Santa Claus rally is a nickname for a pattern people have noticed in the stock market. It covers just seven trading days: the last five of the year and the first two of the new year. In the past, stocks have gone up during those days more often than they have gone down. Nobody knows exactly why. Some people point to holiday cheer, and others to the fact that many big investors are on vacation. Here is the important part: a pattern is not a promise. Some years the market falls in those same days. Imagine it was sunny on your last five birthdays. That does not mean it will be sunny on the next one. Long-term investors usually do better with a steady plan than by trying to guess the best week to buy."
+  "title": "Lesson 110: What is opportunity cost?",
+  "text": "Opportunity cost is what you give up when you choose one thing over another. Say you get $50 as a gift. You could buy a game, save the money or invest it. If you buy the game, the cost is not only $50. It is also whatever that $50 could have done for you somewhere else. Investors think about this all the time. Right now, a 10 year government bond pays about 5% a year. So before buying a stock, an investor may ask: do I expect this to do better than 5%, and is the extra risk worth it? Cash has an opportunity cost too, because prices rise over time and the same money buys less. This does not mean spending is wrong. A game you play with friends all year may be a great choice. The skill is to notice what you are giving up before you decide."
  },
  {
   "kind": "coverage",
   "title": "Where today's numbers come from",
-  "text": "Prices, 52 week ranges, beta, analyst targets and company ratios come from FMP and show Thursday's early close. Group averages are simple averages that we calculated. Analyst targets are missing for Broadcom, Vertiv, Rocket Lab, Eli Lilly and Intuitive Surgical because our free data plan does not include them. The Treasury chart comes from Alpha Vantage and shows monthly averages through November, while the 5.04% daily number comes from FMP. News comes from web search summaries, because we could not open the news sites directly today. This is for learning, not financial advice."
+  "text": "Prices, 52 week ranges, beta, analyst targets and company ratios come from FMP and show Thursday's early close, because there is no trading today. Analyst targets are missing for Broadcom, Vertiv, Rocket Lab, Eli Lilly and Intuitive Surgical because our free data plan does not include them. The Treasury chart comes from Alpha Vantage and shows monthly averages through November, while the 5.04% daily number comes from FMP. News comes from web search summaries, because we could not open the news sites directly today. This is for learning, not financial advice."
  }
 ]
